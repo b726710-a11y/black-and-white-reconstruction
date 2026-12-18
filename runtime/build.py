@@ -12,6 +12,16 @@ ROOT = Path(__file__).resolve().parent
 LOCK = json.loads((ROOT / "toolchain.json").read_text())
 
 
+def stage_client(project):
+    """Keep local editor state, export presets and addons out of the release."""
+    project.mkdir()
+    for name in ("kernel.gdextension", "main.gd", "landscape.gd", "play.gd", "resident.gd",
+                 "play_check.gd", "music.gd", "sounds.gd", "detail.gd", "intro_rig.gd", "intro_movie.gd",
+                 "play_surface.gdshader", "sea.gdshader", "intro_trail.gd", "intro_trail.gdshader",
+                 "intro_hand.gd", "free_hand.gd", "main.tscn", "project.godot"):
+        shutil.copyfile(ROOT/"client"/name, project/name)
+
+
 def sha(path):
     with open(path, "rb") as stream:
         return file_digest(stream, "sha256").hexdigest()
@@ -124,13 +134,7 @@ def build(dest, compiler, toolchain=None, cross=None):
             if table["String"] != 8 or table["StringName"] != 8:
                 raise ValueError("Engine layout mismatch")
         project = dest/"project"
-        project.mkdir()
-        # Copy only trusted source files. Never export an author's export_presets or addons.
-        for name in ("kernel.gdextension", "main.gd", "landscape.gd", "play.gd", "resident.gd",
-                     "play_check.gd", "music.gd", "sounds.gd", "detail.gd", "intro_rig.gd", "intro_movie.gd",
-                     "play_surface.gdshader", "sea.gdshader", "intro_trail.gd", "intro_trail.gdshader", "intro_hand.gd",
-                     "main.tscn", "project.godot"):
-            shutil.copyfile(ROOT/"client"/name, project/name)
+        stage_client(project)
         # Both release editors can abort if this static class is first registered
         # during the editor's filesystem scan. Load it at engine startup instead.
         (project/".godot").mkdir()

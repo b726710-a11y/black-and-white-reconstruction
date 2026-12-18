@@ -1,12 +1,13 @@
 """Packaging tests use dummy stubs, never a downloaded editor or game."""
 import hashlib
 import json
+import re
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
 
-from runtime import package
+from runtime import build, package
 
 
 class OfflineKit(unittest.TestCase):
@@ -49,6 +50,16 @@ class OfflineKit(unittest.TestCase):
             package.assemble(self.build, "Linux", self.target)
 
     def test_explicit_files_only(self):
+        project = self.root / "staged"
+        build.stage_client(project)
+        self.assertTrue((project/"free_hand.gd").is_file())
+        self.assertFalse((project/"addons").exists())
+        self.assertFalse((project/"export_presets.cfg").exists())
+        for script in project.iterdir():
+            if script.suffix not in (".gd", ".tscn", ".godot"):
+                continue
+            for path in re.findall(r"""["']res://([^"']+\.(?:gd|tscn|gdshader))["']""", script.read_text()):
+                self.assertTrue((project/path).is_file(), f"{script.name} requires {path}")
         self.assemble()
         for row in (self.target/"SHA256SUMS").read_text().splitlines():
             sha, name = row.split("  ", 1)
@@ -60,7 +71,7 @@ class OfflineKit(unittest.TestCase):
         self.assertIn("Git unverified", (self.target/"VERSION.txt").read_text())
         self.assertIn("](docs/SESIUNE-NATIVA.md)", (self.target/"CITESTE.md").read_text())
         for part in ("center.sh","sdk/slots.py","sdk/center.py","Linux/chl-engine",
-                     "sdk/play_residents.py","sdk/play_clips.py","docs/IMPORT-SATENI.md",
+                     "sdk/play_residents.py","sdk/play_clips.py","sdk/play_free_hand.py","docs/IMPORT-SATENI.md",
                      "sdk/play_editor.py","Linux/live","docs/SESIUNE-NATIVA.md","tools/check_play_client.py",
                      "check_recovery.py","tools/check_center_gui.py","tools/check_world.py",
                      "tools/check_viewer.py","tools/check_creator.py","docs/NATIVE-LEVEL.md"):

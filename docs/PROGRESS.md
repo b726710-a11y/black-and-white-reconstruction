@@ -12,6 +12,8 @@
 
 ## What a fresh checkout can verify
 
+The first public export attempt found that the workshop script was missing from the staged Godot project. Use the corrected source on main or the source-044 tag. The packaging regression checks the actual staging function against the resources referenced by the project.
+
 | Check | Result on the 044 Linux source export |
 | --- | --- |
 | Main regression | 600 tests passed with GCC 14.3 and Python, including synthetic format and session fixtures |
