@@ -68,7 +68,11 @@ class OfflineKit(unittest.TestCase):
         self.assertFalse(list(self.target.rglob("*.bwrig")))
         self.assertFalse(list(self.target.rglob("*.l3d")))
         self.assertFalse(list(self.target.rglob("*.zip")))
-        self.assertIn("Git unverified", (self.target/"VERSION.txt").read_text())
+        label = (self.target/"VERSION.txt").read_text()
+        self.assertIn("Git unverified", label)
+        status = json.loads((package.ROOT/"STATUS.json").read_bytes())
+        self.assertEqual(label.splitlines()[0].split("/")[1].strip(),
+                         status["development_source"]["version"])
         self.assertIn("](docs/SESIUNE-NATIVA.md)", (self.target/"CITESTE.md").read_text())
         for part in ("center.sh","sdk/slots.py","sdk/center.py","Linux/chl-engine",
                      "sdk/play_residents.py","sdk/play_clips.py","sdk/play_free_hand.py","docs/IMPORT-SATENI.md",

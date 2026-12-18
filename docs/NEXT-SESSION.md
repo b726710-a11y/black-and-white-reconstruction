@@ -1,5 +1,7 @@
 # Next milestones
 
+Before tagging another source version, update the development version and package label together. Check the version and revision in the extracted kit as well as the hashes.
+
 For package changes, run `python3 -m unittest discover -s tests -p test_offline_kit.py` and make an actual export from a clean checkout. Use the same [locked build instructions](START.md) as a contributor. Check the center, preview and ordinary campaign entry separately.
 
 Start with [the evidence matrix](PROGRESS.md) and the [open tasks](https://github.com/b726710-a11y/black-and-white-reconstruction/issues). Confirm your Git revision and run `python3 tools/first_run.py` before making a change.

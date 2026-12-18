@@ -9,6 +9,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+SOURCE_VERSION = "044"
 MODULES = ("__init__", "__main__", "packages", "editor", "bridge", "session", "terrain", "landscape",
            "slots", "center", "markers", "profile", "play", "play_client", "play_surface", "play_editor",
            "widescreen_info", "play_audio", "play_residents", "play_clips", "play_foundation",
@@ -85,8 +86,8 @@ def assemble(build, platform, destination):
         (stage/"CITESTE.md").write_bytes(guide.replace(
             "](SESIUNE-NATIVA.md)", "](docs/SESIUNE-NATIVA.md)").encode())
         (stage/"VERSION.txt").write_bytes((
-            "Black & White + Creature Isle   /   040   /   " + platform + " x64\n"
-            "Private development build   /   partial openings\nGit " +
+            f"Black & White + Creature Isle   /   {SOURCE_VERSION}   /   {platform} x64\n"
+            "Local development build   /   partial openings\nGit " +
             stamp.get("revision", "unverified") + "\nGodot " + version + "\n").encode())
         (stage/"build.json").write_text(json.dumps({platform:stamp}, indent=2)+"\n")
         listing = [f"{sha(file)}  {file.relative_to(stage).as_posix()}\n"

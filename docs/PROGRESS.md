@@ -19,6 +19,7 @@ The first public export attempt found that the workshop script was missing from 
 | Main regression | 600 tests passed with GCC 14.3 and Python, including synthetic format and session fixtures |
 | Editor and mod checks | 25 tests passed, with 12 known package hashes and 24 simulation timing comparisons |
 | First-run example | Counter 2, reward 3 and identical bytes when reopening and repeating the event |
+| Clean Linux export | 87 packaged checksums, both Qt edition selectors and the isolated hand preview. The preview needs local data. |
 | Record consistency | 44 subsystem rows and 154 historical game observations across two profiles |
 
 These figures count tests, rows and observations. They do not measure campaign completion. The [ledger](../metadata/progress/games.json) ends at the earlier recorded acceptance run. The separate `development_source` field in [STATUS.json](../STATUS.json) describes the 044 increment. Reconcile the historical records with `python3 -IB tools/progress.py check`.
