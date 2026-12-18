@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline API 1 messages",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["locale", "messages"],
+  "properties": {
+    "locale": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"},
+    "messages": {
+      "type": "object", "minProperties": 1, "maxProperties": 256,
+      "propertyNames": {"pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*)+$", "maxLength": 96},
+      "additionalProperties": {"type": "string", "minLength": 1, "maxLength": 512}
+    }
+  },
+  "examples": [{"locale": "ro-RO", "messages": {"sample.title": "Contor"}}]
+}

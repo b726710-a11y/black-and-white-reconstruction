@@ -1,0 +1,79 @@
+{
+  "openblack/bw1-decomp": {
+    "commit": "e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+    "branch_observed": "refs/heads/main",
+    "committed_utc": "2026-12-15T14:52:23Z",
+    "url": "https://github.com/openblack/bw1-decomp",
+    "license_label": "CC0-1.0",
+    "notice_or_evidence": "https://github.com/openblack/bw1-decomp/blob/e8b8f6a2896c8360db247ac94b4e8e56f3837e5c/LICENSE",
+    "purpose": "public progress and version metadata",
+    "local_use": "sparse-metadata",
+    "game_runtime_use": false
+  },
+  "openblack/openblack": {
+    "commit": "744c0febf53b128bebc82ba3782dac7be08ee3e6",
+    "branch_observed": "refs/heads/master",
+    "committed_utc": "2026-11-01T20:18:41Z",
+    "url": "https://github.com/openblack/openblack",
+    "license_label": "GPL-3.0",
+    "notice_or_evidence": "https://github.com/openblack/openblack/blob/744c0febf53b128bebc82ba3782dac7be08ee3e6/license",
+    "purpose": "portable candidate and component audit",
+    "local_use": "sparse-metadata",
+    "game_runtime_use": false
+  },
+  "Daniels118/blackandwhite": {
+    "commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+    "branch_observed": "refs/heads/main",
+    "committed_utc": "2024-10-25T20:03:35Z",
+    "url": "https://github.com/Daniels118/blackandwhite",
+    "license_label": "GPL-3.0-or-later",
+    "notice_or_evidence": "https://github.com/Daniels118/blackandwhite/blob/11081d435b95de7d7710df5d0f489e5aa3d268b3/LICENSE",
+    "purpose": "authoring tool v7",
+    "local_use": "isolated-tool-test",
+    "game_runtime_use": false
+  },
+  "Daniels118/blackandwhite_ci": {
+    "commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+    "branch_observed": "refs/heads/main",
+    "committed_utc": "2026-07-21T15:25:22Z",
+    "url": "https://github.com/Daniels118/blackandwhite_ci",
+    "license_label": "GPL-3.0-or-later",
+    "notice_or_evidence": "https://github.com/Daniels118/blackandwhite_ci/blob/62fca538e99a72d635a17323a1e8eb868471f75b/LICENSE",
+    "purpose": "authoring tool v8",
+    "local_use": "isolated-tool-test",
+    "game_runtime_use": false
+  },
+  "openblack/bw1-patches": {
+    "commit": "d685304ecebf6c3d313b7234aa0b1b48aa59f4b5",
+    "branch_observed": "refs/heads/master",
+    "committed_utc": "2026-06-07T14:15:05Z",
+    "url": "https://github.com/openblack/bw1-patches",
+    "license_label": "NOASSERTION",
+    "notice_or_evidence": "https://github.com/openblack/bw1-patches/blob/d685304ecebf6c3d313b7234aa0b1b48aa59f4b5/tool/Cargo.toml",
+    "purpose": "package bw1patch declares MIT, no root license identified",
+    "local_use": "metadata-only",
+    "game_runtime_use": false
+  },
+  "BW-VR/BW1-VR": {
+    "commit": "f727ff929fdbcceb3fffb8ef9e4a0735e0e30e4e",
+    "branch_observed": "refs/heads/main",
+    "committed_utc": "2026-11-27T18:14:52Z",
+    "url": "https://github.com/BW-VR/BW1-VR",
+    "license_label": "MIT with scope restrictions",
+    "notice_or_evidence": "https://github.com/BW-VR/BW1-VR/blob/f727ff929fdbcceb3fffb8ef9e4a0735e0e30e4e/LICENSE",
+    "purpose": "own code only, excludes game and third-party, unofficial 1.42 base only",
+    "local_use": "metadata-only",
+    "game_runtime_use": false
+  },
+  "LainLabs/black-and-white-patch-tool": {
+    "commit": "aa6fbcbfb63f1cf5492a34eeedf4d1289bc06df1",
+    "branch_observed": "refs/heads/master",
+    "committed_utc": "2026-10-26T22:25:10Z",
+    "url": "https://github.com/LainLabs/black-and-white-patch-tool",
+    "license_label": "NOASSERTION",
+    "notice_or_evidence": "https://github.com/LainLabs/black-and-white-patch-tool/blob/aa6fbcbfb63f1cf5492a34eeedf4d1289bc06df1/README.md",
+    "purpose": "no license identified, English 1.00 only, do not copy",
+    "local_use": "metadata-only",
+    "game_runtime_use": false
+  }
+}

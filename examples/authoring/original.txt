@@ -1,0 +1,7 @@
+begin script Average
+    points = 18
+start
+    points = (points + 32) / 2
+end script Average
+
+run script Average

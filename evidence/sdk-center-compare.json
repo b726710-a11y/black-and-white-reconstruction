@@ -1,0 +1,164 @@
+{
+  "domain": "sdk",
+  "revision": "dbd05b9cf6f5d2873f731dbd94243a510e240a05",
+  "date": "2026-12-17",
+  "platform": "Fedora x64",
+  "runtime": "Godot 4.8 export and C++ native reader",
+  "origin": "own generated test inputs",
+  "session": "Private Xwayland, automated keyboard, mouse and Qt, ALSA null device",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_center_gui.py .",
+    "python -IB check_recovery.py .",
+    "python -IB tools/check_viewer.py .",
+    "python -IB tools/check_creator.py . --markers --display"
+  ],
+  "limits": "No human review, native Windows acceptance, physical audio, complete world or campaign verification.",
+  "launcher_routes": [
+    "center-editor-center",
+    "center-terrain-center",
+    "Ctrl+Q"
+  ],
+  "linux_manifest_sha256": "0f221c38ad6cac1d4537972d32d33534dbeae9c2a3d011e7273be7bd9c81d5f2",
+  "windows_manifest_sha256": "f39abca623db6c9bc6929111816a08674d28a8e56c6649778c699cc2bd61ee28",
+  "windows_zip_sha256": "57f96cb4c79a03ae214144c6da5a4cf8479ef616003cd4ae023f0dd0a76f4efc",
+  "reader_zip_sha256": "4704bdae3da9185623fc04f6e6e55cda0a619a8d261c0a662d43d1b3ec1354ca",
+  "qt": {
+    "system": "Linux",
+    "backend": "xcb",
+    "automated": true,
+    "human": false,
+    "dialogs": "Qt",
+    "editions": [
+      {
+        "profile": "bw120",
+        "slot": true,
+        "backup": true,
+        "restore": true,
+        "compare": true,
+        "invalid_refused": true,
+        "frame": [
+          772,
+          502
+        ]
+      },
+      {
+        "profile": "ci",
+        "slot": true,
+        "backup": true,
+        "restore": true,
+        "compare": true,
+        "invalid_refused": true,
+        "frame": [
+          772,
+          502
+        ]
+      }
+    ]
+  },
+  "creator": {
+    "domain": "sdk",
+    "origin": "original",
+    "platform": "Linux",
+    "arch": "x86_64",
+    "python": "3.14.10",
+    "receiver": false,
+    "display": true,
+    "export_sha256": "b9c1b4074eff3e9ceb001126911d26c4fe6aabb0b70b06f5598d741861766024",
+    "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+    "profiles": {
+      "bw120": {
+        "passed": true,
+        "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+        "migrated": 16,
+        "reward": 6,
+        "conflict_steps": [
+          5,
+          9,
+          5
+        ],
+        "model_height": 3,
+        "marker_x": true
+      },
+      "ci": {
+        "passed": true,
+        "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+        "migrated": 16,
+        "reward": 6,
+        "conflict_steps": [
+          5,
+          9,
+          5
+        ],
+        "model_height": 3,
+        "marker_x": true
+      }
+    }
+  },
+  "viewer": {
+    "domain": "sdk",
+    "origin": "original",
+    "platform": "Linux",
+    "export_sha256": "b9c1b4074eff3e9ceb001126911d26c4fe6aabb0b70b06f5598d741861766024",
+    "profiles": {
+      "bw120": {
+        "passed": true,
+        "geometry_sha256": "6ae7040c179bb2e328b141ee47bd9cd3bccd5a9ab583858f4adc89c9eead9d9a",
+        "viewport": [
+          1248,
+          696
+        ],
+        "sequence": [
+          "bw120",
+          "ci",
+          "bw120"
+        ]
+      },
+      "ci": {
+        "passed": true,
+        "geometry_sha256": "f370dc64be61b6aa3e25f43e6ae990fd10a8d380b8c91c8269a294e8e3543b52",
+        "viewport": [
+          1248,
+          696
+        ],
+        "sequence": [
+          "ci",
+          "bw120",
+          "ci"
+        ]
+      }
+    },
+    "limit": "Generated one-block geometry and constant BC2 pages. No game files or human review."
+  },
+  "recovery": {
+    "domain": "sdk",
+    "origin": "original",
+    "platform": "Linux",
+    "arch": "x86_64",
+    "reader_sha256": "03822349d5f1d11473e75c4cfa75735db8bdd06791407109f9a57a53eb5a25a4",
+    "profiles": {
+      "bw120": {
+        "passed": true,
+        "entry_blocked": true,
+        "saved_cursor_checked": true,
+        "waiting_preserved": true,
+        "program_sha256": "ea0b0353621ab9909ca79db5570d5f256ea37afdce890ea3f6d1ae1085a498a3",
+        "state_sha256": "5c2d15efae2c38177c186b1226fbee87bdd343e4fec58142d3b2e72ce9fdb895",
+        "backup_sha256": "d9a69b3c7820d5dd006ce2679df7b399829cc3d0261b08e56c1b6cb7269e544b",
+        "files": 5
+      },
+      "ci": {
+        "passed": true,
+        "entry_blocked": true,
+        "saved_cursor_checked": true,
+        "waiting_preserved": true,
+        "program_sha256": "f268df5d76a9fa3cbfbcdcc2a17a50b1da4be09c0abbab62290bad34ee3eb7d3",
+        "state_sha256": "a8850f66092c0318187071d1235b33510b71919af2fd9d7cb9d2d2f9ae412fd8",
+        "backup_sha256": "b67582d84e22dc39fa5188b41345248649ec035193b6ea9baeb128e47210de6c",
+        "files": 13
+      }
+    },
+    "limit": "Generated fixtures only. Opaque world bytes. No campaign execution."
+  },
+  "launcher_origin": "Separate launcher smoke test with a private copy of the supplied reference ZIP. No game launch."
+}

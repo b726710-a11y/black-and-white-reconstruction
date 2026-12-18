@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "957cb4da824b1b6e1977b137e461f85aadcee109",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "Godot 4.8, GCC and MinGW C++20 with a private Wine 11.23 prefix",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$WRITER\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "First save read in a separate process on Linux and across platforms in both directions. State hash, three binary32 coordinates and the next update matched. No duplicated effect on load. Later dispatch 58 matched again after 8608 instructions.",
+        "limit": "Wine on Fedora only. Native Windows x64, sustained play, physical audio and later scenes remain unverified."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "957cb4da824b1b6e1977b137e461f85aadcee109",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "Qt 6 altitude editor and Godot 4.8, extracted kit",
+        "command": "timeout 55s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$LAYER_WORLD\" --profile bw120 --display",
+        "observed": "An editor ZIP reproduced the four edited grid samples in simulation and display. The client rendered the selected target and reopened the same modification with an independent slot. The unmodified slot remained usable.",
+        "limit": "Local altitude edit only. Full map objectives, engine contribution workflow and arbitrary scripts remain open."
+      }
+    },
+    "ci": {
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "957cb4da824b1b6e1977b137e461f85aadcee109",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "Godot 4.8, GCC and MinGW C++20 with a private Wine 11.23 prefix",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$WRITER\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "First save read in a separate process on Linux and across platforms in both directions. State hash, three binary32 coordinates and the next update matched. No duplicated effect on load. Later dispatch 14 matched again after 5087 instructions.",
+        "limit": "Wine on Fedora only. Native Windows x64, sustained play, physical audio and later scenes remain unverified. The CI test uses two conditioned draws and six simulated display intervals."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "957cb4da824b1b6e1977b137e461f85aadcee109",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "Qt 6 altitude editor and Godot 4.8, extracted kit",
+        "command": "timeout 55s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$LAYER_WORLD\" --profile ci --display",
+        "observed": "An editor ZIP reproduced the four edited grid samples in simulation and display. The client rendered the selected target and reopened the same modification with an independent slot. The unmodified slot remained usable.",
+        "limit": "Local altitude edit only. Full map objectives, engine contribution workflow and arbitrary scripts remain open."
+      }
+    }
+  }
+}

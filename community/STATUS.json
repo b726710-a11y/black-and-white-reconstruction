@@ -1,0 +1,117 @@
+{
+  "name": "Atelier de hărți",
+  "date": "2026-12-17",
+  "integration_check": {
+    "upstream_baseline": "09df5f79ba4ca7544760c7730ae8ef95508e09b6",
+    "standalone_baseline": "612460ab22d2644192edf5e434175d44f971044c",
+    "identical_files_before_documentation_sync": 35,
+    "runtime_changed": false,
+    "new_game_session": false
+  },
+  "version": "0.2.1",
+  "stage": "private release",
+  "format": "bw-skirmish/1",
+  "target": "Black & White 1.20 Skirmish",
+  "platform": "Linux",
+  "local_landscapes_required": true,
+  "game_included": false,
+  "game_launcher_included": false,
+  "creature_isle": false,
+  "published": true,
+  "public_release": false,
+  "landscapes_roundtripped": 12,
+  "tests": {
+    "model_and_package": 12,
+    "editor": 8
+  },
+  "examples": [
+    {
+      "name": "Portul din zori",
+      "terrain": "delta",
+      "in_game_population": 12,
+      "file": "portul-din-zori.json",
+      "zip_sha256": "c770759695b6bbea6b575ff4c4621199d7dad3a61443ea3d1418e51ddb5db930"
+    },
+    {
+      "name": "Golful de chihlimbar",
+      "terrain": "coves",
+      "in_game_population": 14,
+      "file": "golful-de-chihlimbar.json",
+      "zip_sha256": "4fac9b8b373a06c01594152ddb98724570fc75b661e2a2d7d76202e0420db3f5"
+    },
+    {
+      "name": "Creasta de jad",
+      "terrain": "ridge",
+      "in_game_population": 12,
+      "file": "creasta-de-jad.json",
+      "zip_sha256": "fa6d6aec9985bdb80a02f22bbc1bd75629d0d9bfb46996958902e6e86ab8de7c"
+    },
+    {
+      "name": "Insula norilor",
+      "terrain": "island",
+      "in_game_population": 12,
+      "file": "insula-norilor.json",
+      "zip_sha256": "eda15134f2677dca6135cbbc4cb4300c96d752370558f8a568ce9c0494337fbb"
+    },
+    {
+      "name": "Valea salciilor",
+      "terrain": "valley",
+      "in_game_population": 12,
+      "file": "valea-salciilor.json",
+      "zip_sha256": "7947c5c2b9b748e89f7b4b04982dc289dcd3015e504be9a9a71f88c0be2222a7"
+    },
+    {
+      "name": "Răsărit la golf",
+      "terrain": "dawn",
+      "in_game_population": 12,
+      "file": "rasarit-la-golf.json",
+      "zip_sha256": "d7343b43df5039b74d4a33f54c61082d1c8a75502eda3c07fe1dd009b6bb5589"
+    },
+    {
+      "name": "Stâncile reci",
+      "terrain": "cliffs",
+      "in_game_population": 12,
+      "file": "stancile-reci.json",
+      "zip_sha256": "013174ce1b0926d4e880a8db12eb0396b3886eb79bd6474fcebe771445a27884"
+    },
+    {
+      "name": "Câmpia cu izvoare",
+      "terrain": "plains",
+      "in_game_population": 12,
+      "file": "campia-cu-izvoare.json",
+      "zip_sha256": "c029c9e790d46920f1673452005c2174d71f5ffe5a01bab0886b5ae237e8e304"
+    },
+    {
+      "name": "Laguna de corali",
+      "terrain": "ci-bays",
+      "in_game_population": 12,
+      "file": "laguna-de-corali.json",
+      "zip_sha256": "3f361269f2876ef271fcd8166fe767da4191b1e8f11b41aa547722ca181b040e"
+    },
+    {
+      "name": "Arcul de piatră",
+      "terrain": "ci-arch",
+      "in_game_population": 12,
+      "file": "arcul-de-piatra.json",
+      "zip_sha256": "1e8323a4fadb8435470fd794f2a735370a0598511093a7a6951485860725a7cd"
+    },
+    {
+      "name": "Reciful verde",
+      "terrain": "ci-reef",
+      "in_game_population": 12,
+      "file": "reciful-verde.json",
+      "zip_sha256": "8388ebad28095bd1eb060723553771613c9ecce63bc1ec1e0a953ccba3dc5a5e"
+    },
+    {
+      "name": "Insula mare",
+      "terrain": "ci-island",
+      "in_game_population": 12,
+      "file": "insula-mare.json",
+      "zip_sha256": "e82d0234a0a3226e78890d1eb0501fff48cd8f5c376c4d342516e6e0818f8598"
+    }
+  ],
+  "creature_isle_terrain_only": 4,
+  "distribution": "private",
+  "repository": "https://github.com/b726710-a11y/black-and-white-modkit",
+  "regression_guide": "docs/ANTI-REGRESSION.md"
+}

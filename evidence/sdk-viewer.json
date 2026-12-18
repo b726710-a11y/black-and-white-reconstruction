@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "origin": "original",
+  "domain": "sdk",
+  "command": "python -IB tools/check_viewer.py KIT",
+  "profiles": {
+    "bw120": {
+      "exact_geometry": true,
+      "geometry_sha256": "6ae7040c179bb2e328b141ee47bd9cd3bccd5a9ab583858f4adc89c9eead9d9a",
+      "sequence": [
+        "bw120",
+        "ci",
+        "bw120"
+      ],
+      "viewport": {
+        "Linux": [
+          1920,
+          1080
+        ],
+        "Windows": [
+          992,
+          696
+        ]
+      }
+    },
+    "ci": {
+      "exact_geometry": true,
+      "geometry_sha256": "f370dc64be61b6aa3e25f43e6ae990fd10a8d380b8c91c8269a294e8e3543b52",
+      "sequence": [
+        "ci",
+        "bw120",
+        "ci"
+      ],
+      "viewport": {
+        "Linux": [
+          1920,
+          1080
+        ],
+        "Windows": [
+          992,
+          696
+        ]
+      }
+    }
+  },
+  "builds": {
+    "Linux": "b9c1b4074eff3e9ceb001126911d26c4fe6aabb0b70b06f5598d741861766024",
+    "Windows": "a89f54b68e9e29cee45446021121ccfcaa36b4ec4d51fe116c68f4e55770ab7d"
+  },
+  "limit": "Synthetic BC2 pages and a single generated grid per profile. No game installation, native campaign or interactive review. Windows ran in Session 0.",
+  "viewer_script_sha256": "00affd771aa0c12b5ee3b5822e95f0c222708934fe9ff5637e4b6d8e081ae6ea"
+}

@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 1840,
+      "z": 3040
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 1720,
+      "z": 3020
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 1880,
+      "z": 3120
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1840,
+      "z": 2920
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1700,
+      "z": 3100
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 3260,
+      "z": 3060
+    }
+  ],
+  "land": "ci-bays",
+  "title": "Laguna de corali",
+  "version": "bw-skirmish/1"
+}

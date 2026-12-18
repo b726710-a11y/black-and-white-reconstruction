@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "before": {
+        "file_count": 987,
+        "total_bytes": 510198806
+      },
+      "after": {
+        "file_count": 1013,
+        "total_bytes": 526155365
+      },
+      "added": 29,
+      "removed": 3,
+      "changed": 13,
+      "unchanged": 971,
+      "by_kind": {
+        "animation": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 13
+        },
+        "audio": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 38
+        },
+        "executable": {
+          "added": 2,
+          "removed": 0,
+          "changed": 2,
+          "unchanged": 7
+        },
+        "image": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 19
+        },
+        "library": {
+          "added": 6,
+          "removed": 2,
+          "changed": 5,
+          "unchanged": 15
+        },
+        "mesh": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 228
+        },
+        "other": {
+          "added": 10,
+          "removed": 0,
+          "changed": 3,
+          "unchanged": 613
+        },
+        "script": {
+          "added": 1,
+          "removed": 0,
+          "changed": 1,
+          "unchanged": 0
+        },
+        "terrain": {
+          "added": 1,
+          "removed": 1,
+          "changed": 0,
+          "unchanged": 9
+        },
+        "text": {
+          "added": 9,
+          "removed": 0,
+          "changed": 2,
+          "unchanged": 24
+        },
+        "video": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 5
+        }
+      },
+      "bytes_by_change": {
+        "added": {
+          "before": 0,
+          "after": 16078920
+        },
+        "removed": {
+          "before": 1628683,
+          "after": 0
+        },
+        "changed": {
+          "before": 14046474,
+          "after": 15552796
+        },
+        "unchanged": {
+          "before": 494523649,
+          "after": 494523649
+        }
+      }
+    },
+    "ci": {
+      "before": {
+        "file_count": 240,
+        "total_bytes": 309404347
+      },
+      "after": {
+        "file_count": 240,
+        "total_bytes": 309404347
+      },
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 240,
+      "by_kind": {
+        "animation": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 4
+        },
+        "audio": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 32
+        },
+        "executable": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 9
+        },
+        "image": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 36
+        },
+        "library": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 19
+        },
+        "mesh": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 22
+        },
+        "other": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 99
+        },
+        "script": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 2
+        },
+        "terrain": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 4
+        },
+        "text": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0,
+          "unchanged": 13
+        }
+      },
+      "bytes_by_change": {
+        "added": {
+          "before": 0,
+          "after": 0
+        },
+        "removed": {
+          "before": 0,
+          "after": 0
+        },
+        "changed": {
+          "before": 0,
+          "after": 0
+        },
+        "unchanged": {
+          "before": 309404347,
+          "after": 309404347
+        }
+      }
+    }
+  }
+}

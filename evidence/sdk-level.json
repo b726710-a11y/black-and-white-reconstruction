@@ -1,0 +1,65 @@
+{
+  "domain": "sdk",
+  "input": "generated original fixtures",
+  "date": "2026-12-16",
+  "hosts": [
+    {
+      "os": "Linux",
+      "arch": "x86_64",
+      "compiler": "g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+      "reader_sha256": "1f8fe845c27b897e60d1e6e40ea88ceec8a3e7fea0a3bda026847f2bdeae4780",
+      "execution": "native CLI",
+      "interactive": false
+    },
+    {
+      "os": "Windows",
+      "arch": "AMD64",
+      "compiler": "Zig 0.15.2 x86_64-windows-gnu",
+      "reader_sha256": "12d478555445dc7ad3a808f4f3e633906e91378a97ebfcbfe3c431cd0e1527fe",
+      "execution": "native CLI",
+      "interactive": false
+    }
+  ],
+  "checks": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "recovery": {
+    "bw120": {
+      "passed": true,
+      "entry_blocked": true,
+      "saved_cursor_checked": true,
+      "waiting_preserved": true,
+      "program_sha256": "ea0b0353621ab9909ca79db5570d5f256ea37afdce890ea3f6d1ae1085a498a3",
+      "state_sha256": "5c2d15efae2c38177c186b1226fbee87bdd343e4fec58142d3b2e72ce9fdb895",
+      "backup_sha256": "d9a69b3c7820d5dd006ce2679df7b399829cc3d0261b08e56c1b6cb7269e544b",
+      "files": 5
+    },
+    "ci": {
+      "passed": true,
+      "entry_blocked": true,
+      "saved_cursor_checked": true,
+      "waiting_preserved": true,
+      "program_sha256": "f268df5d76a9fa3cbfbcdcc2a17a50b1da4be09c0abbab62290bad34ee3eb7d3",
+      "state_sha256": "a8850f66092c0318187071d1235b33510b71919af2fd9d7cb9d2d2f9ae412fd8",
+      "backup_sha256": "b67582d84e22dc39fa5188b41345248649ec035193b6ea9baeb128e47210de6c",
+      "files": 13
+    }
+  },
+  "commands": [
+    "python -IB tools/check_level.py ENGINE",
+    "python -IB check_recovery.py KIT"
+  ],
+  "acceptance": "Two profiles, 44 probes each. Identical canonical results across Linux and Windows, including an isolated wake, invalid timer and speed scope. Matching recovery after unpacking.",
+  "limit": "Linux x64 and Windows 11 x64 Session 0. No user files or commercial scripts on Windows. No world simulation, visual review or campaign acceptance.",
+  "reader_revision": "21d53ec312e9fbd88f20425b296d80b42a50600e",
+  "windows_archive_sha256": "b16878a4afe1e10c348184d02c4639ddb5a77c090c4c4cf477fd08d8bd8994f3"
+}

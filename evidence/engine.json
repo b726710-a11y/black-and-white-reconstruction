@@ -1,0 +1,229 @@
+{
+  "binary_sha256": {
+    "native": "353b83239e6abf8591c7cb8b786b7c4baf40a5561d8fcd8b6de0810a7d4a79c4",
+    "win64_wine": "352baa0a1c34db4b9188c5105a321696fdd5e670184a69a738b817661c43ed6e"
+  },
+  "profiles": {
+    "bw120": {
+      "difference": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 5,
+        "recompiled_exact": null,
+        "result": {
+          "chl_version": 7,
+          "last": 30.5,
+          "locals": {},
+          "steps": 5
+        },
+        "script_sha256": "3d78736257edc565d4f80944033b1679cedf660ec1f0a983581fbe3402893f11",
+        "source": "original.asm",
+        "source_sha256": "ca5c318b33001f5013b58362e21790a18d10118b526182171f29a1bc1d7bae71",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3"
+      },
+      "loop": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 47,
+        "recompiled_exact": true,
+        "recovered_sha256": "fc85352a2db14f0ab0b8be0388687e0f7369be7753698a3eed1d69d16c84f861",
+        "result": {
+          "chl_version": 7,
+          "last": 5,
+          "locals": {
+            "indexValue": 5,
+            "scoreValue": 17
+          },
+          "steps": 114
+        },
+        "resumed_exact": [
+          "native->native",
+          "native->win64_wine",
+          "win64_wine->native",
+          "win64_wine->win64_wine"
+        ],
+        "saved_at_step": 22,
+        "script_sha256": "efb066a1a755dc4ee129cebf5a35ea8f97d61774702ada7ec0538cd7dea57af8",
+        "source": "control.txt",
+        "source_sha256": "363f15a5cae9063d2087b1b8f60f3c44854db991b27538d1a5cc41f52ecf53c2",
+        "state_sha256": "9e510bc0030c9436556ba1da681e398fa4f4c554613e530e4231cd536f6141cb",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3"
+      },
+      "mean": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 16,
+        "recompiled_exact": true,
+        "recovered_sha256": "bb41fa96e0fc6af003ab453bf19f64dbb8be5290b5a2e93c4ecb476949c44e4d",
+        "result": {
+          "chl_version": 7,
+          "last": 25,
+          "locals": {
+            "points": 25
+          },
+          "steps": 15
+        },
+        "script_sha256": "fa503cf128d7eeb1cbf0ab54999a3270442d2f1e67aa228b2a6a2a5ff44c7c18",
+        "source": "original.txt",
+        "source_sha256": "fdee5173c09e4721d3b647938358187b481298ef456df11abcdd0cccb63031ba",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3"
+      },
+      "orchard": {
+        "after_return_resumed_at": 34,
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 72,
+        "recompiled_exact": true,
+        "recovered_sha256": "415680330cacd6c48e6dda1b8194cbfbd806f714cba28666f788eef55010cf10",
+        "result": {
+          "callee": {
+            "locals": {
+              "dryDays": 3,
+              "roofCount": 4,
+              "waterYield": 10
+            },
+            "name": "Collect"
+          },
+          "chl_version": 7,
+          "last": 4,
+          "locals": {
+            "groves": 4,
+            "roofs": 2
+          },
+          "steps": 39
+        },
+        "resumed_exact": [
+          "native->native",
+          "native->win64_wine",
+          "win64_wine->native",
+          "win64_wine->win64_wine"
+        ],
+        "saved_at_step": 13,
+        "script_sha256": "0845a858de5df75f0e61fbfa2eaaad5ebd3bfc7e0a6c2f5e5702e421e8fcd8b1",
+        "source": "orchard.txt",
+        "source_sha256": "ba6a02299f7172b54b7344f02a346fe778aba90016c353e99a368c7407f21b7a",
+        "state_sha256": "3e8a1841dcc5993a7efd97e36829f57eda3f2ebef8bad5f5e55fa7add4a05ea9",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3"
+      }
+    },
+    "ci": {
+      "difference": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 5,
+        "recompiled_exact": null,
+        "result": {
+          "chl_version": 8,
+          "last": 30.5,
+          "locals": {},
+          "steps": 5
+        },
+        "script_sha256": "c1da165189c706f192b865961250c3101f56ec989e7717cf26829716392ec95b",
+        "source": "original.asm",
+        "source_sha256": "ca5c318b33001f5013b58362e21790a18d10118b526182171f29a1bc1d7bae71",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b"
+      },
+      "loop": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 53,
+        "recompiled_exact": true,
+        "recovered_sha256": "fc85352a2db14f0ab0b8be0388687e0f7369be7753698a3eed1d69d16c84f861",
+        "result": {
+          "chl_version": 8,
+          "last": 5,
+          "locals": {
+            "indexValue": 5,
+            "scoreValue": 17
+          },
+          "steps": 130
+        },
+        "resumed_exact": [
+          "native->native",
+          "native->win64_wine",
+          "win64_wine->native",
+          "win64_wine->win64_wine"
+        ],
+        "saved_at_step": 22,
+        "script_sha256": "5de5a4890c47b8485b83ce481fbd08f42d535eb76b25fc15023e4c3d55ddb9ac",
+        "source": "control.txt",
+        "source_sha256": "363f15a5cae9063d2087b1b8f60f3c44854db991b27538d1a5cc41f52ecf53c2",
+        "state_sha256": "95ad6221d51fb54374ec494569c82aaa6c71bcd1734ee972ba5bc5f60b627f81",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b"
+      },
+      "mean": {
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 18,
+        "recompiled_exact": true,
+        "recovered_sha256": "bb41fa96e0fc6af003ab453bf19f64dbb8be5290b5a2e93c4ecb476949c44e4d",
+        "result": {
+          "chl_version": 8,
+          "last": 25,
+          "locals": {
+            "points": 25
+          },
+          "steps": 17
+        },
+        "script_sha256": "9c1e0f1dd4617914604732a09fea4a3f7a74c3758c15c4d014302a4d5a10668c",
+        "source": "original.txt",
+        "source_sha256": "fdee5173c09e4721d3b647938358187b481298ef456df11abcdd0cccb63031ba",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b"
+      },
+      "orchard": {
+        "after_return_resumed_at": 34,
+        "compared_targets": [
+          "native",
+          "win64_wine"
+        ],
+        "instructions": 80,
+        "recompiled_exact": true,
+        "recovered_sha256": "415680330cacd6c48e6dda1b8194cbfbd806f714cba28666f788eef55010cf10",
+        "result": {
+          "callee": {
+            "locals": {
+              "dryDays": 3,
+              "roofCount": 4,
+              "waterYield": 10
+            },
+            "name": "Collect"
+          },
+          "chl_version": 8,
+          "last": 4,
+          "locals": {
+            "groves": 4,
+            "roofs": 2
+          },
+          "steps": 43
+        },
+        "resumed_exact": [
+          "native->native",
+          "native->win64_wine",
+          "win64_wine->native",
+          "win64_wine->win64_wine"
+        ],
+        "saved_at_step": 13,
+        "script_sha256": "8db70f4f777a1d5df7eb7914977c7904c3626d05b261467f292427b7ca052570",
+        "source": "orchard.txt",
+        "source_sha256": "ba6a02299f7172b54b7344f02a346fe778aba90016c353e99a368c7407f21b7a",
+        "state_sha256": "2c4f101bbf22c87f647969825c9e116e955f1abe121a825e7e053a116e0f2cc1",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b"
+      }
+    }
+  },
+  "scope": "original arithmetic, control flow and synchronous call examples only"
+}

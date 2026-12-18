@@ -1,0 +1,33 @@
+cmake_minimum_required(VERSION 3.20)
+project(Insula LANGUAGES CXX)
+add_subdirectory(../engine engine EXCLUDE_FROM_ALL)
+option(INSULA_TIMING_ONLY "Build the headless simulation check without graphics" OFF)
+option(INSULA_RECOMPILE_CHL "Use the local Java authoring tools for custom Orchard scripts" OFF)
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+if(INSULA_RECOMPILE_CHL)
+    set(ORCHARD_MODE --compile)
+endif()
+add_custom_command(OUTPUT orchard.hpp
+    COMMAND Python3::Interpreter "${CMAKE_CURRENT_SOURCE_DIR}/embed.py" orchard.hpp ${ORCHARD_MODE}
+    DEPENDS embed.py fixtures/orchard.hpp ../examples/authoring/orchard.txt
+            ../evidence/engine.json ../tools/author.py
+    VERBATIM)
+add_custom_target(orchard_data DEPENDS orchard.hpp)
+add_executable(check_time EXCLUDE_FROM_ALL check_time.cpp)
+add_dependencies(check_time orchard_data)
+target_include_directories(check_time PRIVATE ../engine "${CMAKE_CURRENT_BINARY_DIR}")
+target_link_libraries(check_time PRIVATE chl)
+target_compile_options(check_time PRIVATE -Wall -Wextra -Wpedantic -ffp-contract=off)
+if(INSULA_TIMING_ONLY)
+    return()
+endif()
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(GRAPHICS REQUIRED IMPORTED_TARGET epoxy cairo)
+find_path(SDL3_INCLUDE_DIR SDL3/SDL.h
+    HINTS "$ENV{HOME}/.local/share/black-and-white/platform-sdk/sdl/usr/include" REQUIRED)
+find_library(SDL3_LIBRARY NAMES SDL3 libSDL3.so.0 REQUIRED)
+add_executable(insula main.cpp scene.cpp hud.cpp)
+add_dependencies(insula orchard_data)
+target_include_directories(insula PRIVATE ../engine "${SDL3_INCLUDE_DIR}" "${CMAKE_CURRENT_BINARY_DIR}")
+target_link_libraries(insula PRIVATE chl PkgConfig::GRAPHICS "${SDL3_LIBRARY}")
+target_compile_options(insula PRIVATE -Wall -Wextra -Wpedantic -ffp-contract=off)

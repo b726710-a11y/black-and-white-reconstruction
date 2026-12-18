@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "1e493b7ffd1cd3445ef42b3c460656525c825bf9",
+        "origin": "supplied-reference",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, extracted Linux kit, virtual X11 display",
+        "result": "partial",
+        "id": "G3",
+        "command": "timeout 65s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display",
+        "observed": "BW entry 510. At dispatch 8 the script placed 19 objects. Picking one object emitted a single attached effect. Hiding the first target changed 2706 pixels. A new process restored the saved state without repeating effects. Dispatch 10 matched.",
+        "limit": "Symbols only. No full tutorial, villager AI, hand physics or general VM snapshot."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "1e493b7ffd1cd3445ef42b3c460656525c825bf9",
+        "origin": "supplied-reference",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, extracted Linux kit, virtual X11 display",
+        "result": "partial",
+        "id": "G8",
+        "command": "timeout 35s python3 -IB tools/check_play_mod.py \"$LIVE\" \"$REFERENCE\" \"$INPUTS\" --ci-timing",
+        "observed": "Modifying four terrain samples moved the selected support from 20.68887 to 28.81000. The exported client agreed with the simulation. Separate checks restored the modified and original progress.",
+        "limit": "Private two-edition test on supplied inputs. No distribution or acceptance of the full map, script or upgrade workflows."
+      }
+    },
+    "ci": {
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "1e493b7ffd1cd3445ef42b3c460656525c825bf9",
+        "origin": "supplied-reference",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, extracted Linux kit, virtual X11 display",
+        "result": "partial",
+        "id": "G3",
+        "command": "timeout 65s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "CI entry 452. At dispatch 7 the script placed three objects of type 48/2. Focusing one of the flowers left the simulation paused. Hiding the first target changed 912 pixels. A new process restored the saved state without repeating effects. Dispatch 8 matched.",
+        "limit": "Symbols only. No full tutorial, villager AI, hand physics or general VM snapshot. Two conditional draws and six external display intervals. No autonomous clock or learning."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "1e493b7ffd1cd3445ef42b3c460656525c825bf9",
+        "origin": "supplied-reference",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, extracted Linux kit, virtual X11 display",
+        "result": "partial",
+        "id": "G8",
+        "command": "timeout 35s python3 -IB tools/check_play_mod.py \"$LIVE\" \"$REFERENCE\" \"$INPUTS\" --ci-timing",
+        "observed": "Modifying four terrain samples moved the selected support from 68.38449 to 76.38000. The exported client agreed with the simulation. Separate checks restored the modified and original progress.",
+        "limit": "Private two-edition test on supplied inputs. No distribution or acceptance of the full map, script or upgrade workflows."
+      }
+    }
+  }
+}

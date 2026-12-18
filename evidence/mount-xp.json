@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "qemu": "10.2.2",
+  "guest": "Windows XP SP3",
+  "drive": "D:",
+  "sequence": [
+    "base",
+    "ci",
+    "base"
+  ],
+  "scope": "Manual XP observations in the running lab with the existing commercial installations. No source reconstruction or gameplay verified.",
+  "launcher_before": "0fb33c558404",
+  "profiles": {
+    "bw120": {
+      "iso_label": "BNW",
+      "iso_sha256_matches_local_manifest": true,
+      "readonly": true,
+      "tray_open_at_error": false,
+      "xp_volume_label": "BNW",
+      "xp_file_read": "copy /b D:\\autorun.inf NUL",
+      "xp_file_read_successful": true,
+      "autorun_play_selected": true,
+      "stop": "Cannot locate the CD-ROM",
+      "private_error_capture_sha256": "061d08626deafc655be26702b13e32d911b526420303b827e3e4ed5b3ceecda6"
+    },
+    "ci": {
+      "iso_label": "BNWCI",
+      "iso_sha256_matches_local_manifest": true,
+      "readonly": true,
+      "tray_open_at_error": false,
+      "xp_volume_label": "BNWCI",
+      "xp_file_read": "copy /b D:\\autorun.inf NUL",
+      "xp_file_read_successful": true,
+      "autorun_play_selected": true,
+      "stop": "Cannot locate the CD-ROM",
+      "private_error_capture_sha256": "36ad9fc157959b7a3ade81d6afc4c196e45c6b9a86693ff69cb43a66e60ebbd1"
+    }
+  },
+  "private_volume_checks_capture_sha256": "732ca5602f2530a0959d3ef854c9ab6911b1488096ba16e3e0a5222d1707b1f9",
+  "final_status": {
+    "state": "running",
+    "disc": "base",
+    "tray_open": false,
+    "viewer": true
+  }
+}

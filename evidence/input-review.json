@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-15",
+  "scope": "Remote metadata and local read-only file checks. No remote game content, Git payloads or releases fetched for this check.",
+  "git": {
+    "BW-VR/BW1-VR": {
+      "commit": "f727ff929fdbcceb3fffb8ef9e4a0735e0e30e4e",
+      "url": "https://github.com/BW-VR/BW1-VR/tree/f727ff929fdbcceb3fffb8ef9e4a0735e0e30e4e",
+      "license_label": "MIT with scope restrictions"
+    },
+    "Daniels118/blackandwhite": {
+      "commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "url": "https://github.com/Daniels118/blackandwhite/tree/11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "license_label": "GPL-3.0-or-later"
+    },
+    "Daniels118/blackandwhite_ci": {
+      "commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "url": "https://github.com/Daniels118/blackandwhite_ci/tree/62fca538e99a72d635a17323a1e8eb868471f75b",
+      "license_label": "GPL-3.0-or-later"
+    },
+    "LainLabs/black-and-white-patch-launcher": {
+      "commit": "6fca14ca21838cb568da40e836d51d35749b5553",
+      "url": "https://github.com/LainLabs/black-and-white-patch-launcher/tree/6fca14ca21838cb568da40e836d51d35749b5553",
+      "license_label": "NOASSERTION",
+      "tree_url": "https://api.github.com/repos/LainLabs/black-and-white-patch-launcher/git/trees/6fca14ca21838cb568da40e836d51d35749b5553?recursive=1",
+      "tree_sha256": "407006a8a6a02247bfe03204dee3b4ff9e332c710334bba32cd237efa759024e",
+      "blobs": 69,
+      "submodules": 0,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 0
+      },
+      "releases_url": "https://api.github.com/repos/LainLabs/black-and-white-patch-launcher/releases?per_page=100",
+      "release_assets_by_tag": {
+        "v0.1.4": 3,
+        "v0.1.3": 3,
+        "v0.1.2": 2
+      }
+    },
+    "LainLabs/black-and-white-patch-tool": {
+      "commit": "aa6fbcbfb63f1cf5492a34eeedf4d1289bc06df1",
+      "url": "https://github.com/LainLabs/black-and-white-patch-tool/tree/aa6fbcbfb63f1cf5492a34eeedf4d1289bc06df1",
+      "license_label": "NOASSERTION"
+    },
+    "openblack/bw1-ci-setup": {
+      "commit": "06d9c6cff4107643c51f2deb3a9d94781c6f5399",
+      "url": "https://github.com/openblack/bw1-ci-setup/tree/06d9c6cff4107643c51f2deb3a9d94781c6f5399",
+      "license_label": "MIT",
+      "tree_url": "https://api.github.com/repos/openblack/bw1-ci-setup/git/trees/06d9c6cff4107643c51f2deb3a9d94781c6f5399?recursive=1",
+      "tree_sha256": "c042f4dd94d158762ad78086b9e2b128bbbbc5027919147b0469a49c48cf5fe5",
+      "blobs": 22,
+      "submodules": 0,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 0
+      },
+      "releases_url": "https://api.github.com/repos/openblack/bw1-ci-setup/releases?per_page=100",
+      "release_assets_by_tag": {
+        "1.0": 1
+      }
+    },
+    "openblack/bw1-decomp": {
+      "commit": "e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+      "url": "https://github.com/openblack/bw1-decomp/tree/e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+      "license_label": "CC0-1.0",
+      "tree_url": "https://api.github.com/repos/openblack/bw1-decomp/git/trees/e8b8f6a2896c8360db247ac94b4e8e56f3837e5c?recursive=1",
+      "tree_sha256": "bea27de530e623cbd5bb820f7dcf6e6aa49d54835b41c89770bd8afdb32b1f17",
+      "blobs": 2415,
+      "submodules": 0,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 0
+      },
+      "releases_url": "https://api.github.com/repos/openblack/bw1-decomp/releases?per_page=100",
+      "release_assets_by_tag": {}
+    },
+    "openblack/bw1-patches": {
+      "commit": "d685304ecebf6c3d313b7234aa0b1b48aa59f4b5",
+      "url": "https://github.com/openblack/bw1-patches/tree/d685304ecebf6c3d313b7234aa0b1b48aa59f4b5",
+      "license_label": "NOASSERTION"
+    },
+    "openblack/bw1-setup": {
+      "commit": "a8c1540d339f5fa0ed591c1bee5033a3ceecab31",
+      "url": "https://github.com/openblack/bw1-setup/tree/a8c1540d339f5fa0ed591c1bee5033a3ceecab31",
+      "license_label": "MIT",
+      "tree_url": "https://api.github.com/repos/openblack/bw1-setup/git/trees/a8c1540d339f5fa0ed591c1bee5033a3ceecab31?recursive=1",
+      "tree_sha256": "580ac369c549c009a2a071b2af7ff954a12f71258928407c96963a691ff13844",
+      "blobs": 24,
+      "submodules": 0,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 0
+      },
+      "releases_url": "https://api.github.com/repos/openblack/bw1-setup/releases?per_page=100",
+      "release_assets_by_tag": {
+        "v1.0": 1
+      }
+    },
+    "openblack/openblack-assets": {
+      "commit": "39b5e7a95ddba0f71515a376953e97e235757ebf",
+      "url": "https://github.com/openblack/openblack-assets/tree/39b5e7a95ddba0f71515a376953e97e235757ebf",
+      "license_label": "GPL-3.0",
+      "tree_url": "https://api.github.com/repos/openblack/openblack-assets/git/trees/39b5e7a95ddba0f71515a376953e97e235757ebf?recursive=1",
+      "tree_sha256": "0258da22691978e597200e4777f9271bf05e7479134be0aedd28b8c1b2b8befa",
+      "blobs": 4,
+      "submodules": 0,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 1
+      },
+      "releases_url": "https://api.github.com/repos/openblack/openblack-assets/releases?per_page=100",
+      "release_assets_by_tag": {}
+    },
+    "openblack/openblack": {
+      "commit": "744c0febf53b128bebc82ba3782dac7be08ee3e6",
+      "url": "https://github.com/openblack/openblack/tree/744c0febf53b128bebc82ba3782dac7be08ee3e6",
+      "license_label": "GPL-3.0",
+      "tree_url": "https://api.github.com/repos/openblack/openblack/git/trees/744c0febf53b128bebc82ba3782dac7be08ee3e6?recursive=1",
+      "tree_sha256": "2118a2c03f2ddace2b46d83f4e0a051762b9b9d9965052452bc3bf4c8a854930",
+      "blobs": 502,
+      "submodules": 1,
+      "suffix_counts": {
+        ".exe": 0,
+        ".dll": 0,
+        ".iso": 0,
+        ".img": 0,
+        ".zip": 0,
+        ".chl": 0,
+        ".lnd": 0
+      },
+      "releases_url": "https://api.github.com/repos/openblack/openblack/releases?per_page=100",
+      "release_assets_by_tag": {
+        "v0.1.0": 15
+      }
+    }
+  },
+  "media_catalog_sha256": "96f33d993e079bd19de7bbb9c1ae3ac62dc2199cab0535d2f2a3db6bb3419057",
+  "local_archive_checks": [
+    {
+      "profile": "bw120",
+      "identifier": "black-white-win",
+      "containers": {
+        ".zip": "matched"
+      },
+      "all_containers_match": true,
+      "installed_version_verified": false
+    },
+    {
+      "profile": "bw120",
+      "identifier": "black-white-win",
+      "containers": {
+        ".zip": "matched"
+      },
+      "all_containers_match": true,
+      "installed_version_verified": false
+    },
+    {
+      "profile": "ci",
+      "identifier": "bnwci_202601",
+      "containers": {
+        ".ccd": "missing",
+        ".cue": "missing",
+        ".img": "missing",
+        ".sub": "missing",
+        ".zip": "incomparable"
+      },
+      "all_containers_match": false,
+      "installed_version_verified": false
+    }
+  ],
+  "installed_directories": {
+    "bw120": "empty",
+    "ci": "empty"
+  },
+  "installed_check_exit": {
+    "bw120": 1,
+    "ci": 1
+  }
+}

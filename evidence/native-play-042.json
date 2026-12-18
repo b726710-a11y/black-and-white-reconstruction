@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G2": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/bw_intro_sound_probe.py \"$ENGINE\" \"$WORLD\" \"$OBSERVED\" --live \"$LIVE\" --audio \"$AUDIO\"",
+        "observed": "Private cases 636 to 639 measured the camera release and the interface. Cases 648 and 649 compared 192 and 1092 operations. With frame phases zero and 90000 the hand transition was due at 669 and 670.",
+        "limit": "Only nine out of twelve lines are reached. The hand model is required at the next transition. Movie reload currently resets the scenario camera. Cue playback uses nominal time after restore."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "With 31 local clips, the client presented the post-movie trail and the first sound. Real-time Linux playback from frame 277 reached frame 1601 and saved turn 695. Manual steps with the scenario camera verified effect visibility. The earlier film journal resumed at the same dispatch.",
+        "limit": "Only nine out of twelve lines are reached. The hand model is required at the next transition. Movie reload currently resets the scenario camera. Cue playback uses nominal time after restore."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 304 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD_WITH_GOAL\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Qt and CLI created the same ZIP with a beacon, four terrain edits and a two-target rule. The Linux client saved the first mark and Win64 under Wine restored it. The crystal could light up and complete the objective. Reload restored the unlit crystal. A duplicate counted once. Selecting the second target completed the objective. Native replay and uninterrupted journals matched byte for byte.",
+        "limit": "One declarative BW objective and one dry-land beacon. No original campaign objective, arbitrary placement or Windows hardware acceptance."
+      }
+    },
+    "ci": {
+      "G2": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/ci_site_action_probe.py \"$ENGINE\" \"$OBS640\" \"$OBS641\" --distance",
+        "observed": "Paired cases 634 and 635 measured 563 and 567 stack operations. Cases 640 and 641 confirmed the distance and second work order. With geometry, 3547 conditional operations matched through event 413 in turn 17.",
+        "limit": "Calibrated draws and an extra conditional state are required. The foundation calculation only covers one model. No general construction or completion claim."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "The client displayed the first worker and the foundation requirement. The live process also accepted the second order with geometry. The old 041 save reopened at PC 105318 or 102230 and both generations survived a damaged journal.",
+        "limit": "Calibrated draws and an extra conditional state are required. The foundation calculation only covers one model. No general construction or completion claim."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 16 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "60c38f0fc702e72cab1602ba5468fca9ee90f987",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_mod_entry.py \"$KIT\" \"$REFERENCE\" \"$WORLD\" \"$BW_MOD\" \"$CI_MOD\"",
+        "observed": "Base, edited, base and edited routes reopened the same state on turn 8. Target height changed from 68.38 to 76.38. Both generations survived in each slot. All input files including audio stayed identical.",
+        "limit": "Linux SDK arguments and the packaged live process only. The graphical tests of each variant are independent. No general scripting or campaign save claim."
+      }
+    }
+  }
+}

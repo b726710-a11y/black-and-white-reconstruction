@@ -1,0 +1,898 @@
+{
+  "schema": 1,
+  "reference": "e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+  "snapshots": {
+    "before": {
+      "bw120": {
+        "target": "BW1W120",
+        "layers": {
+          "installed": {
+            "manifest_sha256": "d72d45272b8587e59d16847dae45af9054f68d1c6f8e87663b71727391ae8f70",
+            "rows": 987,
+            "bytes_counted": 510198806,
+            "distinct_payloads": 960,
+            "kinds": {
+              "audio": 1,
+              "executable": 9,
+              "image": 19,
+              "library": 22,
+              "other": 904,
+              "script": 1,
+              "text": 26,
+              "video": 5
+            },
+            "selected_extensions": {
+              ".exe": 9,
+              ".dll": 21,
+              ".sys": 1,
+              ".chl": 1,
+              ".lnd": 10,
+              ".l3d": 228,
+              ".anm": 13,
+              ".bik": 5,
+              ".sad": 37,
+              ".txt": 25
+            },
+            "distinct_chl": 1,
+            "imports": {
+              "tool": "GNU objdump version 2.46.1-1.fc44",
+              "images": 31,
+              "incomplete": 6,
+              "outcomes": {
+                "absent": 25,
+                "objdump_warning": 1,
+                "present_unresolved": 5
+              }
+            },
+            "crosscheck": {
+              "tool": "pefile 2024.8.26",
+              "wheel_sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+              "file_count": 31,
+              "incomplete_count": 1,
+              "agreement_counts": {
+                "agree": 30,
+                "different": 0,
+                "unavailable": 1
+              },
+              "delay_dlls": {
+                "advapi32.dll": 3,
+                "comctl32.dll": 2,
+                "comdlg32.dll": 2,
+                "ddraw.dll": 1,
+                "odbc32.dll": 1,
+                "ole32.dll": 2,
+                "oleaut32.dll": 2,
+                "oledlg.dll": 2,
+                "olepro32.dll": 2,
+                "shell32.dll": 3,
+                "urlmon.dll": 2,
+                "wininet.dll": 2,
+                "winspool.drv": 2,
+                "ws2_32.dll": 1,
+                "wsock32.dll": 1
+              },
+              "images_with_warnings": 2
+            }
+          }
+        },
+        "observed_static_imports": {
+          "legacy-media": [
+            "qmixer.dll"
+          ],
+          "legacy-platform": [
+            "dsetup.dll"
+          ],
+          "game-modules": [
+            "lhlogd.dll",
+            "lhlogr.dll",
+            "lhmultiplayerd.dll",
+            "lhmultiplayerr.dll"
+          ],
+          "legacy-runtime": [
+            "mfc42.dll",
+            "mfc42d.dll",
+            "msvcrt.dll",
+            "msvcrtd.dll"
+          ],
+          "system-api": [
+            "advapi32.dll",
+            "comctl32.dll",
+            "comdlg32.dll",
+            "gdi32.dll",
+            "imagehlp.dll",
+            "kernel32.dll",
+            "msacm32.dll",
+            "ole32.dll",
+            "oleaut32.dll",
+            "oledlg.dll",
+            "olepro32.dll",
+            "shell32.dll",
+            "user32.dll",
+            "version.dll",
+            "winmm.dll",
+            "winspool.drv",
+            "wsock32.dll"
+          ],
+          "unclassified": []
+        },
+        "versions": {
+          "BW1W100": {
+            "matching_input_digests": 4,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "lhlogr.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W110": {
+            "matching_input_digests": 2,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W120": {
+            "matching_input_digests": 2,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W130": {
+            "matching_input_digests": 2,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          }
+        },
+        "single_installed_set_matches": false
+      },
+      "ci": {
+        "target": "BW1WCI",
+        "layers": {
+          "installed": {
+            "manifest_sha256": "f3b42fd8c4f75f50994a5ff5450c7a23443b27c7126cb1ccc977eba0e6160a04",
+            "rows": 240,
+            "bytes_counted": 309404347,
+            "distinct_payloads": 238,
+            "kinds": {
+              "executable": 9,
+              "image": 36,
+              "library": 19,
+              "other": 161,
+              "script": 2,
+              "text": 13
+            },
+            "selected_extensions": {
+              ".exe": 9,
+              ".dll": 18,
+              ".sys": 1,
+              ".chl": 2,
+              ".lnd": 4,
+              ".l3d": 22,
+              ".anm": 4,
+              ".bik": 0,
+              ".sad": 32,
+              ".txt": 11
+            },
+            "distinct_chl": 1,
+            "imports": {
+              "tool": "GNU objdump version 2.46.1-1.fc44",
+              "images": 28,
+              "incomplete": 5,
+              "outcomes": {
+                "absent": 23,
+                "objdump_warning": 1,
+                "present_unresolved": 4
+              }
+            },
+            "crosscheck": {
+              "tool": "pefile 2024.8.26",
+              "wheel_sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+              "file_count": 28,
+              "incomplete_count": 1,
+              "agreement_counts": {
+                "agree": 27,
+                "different": 0,
+                "unavailable": 1
+              },
+              "delay_dlls": {
+                "advapi32.dll": 2,
+                "comctl32.dll": 1,
+                "comdlg32.dll": 1,
+                "ddraw.dll": 1,
+                "ole32.dll": 1,
+                "oleaut32.dll": 1,
+                "oledlg.dll": 1,
+                "olepro32.dll": 1,
+                "shell32.dll": 2,
+                "urlmon.dll": 1,
+                "wininet.dll": 1,
+                "winspool.drv": 1,
+                "ws2_32.dll": 1
+              },
+              "images_with_warnings": 2
+            }
+          }
+        },
+        "observed_static_imports": {
+          "legacy-media": [
+            "qmixer.dll"
+          ],
+          "legacy-platform": [
+            "ddraw.dll",
+            "dinput.dll",
+            "dsetup.dll",
+            "ifc22.dll",
+            "wearasr.dll"
+          ],
+          "game-modules": [
+            "lhaudiodllr.dll",
+            "lhdialoglib.dll",
+            "lhlogd.dll",
+            "lhlogr.dll",
+            "lhmultiplayerd.dll",
+            "lhmultiplayerr.dll"
+          ],
+          "legacy-runtime": [
+            "mfc42.dll",
+            "mfc42d.dll",
+            "msvcrt.dll",
+            "msvcrtd.dll"
+          ],
+          "system-api": [
+            "advapi32.dll",
+            "comctl32.dll",
+            "comdlg32.dll",
+            "gdi32.dll",
+            "imagehlp.dll",
+            "imm32.dll",
+            "kernel32.dll",
+            "msacm32.dll",
+            "ole32.dll",
+            "oleaut32.dll",
+            "oledlg.dll",
+            "olepro32.dll",
+            "shell32.dll",
+            "user32.dll",
+            "version.dll",
+            "winmm.dll",
+            "winspool.drv",
+            "wsock32.dll"
+          ],
+          "unclassified": []
+        },
+        "versions": {
+          "BW1WCI": {
+            "matching_input_digests": 4,
+            "expected": 5,
+            "parts": {
+              "CreatureIsle-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          }
+        },
+        "single_installed_set_matches": false
+      }
+    },
+    "after": {
+      "bw120": {
+        "target": "BW1W120",
+        "layers": {
+          "installed": {
+            "manifest_sha256": "ffdf4531533c2a3782134728cc841b0531eb0537fcd607c77c454e43894afd24",
+            "rows": 1013,
+            "bytes_counted": 526155365,
+            "distinct_payloads": 985,
+            "kinds": {
+              "audio": 1,
+              "executable": 11,
+              "image": 19,
+              "library": 26,
+              "other": 914,
+              "script": 2,
+              "text": 35,
+              "video": 5
+            },
+            "selected_extensions": {
+              ".exe": 11,
+              ".dll": 24,
+              ".sys": 2,
+              ".chl": 2,
+              ".lnd": 10,
+              ".l3d": 228,
+              ".anm": 13,
+              ".bik": 5,
+              ".sad": 37,
+              ".txt": 34
+            },
+            "distinct_chl": 2,
+            "imports": {
+              "tool": "GNU objdump version 2.46.1-1.fc44",
+              "images": 37,
+              "incomplete": 9,
+              "outcomes": {
+                "absent": 28,
+                "objdump_warning": 2,
+                "present_unresolved": 7
+              }
+            },
+            "crosscheck": {
+              "tool": "pefile 2024.8.26",
+              "wheel_sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+              "file_count": 37,
+              "incomplete_count": 2,
+              "agreement_counts": {
+                "agree": 35,
+                "different": 0,
+                "unavailable": 2
+              },
+              "delay_dlls": {
+                "advapi32.dll": 3,
+                "comctl32.dll": 2,
+                "comdlg32.dll": 2,
+                "ddraw.dll": 2,
+                "odbc32.dll": 1,
+                "ole32.dll": 2,
+                "oleaut32.dll": 2,
+                "oledlg.dll": 2,
+                "olepro32.dll": 2,
+                "shell32.dll": 3,
+                "urlmon.dll": 2,
+                "wininet.dll": 2,
+                "winspool.drv": 2,
+                "ws2_32.dll": 2,
+                "wsock32.dll": 1
+              },
+              "images_with_warnings": 4
+            }
+          }
+        },
+        "observed_static_imports": {
+          "legacy-media": [
+            "binkw32.dll",
+            "qmixer.dll"
+          ],
+          "legacy-platform": [
+            "ddraw.dll",
+            "dinput.dll",
+            "dsetup.dll",
+            "ifc22.dll",
+            "wearasr.dll"
+          ],
+          "game-modules": [
+            "lhaudiodllr.dll",
+            "lhdialoglib.dll",
+            "lhlogd.dll",
+            "lhlogr.dll",
+            "lhmultiplayerd.dll",
+            "lhmultiplayerr.dll"
+          ],
+          "legacy-runtime": [
+            "mfc42.dll",
+            "mfc42d.dll",
+            "msvcrt.dll",
+            "msvcrtd.dll"
+          ],
+          "system-api": [
+            "advapi32.dll",
+            "comctl32.dll",
+            "comdlg32.dll",
+            "gdi32.dll",
+            "imagehlp.dll",
+            "imm32.dll",
+            "kernel32.dll",
+            "msacm32.dll",
+            "ole32.dll",
+            "oleaut32.dll",
+            "oledlg.dll",
+            "olepro32.dll",
+            "shell32.dll",
+            "user32.dll",
+            "version.dll",
+            "winmm.dll",
+            "winspool.drv",
+            "wsock32.dll"
+          ],
+          "unclassified": []
+        },
+        "versions": {
+          "BW1W100": {
+            "matching_input_digests": 2,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "lhlogr.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W110": {
+            "matching_input_digests": 2,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W120": {
+            "matching_input_digests": 4,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          },
+          "BW1W130": {
+            "matching_input_digests": 4,
+            "expected": 5,
+            "parts": {
+              "runblack-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          }
+        },
+        "single_installed_set_matches": false
+      },
+      "ci": {
+        "target": "BW1WCI",
+        "layers": {
+          "installed": {
+            "manifest_sha256": "f3b42fd8c4f75f50994a5ff5450c7a23443b27c7126cb1ccc977eba0e6160a04",
+            "rows": 240,
+            "bytes_counted": 309404347,
+            "distinct_payloads": 238,
+            "kinds": {
+              "executable": 9,
+              "image": 36,
+              "library": 19,
+              "other": 161,
+              "script": 2,
+              "text": 13
+            },
+            "selected_extensions": {
+              ".exe": 9,
+              ".dll": 18,
+              ".sys": 1,
+              ".chl": 2,
+              ".lnd": 4,
+              ".l3d": 22,
+              ".anm": 4,
+              ".bik": 0,
+              ".sad": 32,
+              ".txt": 11
+            },
+            "distinct_chl": 1,
+            "imports": {
+              "tool": "GNU objdump version 2.46.1-1.fc44",
+              "images": 28,
+              "incomplete": 5,
+              "outcomes": {
+                "absent": 23,
+                "objdump_warning": 1,
+                "present_unresolved": 4
+              }
+            },
+            "crosscheck": {
+              "tool": "pefile 2024.8.26",
+              "wheel_sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+              "file_count": 28,
+              "incomplete_count": 1,
+              "agreement_counts": {
+                "agree": 27,
+                "different": 0,
+                "unavailable": 1
+              },
+              "delay_dlls": {
+                "advapi32.dll": 2,
+                "comctl32.dll": 1,
+                "comdlg32.dll": 1,
+                "ddraw.dll": 1,
+                "ole32.dll": 1,
+                "oleaut32.dll": 1,
+                "oledlg.dll": 1,
+                "olepro32.dll": 1,
+                "shell32.dll": 2,
+                "urlmon.dll": 1,
+                "wininet.dll": 1,
+                "winspool.drv": 1,
+                "ws2_32.dll": 1
+              },
+              "images_with_warnings": 2
+            }
+          }
+        },
+        "observed_static_imports": {
+          "legacy-media": [
+            "qmixer.dll"
+          ],
+          "legacy-platform": [
+            "ddraw.dll",
+            "dinput.dll",
+            "dsetup.dll",
+            "ifc22.dll",
+            "wearasr.dll"
+          ],
+          "game-modules": [
+            "lhaudiodllr.dll",
+            "lhdialoglib.dll",
+            "lhlogd.dll",
+            "lhlogr.dll",
+            "lhmultiplayerd.dll",
+            "lhmultiplayerr.dll"
+          ],
+          "legacy-runtime": [
+            "mfc42.dll",
+            "mfc42d.dll",
+            "msvcrt.dll",
+            "msvcrtd.dll"
+          ],
+          "system-api": [
+            "advapi32.dll",
+            "comctl32.dll",
+            "comdlg32.dll",
+            "gdi32.dll",
+            "imagehlp.dll",
+            "imm32.dll",
+            "kernel32.dll",
+            "msacm32.dll",
+            "ole32.dll",
+            "oleaut32.dll",
+            "oledlg.dll",
+            "olepro32.dll",
+            "shell32.dll",
+            "user32.dll",
+            "version.dll",
+            "winmm.dll",
+            "winspool.drv",
+            "wsock32.dll"
+          ],
+          "unclassified": []
+        },
+        "versions": {
+          "BW1WCI": {
+            "matching_input_digests": 4,
+            "expected": 5,
+            "parts": {
+              "CreatureIsle-decrypted.exe": {
+                "matched": {},
+                "different": {
+                  "installed": 1
+                },
+                "sha256_conflict": false
+              },
+              "LHaudiodllR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHLogR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHMultiplayerR.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              },
+              "LHDialogLib.dll": {
+                "matched": {
+                  "installed": 1
+                },
+                "different": {},
+                "sha256_conflict": false
+              }
+            }
+          }
+        },
+        "single_installed_set_matches": false
+      }
+    }
+  }
+}

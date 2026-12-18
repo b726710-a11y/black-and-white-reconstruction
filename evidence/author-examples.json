@@ -1,0 +1,121 @@
+{
+  "scope": "original synthetic examples only, no execution of CHL",
+  "results": {
+    "bw120-txt": {
+      "profile": "bw120",
+      "chl_version": 7,
+      "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "mode": "compile",
+      "source_sha256": "fdee5173c09e4721d3b647938358187b481298ef456df11abcdd0cccb63031ba",
+      "script_sha256": "fa503cf128d7eeb1cbf0ab54999a3270442d2f1e67aa228b2a6a2a5ff44c7c18",
+      "script_bytes": 402,
+      "roundtrip_sha256": "2b7ec1f0272537060a7019012a2376bacebf831ae3bd291b5b34832fc54c38c4",
+      "reassembly_sha256": "375f008f149e39ad61011b4233736277c2c89549e8b0995d567d4e8b860776c6",
+      "reassembly_exact": false,
+      "comparison": {
+        "classification": "source_lines_only",
+        "changed_bytes": 16
+      },
+      "stats": {
+        "profile": "bw120",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+        "chl_version": 7,
+        "files": 1,
+        "scripts": 1,
+        "global_slots": 0,
+        "instructions": 16,
+        "native_calls": 0,
+        "distinct_opcodes": 9,
+        "distinct_native_ids": 0,
+        "control_notices": 1
+      }
+    },
+    "ci-txt": {
+      "profile": "ci",
+      "chl_version": 8,
+      "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "mode": "compile",
+      "source_sha256": "fdee5173c09e4721d3b647938358187b481298ef456df11abcdd0cccb63031ba",
+      "script_sha256": "9c1e0f1dd4617914604732a09fea4a3f7a74c3758c15c4d014302a4d5a10668c",
+      "script_bytes": 4568,
+      "roundtrip_sha256": "597cab2372b41a5451d4f2e9a301623291e5e9858198cf3c2addb9c4371a5cee",
+      "reassembly_sha256": "8469ae08a118eaf04016923df03e1016349bb20c7e2110d64f8b5aaf07b06f76",
+      "reassembly_exact": false,
+      "comparison": {
+        "classification": "source_lines_only",
+        "changed_bytes": 18
+      },
+      "stats": {
+        "profile": "ci",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+        "chl_version": 8,
+        "files": 1,
+        "scripts": 1,
+        "global_slots": 0,
+        "instructions": 18,
+        "native_calls": 0,
+        "distinct_opcodes": 11,
+        "distinct_native_ids": 0,
+        "control_notices": 1
+      }
+    },
+    "bw120-asm": {
+      "profile": "bw120",
+      "chl_version": 7,
+      "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "mode": "assemble",
+      "source_sha256": "ca5c318b33001f5013b58362e21790a18d10118b526182171f29a1bc1d7bae71",
+      "script_sha256": "3d78736257edc565d4f80944033b1679cedf660ec1f0a983581fbe3402893f11",
+      "script_bytes": 180,
+      "roundtrip_sha256": "170bfac77f3fb2b077c70434d3645acfb4fbf4fe2961c8e8d5c08a3f14c5f175",
+      "reassembly_sha256": "3d473829e140e9d8c6751e2cbc36cc23df507524d45b9ed50706286cc87611ac",
+      "reassembly_exact": false,
+      "comparison": {
+        "classification": "source_lines_only",
+        "changed_bytes": 5
+      },
+      "stats": {
+        "profile": "bw120",
+        "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+        "chl_version": 7,
+        "files": 1,
+        "scripts": 1,
+        "global_slots": 0,
+        "instructions": 5,
+        "native_calls": 0,
+        "distinct_opcodes": 4,
+        "distinct_native_ids": 0,
+        "control_notices": 1
+      }
+    },
+    "ci-asm": {
+      "profile": "ci",
+      "chl_version": 8,
+      "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "mode": "assemble",
+      "source_sha256": "ca5c318b33001f5013b58362e21790a18d10118b526182171f29a1bc1d7bae71",
+      "script_sha256": "c1da165189c706f192b865961250c3101f56ec989e7717cf26829716392ec95b",
+      "script_bytes": 4306,
+      "roundtrip_sha256": "c3d637cce30e49874856a733f66e08deb208b236bcd72080645379bdc051c3fa",
+      "reassembly_sha256": "30509ed7345f4f42dcc44161bbf1b38be603b596fb1cf43072e39495f3ff8eb5",
+      "reassembly_exact": false,
+      "comparison": {
+        "classification": "source_lines_only",
+        "changed_bytes": 5
+      },
+      "stats": {
+        "profile": "ci",
+        "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+        "chl_version": 8,
+        "files": 1,
+        "scripts": 1,
+        "global_slots": 0,
+        "instructions": 5,
+        "native_calls": 0,
+        "distinct_opcodes": 4,
+        "distinct_native_ids": 0,
+        "control_notices": 1
+      }
+    }
+  }
+}

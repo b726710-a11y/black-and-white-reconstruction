@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 3600,
+        "people": 14,
+        "power": "HEAL",
+        "tribe": "GREEK",
+        "wood": 2200
+      },
+      "x": 2980,
+      "z": 1920
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 2880,
+      "z": 1880
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 3040,
+      "z": 1980
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 3,
+        "trees": 26
+      },
+      "x": 2900,
+      "z": 2020
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 3100,
+      "z": 2020
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 10,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 800
+      },
+      "x": 2340,
+      "z": 2500
+    }
+  ],
+  "land": "coves",
+  "title": "Golful de chihlimbar",
+  "version": "bw-skirmish/1"
+}

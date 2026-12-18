@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G2": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/bw_wait_probe.py \"$ENGINE\" \"$LEVEL\" \"$EDITOR\" \"$LND\" \"$OBSERVED\" --guarded",
+        "observed": "The independent guarded wait control matched pulses through turn 231 and 807 instructions. The two waits of 3.5 seconds after different guards took 35 and 31 updates.",
+        "limit": "The live entry reaches the listener at PC 53291 on turn 174. The subsequent wake at 194 is verified only in the independent control."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display",
+        "observed": "C showed the sampled eye and focus, V followed a moving resident. The final facing at turn 159 was 55 towards 53. The redirected camera advanced until 174.",
+        "limit": "The live entry reaches the listener at PC 53291 on turn 174. The subsequent wake at 194 is verified only in the independent control. The geometry is provisional."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later rendered state at turn 174 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_flight_upgrade.py \"$OLD\" \"$LIVE\" \"$MANUAL\" \"$TIMED\"",
+        "observed": "The manual 028 save reopened unchanged. Separate slots with two different frame phases retained the selection and recovered distinct poses at 159. Both reopened after saving turn 174.",
+        "limit": "Only these openings. A divergent old terminal needs the matching application or an earlier compatible generation."
+      }
+    },
+    "ci": {
+      "G2": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/ci_unit_scale_probe.py \"$ENGINE\" \"$LEVEL\" \"$EDITOR\" \"$LND\" \"$OBSERVED\"",
+        "observed": "The native prefixes matched 71, 74 and 74 operations before the strength reads in three independent cases. A scripted scale of 1 in the last two cases coexisted with 0.25 in closed records.",
+        "limit": "The initial strength draw at PC 108468 is unverified. Only the opening with two supplied draws and display timing reaches this point."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "Tab reached the named creature and two town flags. The alignment was -0.7, the live scale was 1 and hiding each marker independently changed its projected pixels.",
+        "limit": "The initial strength draw at PC 108468 is unverified. Only the opening with two supplied draws and display timing reaches this point. The geometry is provisional."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later rendered state at turn 16 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "5b164c059bd3f5064417fdf14e6c06f7db743e88",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_flight_upgrade.py \"$OLD\" \"$LIVE\" \"$MANUAL\" \"$TIMED\"",
+        "observed": "The 028 display-clock journal reopened at 15. The divergent terminal was refused. The prior generation survived until explicit save, then the new terminal reopened.",
+        "limit": "Only these openings. A divergent old terminal needs the matching application or an earlier compatible generation."
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+name: Linux regression
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Install test dependencies
+        run: |
+          set -euo pipefail
+          timeout 60s sudo apt-get -q update
+          # The import dialog runs Python with -Es and ignores PYTHONPATH.
+          timeout 60s sudo apt-get -q install -y --no-install-recommends libegl1 libgl1 libxkbcommon0 desktop-file-utils python3-pil python3-numpy
+          /usr/bin/python3 -Es -c 'from PIL import Image; import numpy'
+          timeout 70s python3 -m pip install --only-binary=:all: --target "$RUNNER_TEMP/qt" "PySide6-Essentials==6.8.3"
+          echo "PYTHONPATH=$RUNNER_TEMP/qt" >> "$GITHUB_ENV"
+      - name: Try the public quick start
+        run: timeout 90s /usr/bin/python3 -IB tools/first_run.py
+      - name: Verify tools, editors, all map archives and native simulation
+        run: timeout 348s /usr/bin/python3 tools/anti_regression.py
+      - name: Check offline PE tools with authored fixtures
+        run: |
+          set -euo pipefail
+          timeout 60s python3 -m pip install --only-binary=:all: --target "$RUNNER_TEMP/pe" -r tools/pe-requirements.txt
+          PYTHONPATH="$RUNNER_TEMP/pe" timeout 28s python3 -B -m unittest discover -s tests -p pe_optional.py -q

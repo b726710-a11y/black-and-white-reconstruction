@@ -1,0 +1,76 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-16",
+  "revision": "db69b71f3dae163dc262f197fd013680a5c7cd02",
+  "origin": "generated synthetic inputs",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER",
+    "python -IB tools/check_schedule.py READER",
+    "python -IB tools/check_ci.py READER"
+  ],
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 16.2.1",
+      "engine": "C++20 native reader",
+      "sha256": "ae0adf5e1cbb8fa0c236d18f4edba5d81b054b84348f3de13909fe6b4c1d70bb"
+    },
+    {
+      "platform": "Fedora x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "Win64 console under Wine 11.23 Staging",
+      "sha256": "5a10e193b200894685b83bc4c3e3a115bc315c21f5b58a4b7ad5c178398200ea"
+    }
+  ],
+  "identical_checks": 338,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 142,
+      "sha256": "3a3fc40ad2d208c084b23c6f5a4d32753a90f6279fffe8ef1b4f2890028b63c4"
+    },
+    {
+      "profile": "ci",
+      "probes": 53,
+      "sha256": "abfdf1e1b3832f5252fe4eb77cab9d22db787c1d0c18dc951c1515e5340eee9b"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "native_windows": "unverified for this revision",
+  "interactive_windows": "unverified",
+  "limits": "No game files used in these checks. Campaigns, full world recovery, executable reconstruction and visual play remain open.",
+  "schedule": {
+    "probes": 33,
+    "sha256": "3262cb495dc1d6a530f0dbbb906461e0fc0b2d428f73e7b2d45e3109873b3e19",
+    "profiles": [
+      "ci",
+      "bw120 rejection"
+    ],
+    "scope": "Synthetic checks for two runnable siblings, one sleeping task, array boundaries and a cold restart. No installed game data."
+  },
+  "previous_revision": "d0189aa869da0142a5e64aa8e2dc110b6fbf5be4",
+  "prior_check_hashes_unchanged": true,
+  "ci": {
+    "profile": "ci",
+    "probes": 22,
+    "sha256": "1c72ead93e98b49e3e3d64b5578c904d477c81e80376aa6c243ab16f50205fad",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated checks for scoped request handles and help settings. Two synthetic cold resumes. No installed game data."
+  }
+}

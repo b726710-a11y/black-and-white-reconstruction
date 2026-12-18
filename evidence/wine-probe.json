@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-15",
+  "wine": "wine-11.21 (Staging)",
+  "xp_snapshot_access": "read-only FUSE, files limited to 128 MiB per read source",
+  "commercial_test": "offline bubblewrap, temporary Wine prefix without XP registry, separate Xvfb Mesa display",
+  "games": {
+    "bw120": {
+      "exe_sha256": "8b950ab537e77b32c22affea8d2e3dc6e8e62155d9f68a6a82d2a1114c4775ca",
+      "selected_pe_imports": {
+        "ddraw.dll": [
+          "DirectDrawCreateEx"
+        ],
+        "dinput.dll": [
+          "DirectInputCreateA"
+        ]
+      },
+      "unchanged_x86": true,
+      "wine_attempts": [
+        {
+          "mode": "files_only",
+          "dir_d_ok": true,
+          "drive_label_visible": false,
+          "window": "Cannot locate the CD-ROM",
+          "observed_seconds": [
+            2,
+            6,
+            11
+          ],
+          "cutoff_seconds": 14,
+          "timeout_exit": 124,
+          "last_screen_sha256": "671810c9125bb671868124601963129b7204051cafba11ad79a331d20edb2ab9",
+          "menu_verified": false
+        },
+        {
+          "mode": "files_and_readonly_iso",
+          "dir_d_ok": true,
+          "drive_label_visible": false,
+          "window": "Cannot locate the CD-ROM",
+          "observed_seconds": [
+            2,
+            6,
+            11
+          ],
+          "cutoff_seconds": 14,
+          "timeout_exit": 124,
+          "last_screen_sha256": "671810c9125bb671868124601963129b7204051cafba11ad79a331d20edb2ab9",
+          "menu_verified": false
+        }
+      ]
+    },
+    "ci": {
+      "exe_sha256": "c15a2b65bd5f4696d8390a411955c6a11eb4e2f5bd200813b8ea2e8a331db4b8",
+      "selected_pe_imports": {
+        "ddraw.dll": [
+          "DirectDrawEnumerateA"
+        ],
+        "dinput.dll": [
+          "DirectInputCreateA"
+        ]
+      },
+      "unchanged_x86": true,
+      "wine_attempts": [
+        {
+          "mode": "files_only",
+          "dir_d_ok": true,
+          "drive_label_visible": false,
+          "window": "Cannot locate the CD-ROM",
+          "observed_seconds": [
+            2,
+            6,
+            11
+          ],
+          "cutoff_seconds": 14,
+          "timeout_exit": 124,
+          "last_screen_sha256": "632e3262cf4b170905e5bc197d9f6199b28826b58b7142ddc6eaafd924897215",
+          "menu_verified": false
+        },
+        {
+          "mode": "files_and_readonly_iso",
+          "dir_d_ok": true,
+          "drive_label_visible": false,
+          "window": "Cannot locate the CD-ROM",
+          "observed_seconds": [
+            2,
+            6,
+            11
+          ],
+          "cutoff_seconds": 14,
+          "timeout_exit": 124,
+          "last_screen_sha256": "632e3262cf4b170905e5bc197d9f6199b28826b58b7142ddc6eaafd924897215",
+          "menu_verified": false
+        }
+      ]
+    }
+  },
+  "independent_probe": {
+    "source": "platform/dx7.c",
+    "source_sha256": "b2c13189dd4bac7f75e2a62cbf762632c7347c6d37ffb90f91403327ebad9dec",
+    "display": "local X11, hidden window, Direct3D7 HAL, separate prefix",
+    "results": [
+      {
+        "sha256": "1c9622e941be0f59a7dbd661ddb36d712c936f1117557e45916be25564f458bd",
+        "bits": 32,
+        "adapters": 1,
+        "vendor_id": 4318,
+        "device_id": 9348,
+        "triangle": 1176,
+        "background": 2920,
+        "position_errors": 0,
+        "mouse_created": true
+      },
+      {
+        "sha256": "4ca21522553705a3ca2415a0ad5e6f6fcf829817b273d91ec0d531eb4c6b7d2b",
+        "bits": 64,
+        "adapters": 1,
+        "vendor_id": 4318,
+        "device_id": 9348,
+        "triangle": 1176,
+        "background": 2920,
+        "position_errors": 0,
+        "mouse_created": true
+      }
+    ],
+    "negative": {
+      "change": "second vertex x=36 instead of 56",
+      "exit_code": 1,
+      "bits": 32,
+      "adapters": 1,
+      "vendor_id": 4318,
+      "device_id": 9348,
+      "triangle": 708,
+      "background": 3388,
+      "position_errors": 360,
+      "mouse_created": true
+    }
+  }
+}

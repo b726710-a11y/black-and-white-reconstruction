@@ -1,0 +1,59 @@
+{
+  "scope": "standalone synthetic offscreen check, Fedora x86_64",
+  "packages": {
+    "sdl3.rpm": {
+      "url": "https://mirrors.nxthost.com/fedora/updates/44/Everything/x86_64/Packages/s/SDL3-devel-3.4.20-1.fc44.x86_64.rpm",
+      "sha256": "54cf51844bfc3e46654a553b7227eb2d1bb224fcf7490d5c774802739eea6621",
+      "license": "Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 OR MIT)"
+    },
+    "slang.tar.gz": {
+      "url": "https://github.com/shader-slang/slang/releases/download/v2026.24/slang-2026.24-linux-x86_64-glibc-2.27.tar.gz",
+      "sha256": "4aa3dffeaa894160ea59ef0372437474b6ee835ea533cced15258a95c59892ab",
+      "license": "Apache-2.0 WITH LLVM-exception, see bundled third-party-notices"
+    }
+  },
+  "rpm_signature_verified": "36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6",
+  "runtime_sdl3": "3.4.20-1.fc44",
+  "sdl_version_number": 3004020,
+  "compiler": "c++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+  "slangc": "2026.24",
+  "commands": [
+    [
+      "./bin/slangc",
+      "check.slang",
+      "-target",
+      "spirv",
+      "-entry",
+      "main",
+      "-o",
+      "check.spv"
+    ],
+    [
+      "/usr/bin/c++",
+      "-std=c++23",
+      "-I",
+      "usr/include",
+      "check.cpp",
+      "-l:libSDL3.so.0",
+      "-o",
+      "check"
+    ],
+    [
+      "./check"
+    ]
+  ],
+  "source_sha256": {
+    "check.cpp": "04d4c0e21cef8a674a0f884f86969195daa6428bff6d1ae75f32075dfa1e0816",
+    "check.slang": "039d8fad6c1b9f4d51de9ad3cb31ea8014e41e779cefbc67232b3a739f1cb5e4"
+  },
+  "spirv_sha256": "72a67af18d2ad264ee63337bbfd4c3fc702eeba97721a4358e9b85ecd6ac0c8f",
+  "spirv_bytes": 776,
+  "executable_sha256": "c7b60abb151b406baf9b814e496e306f58c44f72d2a60fe7e5980b2d12451b69",
+  "gpu_backend": "vulkan",
+  "device": "NVIDIA GeForce RTX 3070",
+  "sdl_driver_version": "620.70.6.0",
+  "format": "RGBA8_UNORM",
+  "green_clear_magenta_compute": true,
+  "pixels_checked": 16,
+  "pixels_matching": 16
+}

@@ -1,0 +1,244 @@
+{
+  "domain": "sdk",
+  "origin": "original synthetic fixtures only",
+  "date": "2026-12-16",
+  "reader_revision": "48f2985bcd6abcc58ecebf59ca8a99ee911e1be4",
+  "windows_zip_sha256": "284920a14e527e04e8bef63560db6abe9e1bb6b6f176efcc75aa9fba0bda6936",
+  "linux_clean_clone": {
+    "unit": 232,
+    "editor_and_maps": 25,
+    "lab": 8,
+    "workshop": 3,
+    "archive_hashes": 12,
+    "timing_comparisons": 24
+  },
+  "hosts": [
+    {
+      "os": "Linux",
+      "arch": "x86_64",
+      "session": "Fedora, offscreen Qt and isolated virtual display",
+      "reader_sha256": "a44269e99e8007cc94f3f7a6972907fab312ad02f802be0039bf3980a4fb87d4",
+      "compiler": "g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+      "export_sha256": "b9c1b4074eff3e9ceb001126911d26c4fe6aabb0b70b06f5598d741861766024",
+      "godot": "4.8",
+      "kit_manifest_sha256": "2a311b5c06ff352c2c3fdd9d6a9e6e0124799fc87384757e8b95d220b71e0611",
+      "qt": {
+        "system": "Linux",
+        "backend": "offscreen",
+        "automated": true,
+        "human": false,
+        "dialogs": "Qt",
+        "editions": [
+          {
+            "profile": "bw120",
+            "slot": true,
+            "backup": true,
+            "restore": true,
+            "invalid_refused": true,
+            "frame": [
+              772,
+              502
+            ]
+          },
+          {
+            "profile": "ci",
+            "slot": true,
+            "backup": true,
+            "restore": true,
+            "invalid_refused": true,
+            "frame": [
+              772,
+              502
+            ]
+          }
+        ]
+      },
+      "level": [
+        {
+          "profile": "bw120",
+          "probes": 44,
+          "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+        },
+        {
+          "profile": "ci",
+          "probes": 44,
+          "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+        }
+      ],
+      "world": [
+        {
+          "profile": "bw120",
+          "probes": 46,
+          "sha256": "2b66c967dce725d4e8ed5e8de2b50882125559a83f4f3e1d0c54688d21134f1b"
+        },
+        {
+          "profile": "ci",
+          "probes": 47,
+          "sha256": "9067222e9e9f2a646279828ee2f10b9dcc1bc26580452cadb1336ba7cc31eedc"
+        }
+      ],
+      "result": "pass"
+    },
+    {
+      "os": "Windows",
+      "arch": "x86_64",
+      "session": "Windows 11 Home 10.0.26300, SSH Session 0",
+      "reader_sha256": "43605bb447293787ce13817c24497a98637cfaad1c6c3a37eb4e1d824fb7192d",
+      "compiler": "Zig 0.15.2 x86_64-windows-gnu",
+      "export_sha256": "a89f54b68e9e29cee45446021121ccfcaa36b4ec4d51fe116c68f4e55770ab7d",
+      "godot": "4.8",
+      "kit_manifest_sha256": "a189f2da0de8654a12f19f8410d575022be3b82e7c50707abf7610fc26af1de0",
+      "qt": {
+        "system": "Windows",
+        "backend": "windows",
+        "automated": true,
+        "human": false,
+        "dialogs": "Qt",
+        "editions": [
+          {
+            "profile": "bw120",
+            "slot": true,
+            "backup": true,
+            "restore": true,
+            "invalid_refused": true,
+            "frame": [
+              772,
+              502
+            ]
+          },
+          {
+            "profile": "ci",
+            "slot": true,
+            "backup": true,
+            "restore": true,
+            "invalid_refused": true,
+            "frame": [
+              772,
+              502
+            ]
+          }
+        ]
+      },
+      "level": [
+        {
+          "profile": "bw120",
+          "probes": 44,
+          "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+        },
+        {
+          "profile": "ci",
+          "probes": 44,
+          "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+        }
+      ],
+      "world": [
+        {
+          "profile": "bw120",
+          "probes": 46,
+          "sha256": "2b66c967dce725d4e8ed5e8de2b50882125559a83f4f3e1d0c54688d21134f1b"
+        },
+        {
+          "profile": "ci",
+          "probes": 47,
+          "sha256": "9067222e9e9f2a646279828ee2f10b9dcc1bc26580452cadb1336ba7cc31eedc"
+        }
+      ],
+      "result": "pass"
+    }
+  ],
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER",
+    "python -IB check_recovery.py .",
+    "python -IB tools/check_center_gui.py .",
+    "python -IB tools/check_viewer.py KIT",
+    "python -IB tools/check_creator.py KIT --markers --send NEW",
+    "python -IB tools/check_creator.py KIT --markers --receive COPY"
+  ],
+  "recovery": {
+    "bw120": {
+      "passed": true,
+      "entry_blocked": true,
+      "saved_cursor_checked": true,
+      "waiting_preserved": true,
+      "program_sha256": "ea0b0353621ab9909ca79db5570d5f256ea37afdce890ea3f6d1ae1085a498a3",
+      "state_sha256": "5c2d15efae2c38177c186b1226fbee87bdd343e4fec58142d3b2e72ce9fdb895",
+      "backup_sha256": "d9a69b3c7820d5dd006ce2679df7b399829cc3d0261b08e56c1b6cb7269e544b",
+      "files": 5
+    },
+    "ci": {
+      "passed": true,
+      "entry_blocked": true,
+      "saved_cursor_checked": true,
+      "waiting_preserved": true,
+      "program_sha256": "f268df5d76a9fa3cbfbcdcc2a17a50b1da4be09c0abbab62290bad34ee3eb7d3",
+      "state_sha256": "a8850f66092c0318187071d1235b33510b71919af2fd9d7cb9d2d2f9ae412fd8",
+      "backup_sha256": "b67582d84e22dc39fa5188b41345248649ec035193b6ea9baeb128e47210de6c",
+      "files": 13
+    }
+  },
+  "viewer": {
+    "bw120": {
+      "passed": true,
+      "geometry_sha256": "6ae7040c179bb2e328b141ee47bd9cd3bccd5a9ab583858f4adc89c9eead9d9a",
+      "viewport": [
+        992,
+        696
+      ],
+      "sequence": [
+        "bw120",
+        "ci",
+        "bw120"
+      ]
+    },
+    "ci": {
+      "passed": true,
+      "geometry_sha256": "f370dc64be61b6aa3e25f43e6ae990fd10a8d380b8c91c8269a294e8e3543b52",
+      "viewport": [
+        992,
+        696
+      ],
+      "sequence": [
+        "ci",
+        "bw120",
+        "ci"
+      ]
+    }
+  },
+  "creator_exchange": {
+    "bw120": {
+      "passed": true,
+      "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+      "migrated": 16,
+      "reward": 6,
+      "conflict_steps": [
+        5,
+        9,
+        5
+      ],
+      "model_height": 3,
+      "marker_x": true
+    },
+    "ci": {
+      "passed": true,
+      "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+      "migrated": 16,
+      "reward": 6,
+      "conflict_steps": [
+        5,
+        9,
+        5
+      ],
+      "model_height": 3,
+      "marker_x": true
+    }
+  },
+  "round_trip": {
+    "Primul pachet.zip": "dbb6866995691a90acf941c5406ab07ab190220ce2c5c6ca79a04f2415735716",
+    "Regulă.zip": "2fa9fcb1fb118c6dd165729157a93f05a1ed6d4383ff36c8f7c87575d98bd559",
+    "bw120.state": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+    "ci.state": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190"
+  },
+  "warning": "Windows Qt logged a denied DPI awareness change. No interactive DPI or focus acceptance.",
+  "limits": "Automated SDK checks only. No human acceptance, commercial campaigns, or complete world simulation."
+}

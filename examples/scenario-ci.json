@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scenario": "synthetic-counter",
+  "profile": "ci",
+  "provenance": "synthetic",
+  "mode": "exact",
+  "build_sha256": "28ad4d44501cf6b5aacfa96c7542c627fa5b369e791bc50198278df05824d7fa",
+  "initial_state_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+  "duration_ms": 100,
+  "events": [
+    {"at_ms": 0, "kind": "observe", "name": "count", "value": 3},
+    {"at_ms": 20, "kind": "input", "name": "add", "value": 2},
+    {"at_ms": 50, "kind": "observe", "name": "count", "value": 5}
+  ]
+}

@@ -1,0 +1,26 @@
+begin script Collect(roofCount, dryDays)
+    waterYield = roofCount * 3 - dryDays
+start
+    waterYield = waterYield + 1
+end script Collect
+
+begin script Orchard
+    roofs = 2
+    groves = 3
+start
+    run script Collect(roofs + 2, groves)
+    groves = groves + 1
+end script Orchard
+
+begin script AdjustWater(unitsNow, unitLimit, unitDelta)
+    unitsLeft = unitsNow + unitDelta
+start
+    if unitsLeft < 0
+        unitsLeft = 0
+    end if
+    if unitsLeft > unitLimit
+        unitsLeft = unitLimit
+    end if
+end script AdjustWater
+
+run script Orchard

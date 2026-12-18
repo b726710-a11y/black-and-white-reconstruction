@@ -1,0 +1,99 @@
+{
+  "compared_with_java": [
+    "chl_version",
+    "scripts",
+    "global_slots",
+    "instructions",
+    "native_calls",
+    "distinct_native_ids",
+    "distinct_opcodes"
+  ],
+  "distinct_contents": {
+    "0cc4cf1c0a84a3aefef3f091cb5bddbe4b036d4b451579a9e9099531ed7ff9b9": {
+      "autorun": 1,
+      "backward_or_self": 5937,
+      "chl_version": 7,
+      "control_notices": 0,
+      "distinct_call_targets": 449,
+      "distinct_native_ids": 327,
+      "distinct_opcodes": 28,
+      "executed": false,
+      "global_slots": 398,
+      "handlers": 950,
+      "initializers": 0,
+      "instructions": 157160,
+      "java_revision": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "jumps": 12876,
+      "native_calls": 31510,
+      "profile": "bw120",
+      "script_calls": 996,
+      "scripts": 514,
+      "task_variables": 0
+    },
+    "62b178c9c6c1edff28a62b7d8c534681a724db6e844186f9a586e95f223146e0": {
+      "autorun": 1,
+      "backward_or_self": 5931,
+      "chl_version": 7,
+      "control_notices": 0,
+      "distinct_call_targets": 449,
+      "distinct_native_ids": 323,
+      "distinct_opcodes": 28,
+      "executed": false,
+      "global_slots": 394,
+      "handlers": 950,
+      "initializers": 0,
+      "instructions": 156778,
+      "java_revision": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "jumps": 12808,
+      "native_calls": 31460,
+      "profile": "bw120",
+      "script_calls": 995,
+      "scripts": 514,
+      "task_variables": 0
+    },
+    "8e7459788571c359b24a8294ea40e8327558e32221c926bb9255231bf9926e63": {
+      "autorun": 0,
+      "backward_or_self": 4082,
+      "chl_version": 8,
+      "control_notices": 0,
+      "distinct_call_targets": 387,
+      "distinct_native_ids": 268,
+      "distinct_opcodes": 39,
+      "executed": false,
+      "global_slots": 681,
+      "handlers": 854,
+      "initializers": 682,
+      "instructions": 145171,
+      "java_revision": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "jumps": 11022,
+      "native_calls": 24368,
+      "profile": "ci",
+      "script_calls": 866,
+      "scripts": 452,
+      "task_variables": 0
+    }
+  },
+  "schema": 1,
+  "scope": "CHL structure only, offline snapshots, no script execution",
+  "snapshots": {
+    "installed": {
+      "bw120": {
+        "primary": "62b178c9c6c1edff28a62b7d8c534681a724db6e844186f9a586e95f223146e0"
+      },
+      "ci": {
+        "batch": "8e7459788571c359b24a8294ea40e8327558e32221c926bb9255231bf9926e63",
+        "primary": "8e7459788571c359b24a8294ea40e8327558e32221c926bb9255231bf9926e63"
+      }
+    },
+    "patched": {
+      "bw120": {
+        "backup": "62b178c9c6c1edff28a62b7d8c534681a724db6e844186f9a586e95f223146e0",
+        "primary": "0cc4cf1c0a84a3aefef3f091cb5bddbe4b036d4b451579a9e9099531ed7ff9b9"
+      },
+      "ci": {
+        "batch": "8e7459788571c359b24a8294ea40e8327558e32221c926bb9255231bf9926e63",
+        "primary": "8e7459788571c359b24a8294ea40e8327558e32221c926bb9255231bf9926e63"
+      }
+    }
+  }
+}

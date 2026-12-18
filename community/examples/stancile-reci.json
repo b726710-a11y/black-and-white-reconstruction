@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 1860,
+      "z": 2460
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 1780,
+      "z": 2380
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 1940,
+      "z": 2500
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1860,
+      "z": 2580
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1800,
+      "z": 2600
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 2300,
+      "z": 2580
+    }
+  ],
+  "land": "cliffs",
+  "title": "Stâncile reci",
+  "version": "bw-skirmish/1"
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "Upstream only, comparison with the separately pinned toolchain",
+  "github_heads": {
+    "openblack/bw1-decomp": "0384211f8daeacabf26089a99a0b151ab9553787",
+    "openblack/openblack": "744c0febf53b128bebc82ba3782dac7be08ee3e6",
+    "Daniels118/blackandwhite": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+    "Daniels118/blackandwhite_ci": "62fca538e99a72d635a17323a1e8eb868471f75b"
+  },
+  "reports": {
+    "BW1W120": {
+      "url": "https://decomp.dev/openblack/bw1-decomp/BW1W120/0384211f8daeacabf26089a99a0b151ab9553787.json",
+      "sha256": "fd87e811fe7958e1f4677da5221ca39cce7194b4ece4be2c6ad78b022efe3a5b",
+      "measures": {
+        "total_code": 5264549,
+        "matched_code": 3638172,
+        "total_data": 7858273,
+        "matched_data": 3324808,
+        "total_functions": 37999,
+        "matched_functions": 28958,
+        "complete_code": 2007854,
+        "complete_data": 3661436,
+        "total_units": 3078,
+        "complete_units": 1172,
+        "matched_code_pct": 69.11,
+        "complete_code_pct": 38.14
+      }
+    },
+    "BW1WCI": {
+      "url": "https://decomp.dev/openblack/bw1-decomp/BW1WCI/0384211f8daeacabf26089a99a0b151ab9553787.json",
+      "sha256": "eebb7f159f580f45d3d9cd8eb0e96561b2c1594360fa20a7f05c03f597679a51",
+      "measures": {
+        "total_code": 5377996,
+        "matched_code": 3156627,
+        "total_data": 8264405,
+        "matched_data": 3200655,
+        "total_functions": 35930,
+        "matched_functions": 26191,
+        "complete_code": 2018262,
+        "complete_data": 3750673,
+        "total_units": 2966,
+        "complete_units": 1162,
+        "matched_code_pct": 58.7,
+        "complete_code_pct": 37.53
+      }
+    }
+  }
+}

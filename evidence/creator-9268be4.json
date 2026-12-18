@@ -1,0 +1,39 @@
+{
+  "domain": "sdk",
+  "origin": "original",
+  "platform": "Linux",
+  "arch": "x86_64",
+  "python": "3.14.10",
+  "receiver": true,
+  "display": true,
+  "export_sha256": "df129b5e1fef51f4777bdf496e56e0e2829e8c48263e888637431ae07a850965",
+  "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+  "profiles": {
+    "bw120": {
+      "passed": true,
+      "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+      "migrated": 16,
+      "reward": 6,
+      "conflict_steps": [
+        5,
+        9,
+        5
+      ],
+      "model_height": 3,
+      "marker_x": true
+    },
+    "ci": {
+      "passed": true,
+      "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+      "migrated": 16,
+      "reward": 6,
+      "conflict_steps": [
+        5,
+        9,
+        5
+      ],
+      "model_height": 3,
+      "marker_x": true
+    }
+  }
+}

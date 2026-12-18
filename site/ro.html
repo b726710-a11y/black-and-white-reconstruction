@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black &amp; White și Creature Isle | Reconstrucție comunitară</title>
+<meta name="description" content="Ajută la reconstrucția primelor insule din Black &amp; White și Creature Isle. Explorează motorul C++20, clientul Godot și uneltele de modding.">
+<meta name="theme-color" content="#f8f5eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Black &amp; White și Creature Isle | Reconstrucție comunitară">
+<meta property="og:description" content="Ajută la reconstrucția primelor insule din Black &amp; White și Creature Isle. Explorează motorul C++20, clientul Godot și uneltele de modding.">
+<meta property="og:image" content="https://b726710-a11y.github.io/black-and-white-reconstruction/cover.png">
+<meta property="og:image:alt" content="O insulă ilustrată, cu o moară sub o eclipsă">
+<meta property="og:url" content="https://b726710-a11y.github.io/black-and-white-reconstruction/ro.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://b726710-a11y.github.io/black-and-white-reconstruction/ro.html">
+<link rel="alternate" hreflang="en" href="https://b726710-a11y.github.io/black-and-white-reconstruction/">
+<link rel="alternate" hreflang="ro" href="https://b726710-a11y.github.io/black-and-white-reconstruction/ro.html">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="actions.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Sari la conținut</a>
+<header><div class="wrap"><a class="identity" href="#top"><img src="mark.svg" alt="" width="37" height="37">Reconstrucție</a>
+<nav aria-label="Navigare principală">
+<a href="#progress">Progres</a><a href="#start">Primii pași</a><a href="#help">Contribuie</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">GitHub <span aria-hidden="true" class="arr">↗</span></a>
+<div class="langs"><a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a><strong aria-current="page">RO</strong></div>
+</nav></div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<article>
+<div class="kicker">Proiect comunitar &nbsp; / &nbsp; Sursa 044</div>
+<h1 id="title">Black <i>&amp;</i> White<small>Creature Isle</small></h1>
+<p class="lead">Ajută-ne să readucem două jocuri clasice pe PC-urile de azi. Reconstruim motorul în C++20, redăm lumea în Godot și le oferim creatorilor unelte pentru hărți și moduri.</p>
+<div class="actions"><a class="btn" href="#help">Alege o sarcină <span aria-hidden="true" class="arr">→</span></a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">Explorează codul <span aria-hidden="true" class="arr">↗</span></a></div>
+<p class="fine">Campaniile sunt la început. Fișierele jocurilor se importă separat.</p>
+</article>
+<figure><img src="map.svg" width="760" height="640" alt="Ilustrație originală cu un sat de munte, o moară și o barcă sub o eclipsă" fetchpriority="high"></figure>
+</section>
+<div class="strip wrap">
+<div><b>Land 1</b><span>12 replici în introducere</span></div>
+<div><b>Isle 01</b><span>2 felinare plasate¹</span></div>
+<div><b>12 hărți</b><span>Scenarii Skirmish proprii</span></div>
+<div><b>625 de teste</b><span>Linux · Sursa 044</span></div>
+</div>
+<section class="section wrap split" id="progress">
+<div class="stack"><div class="sectionlabel">Jurnal de lucru</div>
+<h2>Până unde poți ajunge?</h2>
+<p>Primul obiectiv este o insulă pe care să o poți juca, salva și termina în motorul independent. Ambele introduceri rulează parțial. Mai avem de integrat comportamentul creaturii, viața satelor, misiunile și finalurile.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/PROGRESS.md">Vezi rezultatele verificărilor <span aria-hidden="true" class="arr">↗</span></a></div>
+<div>
+<div class="track"><h3><small>01 &nbsp; / &nbsp; Black &amp; White 1.20</small>Întoarcerea pe mal</h3>
+<p>Cu datele proprii, poți urmări zborul camerei, înotul, filmul și mâna animată de scenariu. Se aud 12 replici. Scenariul pregătește grupul de întâmpinare și se oprește înainte să aleagă pozițiile sătenilor.</p></div>
+<div class="track"><h3><small>02 &nbsp; / &nbsp; Creature Isle</small>Două lumini lângă șantier</h3>
+<p>Trei personaje primesc comenzi. La pasul 18 apare primul felinar, la 19 al doilea, iar la 20 ajungem la o operație încă neimplementată. Poți selecta reperele și redeschide salvarea.</p>
+<p class="fine">¹ Proba folosește măsurători private și datele fundației. Traseul obișnuit se oprește mai devreme. Modelele felinarelor sunt repere temporare.</p></div>
+<div class="track"><h3><small>03 &nbsp; / &nbsp; SDK</small>O modificare care rezistă la repornire</h3><p>Terenul editat poate aduce în motor un reper și un obiectiv de colectare. Atelierul include și 12 scenarii Skirmish proprii pentru jocul de bază instalat.</p></div>
+</div></section>
+<section class="section dark" id="start"><div class="wrap split">
+<div class="stack"><div class="sectionlabel">Prima rulare</div>
+<h2>Începe cu un mod mic.</h2>
+<p>Acordă un bonus, salvează și repetă acțiunea. Recompensa trebuie acordată o singură dată. Exemplul compilează nucleul SDK și folosește două pachete proprii.</p>
+<p>Ai nevoie de Git, Python 3.11+ și g++ cu C++20. Exemplul funcționează fără instalarea jocurilor, Godot sau Qt.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/START.md">Compilează clientul complet <span aria-hidden="true" class="arr">↗</span></a></div>
+<div><div class="terminal">
+<div class="pair"><span class="label">Linux &nbsp; / &nbsp; Shell</span><button hidden class="copy" aria-live="polite" data-default="Copiază comenzile" data-done="Copiat" data-select="Selectează și copiază">Copiază comenzile</button></div>
+<pre><code>git clone https://github.com/b726710-a11y/black-and-white-reconstruction.git
+cd black-and-white-reconstruction
+python3 tools/first_run.py</code></pre>
+<div class="output"><span class="label">Rezultatul așteptat</span>Counter 2 &nbsp; / &nbsp; Reward 3 &nbsp; / &nbsp; Replay unchanged</div></div>
+<p class="codehint">Exemplul rulează într-un director temporar și compară octeții salvării înainte și după a doua rulare.</p>
+</div></div></section>
+<section class="section wrap" id="help">
+<div class="intro"><div><div class="sectionlabel">Participă la proiect</div><h2>Alege o primă sarcină.</h2></div>
+<p>Fiecare sarcină de mai jos arată unde poți începe și cum verifici rezultatul. Deschide discuția, vezi dacă lucrează cineva la ea și scrie cum vrei să ajuți.</p></div>
+<div class="pills" role="group" aria-label="Filtrează sarcinile" hidden>
+<button data-filter="all" aria-pressed="true">Toate</button><button data-filter="first" aria-pressed="false">Pentru început</button><button data-filter="write" aria-pressed="false">Documentație</button><button data-filter="test" aria-pressed="false">Testare</button><button data-filter="code" aria-pressed="false">Cod</button>
+<span class="meta" role="status" id="count">5 / 5</span></div>
+<div class="roles">
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/1" data-tags="first write"><span class="num">01</span><div><h3>Scrie ghidul în engleză pentru lansator</h3><p>Pune denumirile românești ale butoanelor alături de pașii pentru pornire și reluare.</p></div><span class="tag">Ghid · EN / RO</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/2" data-tags="first test"><span class="num">02</span><div><h3>Încearcă SDK-ul pe un PC cu Windows</h3><p>Rulează exemplul în PowerShell și spune-ne versiunea compilatorului și rezultatul.</p></div><span class="tag">Testare · Windows</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/3" data-tags="first test code"><span class="num">03</span><div><h3>Verifică navigarea cu tastatura</h3><p>Schimbă ediția fără mouse. Testează cum se mută focalizarea când se schimbă comenzile.</p></div><span class="tag">Python · Qt</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/4" data-tags="code write"><span class="num">04</span><div><h3>Arată cum păstrează un mod progresul</h3><p>Construiește un exemplu în care activezi și dezactivezi o regulă, păstrând progresul separat.</p></div><span class="tag">SDK · Python</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/5" data-tags="code test"><span class="num">05</span><div><h3>Testează două poziții noi de felinare</h3><p>Creează un caz cu alte coordonate sintetice și verifică reacția motorului la o poziționare invalidă.</p></div><span class="tag">C++20 · CHL 8</span><span aria-hidden="true" class="arr">↗</span></a>
+</div>
+<div class="pair links"><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues">Toate discuțiile pe GitHub <span aria-hidden="true" class="arr">↗</span></a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/CONTRIBUTING.md">Cum trimiți o modificare <span aria-hidden="true" class="arr">↗</span></a></div>
+</section>
+<section class="demo section"><div class="wrap split">
+<figure><img src="orchard.png" alt="Patru meri, șase parcele și o moară în demonstrația cu livada" width="1280" height="800" loading="lazy">
+<figcaption>Insula izvoarelor · Demonstrație independentă proprie, redată pe Linux.</figcaption></figure>
+<div class="stack"><div class="sectionlabel">Scenă proprie</div>
+<h2>O livadă creată de noi.</h2>
+<p>Șase parcele, o rezervă de apă și o moară. Această demonstrație 3D separată ne ajută să comparăm ceasurile simulării, să edităm provocări și să verificăm progresul salvat.</p>
+<p>Imaginea arată grafica și regulile demonstrației noastre. Campaniile originale au un traseu de testare separat.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/tree/main/examples/insula">Vezi cele patru provocări <span aria-hidden="true" class="arr">↗</span></a></div></div></section>
+<section class="section wrap split questions" id="faq">
+<div><div class="sectionlabel">Înainte de a începe</div><h2>Întrebări practice</h2></div>
+<div>
+<details><summary>Pot juca o campanie completă?</summary><p>Ambele campanii sunt în lucru. Ediția publică include surse, exemple proprii și teste. Cu date locale compatibile, clientul independent rulează părți din cele două introduceri.</p></details>
+<details><summary>Ce fișiere trebuie să am?</summary><p>Primul exemplu și testele proprii funcționează fără date comerciale. Pentru probele din jocuri importă local fișierele din copia ta. Nu publica arhive, conținut original, scripturi din joc, salvări, date personale sau jurnale brute.</p></details>
+<details><summary>Ce s-a testat pe Windows?</summary><p>Exporturile Win64 anterioare au rulat prin Wine pe Linux, inclusiv cu salvări transferate între clienți. Mai trebuie testată rularea pe Windows nativ. Pentru sursa 044 avem rezultate pe Linux.</p></details>
+<details><summary>Cum pot raporta o diferență?</summary><p>Alege o ediție. Scrie revizia, sistemul de operare, o acțiune, rezultatul așteptat și cel observat. Un exemplu sintetic sau un test ne ajută să reproducem diferența. <a href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/new/choose">Deschide un raport</a>.</p></details>
+<details><summary>Cine este în spatele proiectului?</summary><p>Este un proiect comunitar independent de conservare, fără afiliere cu studiourile sau editorii jocurilor. Recunoaștem contribuțiile cercetărilor publice în <a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/DEPENDENCIES.md">documentul de surse și atribuiri</a>.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="identity" href="#top"><img src="mark.svg" alt="" width="37" height="37">Reconstrucție</a><p>Cercetare independentă · Sursa 044</p></div>
+<div class="footnav"><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/RIGHTS.md">Drepturi și surse</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/CODE_OF_CONDUCT.md">Reguli comunitare</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">GitHub <span aria-hidden="true" class="arr">↗</span></a></div></div></footer>
+</body></html>

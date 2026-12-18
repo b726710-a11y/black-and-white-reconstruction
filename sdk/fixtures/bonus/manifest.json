@@ -1,0 +1,30 @@
+{
+  "id": "org.sample.bonus",
+  "version": "1.0.0",
+  "api": 1,
+  "state_version": 1,
+  "profiles": [
+    "bw120",
+    "ci"
+  ],
+  "author": "SDK acceptance fixtures",
+  "license": "LicenseRef-Unassigned",
+  "permissions": [],
+  "dependencies": [
+    {
+      "id": "org.sample.base",
+      "version": "^1.0.0",
+      "optional": false
+    }
+  ],
+  "changes": [
+    {
+      "op": "add",
+      "id": "sample.reward",
+      "fields": {
+        "event": "counter.changed",
+        "amount": 3
+      }
+    }
+  ]
+}

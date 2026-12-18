@@ -1,0 +1,25 @@
+name: Propose a contribution
+description: Plan a focused improvement, test or guide.
+title: "[Proposal] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Who would use this and what would change?
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Smallest useful change
+      description: Mention the edition, likely files and any compatibility risk.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How would we know it works?
+      description: Prefer generated inputs. Include the expected result and the neighboring workflow to preserve.
+    validations:
+      required: true

@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 1800,
+      "z": 2980
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 1740,
+      "z": 3080
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 1720,
+      "z": 3020
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1920,
+      "z": 2940
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1660,
+      "z": 3100
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 2160,
+      "z": 2340
+    }
+  ],
+  "land": "valley",
+  "title": "Valea salciilor",
+  "version": "bw-skirmish/1"
+}

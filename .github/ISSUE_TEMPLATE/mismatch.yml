@@ -1,0 +1,54 @@
+name: Report a behavior difference
+description: Compare a single action with the expected result.
+title: "[Behavior] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use English or Romanian. Keep game content, credentials, personal data and private logs out of the report."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Black & White 1.20
+        - Creature Isle
+        - Mod SDK
+        - Map editor
+        - Original orchard demo
+        - Build or documentation
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source revision and platform
+      placeholder: "Commit, OS, CPU architecture, native or Wine"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Smallest steps to reproduce
+      description: Include an original synthetic input when possible. Remove local paths.
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: Expected result and supporting evidence
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: Observed result and first point of divergence
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting
+      options:
+        - label: I removed commercial game files, sensitive information and private logs.
+          required: true

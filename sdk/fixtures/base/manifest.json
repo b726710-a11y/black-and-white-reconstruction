@@ -1,0 +1,24 @@
+{
+  "id": "org.sample.base",
+  "version": "1.0.0",
+  "api": 1,
+  "state_version": 1,
+  "profiles": [
+    "bw120",
+    "ci"
+  ],
+  "author": "SDK acceptance fixtures",
+  "license": "LicenseRef-Unassigned",
+  "permissions": [],
+  "dependencies": [],
+  "changes": [
+    {
+      "op": "add",
+      "id": "sample.counter",
+      "fields": {
+        "step": 2,
+        "model": "model.gltf"
+      }
+    }
+  ]
+}

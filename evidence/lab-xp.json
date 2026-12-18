@@ -1,0 +1,116 @@
+{
+  "reference": "e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+  "scope": "installed EXE and four adjacent DLLs only",
+  "before": {
+    "bw120": {
+      "target": "BW1W120",
+      "inputs": {
+        "runblack.exe": {
+          "size": 8500623,
+          "match": false
+        },
+        "LHaudiodllR.dll": {
+          "size": 290892,
+          "match": true
+        },
+        "LHLogR.dll": {
+          "size": 151552,
+          "match": false
+        },
+        "LHMultiplayerR.dll": {
+          "size": 446549,
+          "match": false
+        },
+        "LHDialogLib.dll": {
+          "size": 135251,
+          "match": true
+        }
+      },
+      "matched": 2,
+      "expected": 5
+    },
+    "ci": {
+      "target": "BW1WCI",
+      "inputs": {
+        "CreatureIsle.exe": {
+          "size": 10125909,
+          "match": false
+        },
+        "LHaudiodllR.dll": {
+          "size": 208896,
+          "match": true
+        },
+        "LHLogR.dll": {
+          "size": 151552,
+          "match": true
+        },
+        "LHMultiplayerR.dll": {
+          "size": 450645,
+          "match": true
+        },
+        "LHDialogLib.dll": {
+          "size": 135251,
+          "match": true
+        }
+      },
+      "matched": 4,
+      "expected": 5
+    }
+  },
+  "after": {
+    "bw120": {
+      "target": "BW1W120",
+      "inputs": {
+        "runblack.exe": {
+          "size": 9992893,
+          "match": false
+        },
+        "LHaudiodllR.dll": {
+          "size": 290892,
+          "match": true
+        },
+        "LHLogR.dll": {
+          "size": 143360,
+          "match": true
+        },
+        "LHMultiplayerR.dll": {
+          "size": 446552,
+          "match": true
+        },
+        "LHDialogLib.dll": {
+          "size": 135251,
+          "match": true
+        }
+      },
+      "matched": 4,
+      "expected": 5
+    },
+    "ci": {
+      "target": "BW1WCI",
+      "inputs": {
+        "CreatureIsle.exe": {
+          "size": 10125909,
+          "match": false
+        },
+        "LHaudiodllR.dll": {
+          "size": 208896,
+          "match": true
+        },
+        "LHLogR.dll": {
+          "size": 151552,
+          "match": true
+        },
+        "LHMultiplayerR.dll": {
+          "size": 450645,
+          "match": true
+        },
+        "LHDialogLib.dll": {
+          "size": 135251,
+          "match": true
+        }
+      },
+      "matched": 4,
+      "expected": 5
+    }
+  }
+}

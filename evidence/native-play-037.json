@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G2": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/bw_replacement_probe.py --reply \"$ENGINE\" \"$LIVE\" \"$OBSERVED\"",
+        "observed": "Controls 591 and 592 matched 147 gesture responses, including 96 and 19 for gesture 207 with the first positive at turn 326.",
+        "limit": "Additional dialogue requires a separate input set. Four lines reach the first listener speed assignment at 45634. The original mixer gains and gesture 210 duration remain unknown. The time phase in the reference is inferred. Collision handling, active speech in the reference and original models and clip playback remain open."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display",
+        "observed": "V followed a resident. The isolated mixer delivered PCM for both lines at 155 and 212. The stationary gesture ended at 267 and the camera tracked the speaker for 25 updates from 275 to 299. The camera cut on the next step. The two listeners turned and the speaker started the third walk. The second speech test passed at 304. With separate inputs F5 and F9 restored the two additional simultaneous lines at turn 312. The fourth-line check ended at turn 326.",
+        "limit": "Additional dialogue requires a separate input set. Four lines reach the first listener speed assignment at 45634. The original mixer gains and gesture 210 duration remain unknown. The time phase in the reference is inferred. Collision handling, active speech in the reference and original models and clip playback remain open."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 304 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD_WITH_GOAL\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Qt and CLI created the same ZIP with a beacon, four terrain edits and a two-target rule. The Linux client saved the first mark and Win64 under Wine restored it. The crystal could light up and complete the objective. Reload restored the unlit crystal. A duplicate counted once. Selecting the second target completed the objective. Native replay and uninterrupted journals matched byte for byte.",
+        "limit": "One declarative BW objective and one dry-land beacon. No original campaign objective, arbitrary placement or Windows hardware acceptance."
+      }
+    },
+    "ci": {
+      "G2": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/ci_home_worker_probe.py \"$ENGINE\" \"$LEVEL\" \"$EDITOR\" \"$LND\" \"$OBSERVED\"",
+        "observed": "Controls 587 and 588 matched 358 and 359 operations. A separate worker read the same class after the second parent requested script release.",
+        "limit": "The opening requires supplied draws and an extra conditional state from a separate experiment. The parent is waiting and the follower stops at the cast at 48665. Behavior of recorded actions remains open."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "Tab reached two flags, five ordered action requests on one companion and three distinct subtype 12 markers with three actions each. On the third marker scale 0.2 is distinct from property 20 at 0.3. The marker for 112 identified the link to 110. Tab reached a separate home marker with a distance setting of 350. The nested handler registered and the timer worker started. The unmodified opening advanced to script 166.",
+        "limit": "The opening requires supplied draws and an extra conditional state from a separate experiment. The parent is waiting and the follower stops at the cast at 48665. Behavior of recorded actions remains open."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 16 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "9ded03fa1ad0bc7a9cd9b4ebd42e9a9abc3b4b99",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_mod_entry.py \"$KIT\" \"$REFERENCE\" \"$WORLD\" \"$BW_MOD\" \"$CI_MOD\"",
+        "observed": "Base, edited, base and edited routes reopened the same state on turn 8. Target height changed from 68.38 to 76.38. Both generations survived in each slot. All input files including audio stayed identical.",
+        "limit": "Linux SDK arguments and the packaged live process only. The graphical tests of each variant are independent. No general scripting or campaign save claim."
+      }
+    }
+  }
+}

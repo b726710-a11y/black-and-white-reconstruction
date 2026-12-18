@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "scenario": "synthetic-counter",
+  "profile": "bw120",
+  "provenance": "synthetic",
+  "mode": "exact",
+  "build_sha256": "222d1657d1c05340692ff4add806806509eb82bc72e93d9fcd16468f3b42ce62",
+  "initial_state_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+  "duration_ms": 100,
+  "events": [
+    {"at_ms": 0, "kind": "observe", "name": "count", "value": 0},
+    {"at_ms": 20, "kind": "input", "name": "add", "value": 1},
+    {"at_ms": 30, "kind": "observe", "name": "count", "value": 1},
+    {"at_ms": 40, "kind": "save", "state_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"},
+    {"at_ms": 40, "kind": "exit"},
+    {"at_ms": 40, "kind": "restart"},
+    {"at_ms": 40, "kind": "load", "state_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"},
+    {"at_ms": 50, "kind": "observe", "name": "count", "value": 1}
+  ]
+}

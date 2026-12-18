@@ -1,0 +1,65 @@
+{
+  "scope": "Fedora isolated test profiles only. Raw captures, slot files, identifiers and derived listings stay private.",
+  "profiles": {
+    "bw120": {
+      "scripts": {
+        "domain": "games",
+        "profile": "bw120",
+        "revision": "c3a45fe45282892ea3bc0e2039f54b57062a02e0",
+        "origin": "owner-installation",
+        "platform": "Fedora Linux x86_64",
+        "result": "partial",
+        "engine": "installed Windows x86 via Wine, C++20 x64 read-only inspection",
+        "id": "scripts",
+        "metric": "understood",
+        "command": "timeout 17s python3 -IB tools/start_events.py \"$ARCHIVE\" bw120 \"$FIRST_LOG\" --engine \"$READER\" --snapshot \"$FIRST_SAVE\" --second-trace \"$SECOND_LOG\" --second-snapshot \"$SECOND_SAVE\"",
+        "observed": "Named external entry before the first update, unique program match and the same task and script after a process restart. Exact saved tick delta.",
+        "limit": "One early entry and its retained task. No commercial execution in the open engine, no native binding or source-equivalence claim."
+      },
+      "save": {
+        "domain": "games",
+        "profile": "bw120",
+        "revision": "c3a45fe45282892ea3bc0e2039f54b57062a02e0",
+        "origin": "owner-installation",
+        "platform": "Fedora Linux x86_64",
+        "result": "partial",
+        "engine": "installed Windows x86 via Wine, C++20 x64 read-only inspection",
+        "id": "save",
+        "metric": "discovered",
+        "command": "timeout 14s python3 -BEs -m sdk.slots restore bw120 \"$BACKUP\" --archive \"$ARCHIVE\" --reader \"$READER\" -o \"$NEW\"",
+        "observed": "Both observed slots were restored byte-for-byte. An isolated copy of the test profile populated with restored slots resumed its exit slot via Wine and the next saved tick difference matched the update count.",
+        "limit": "Only the observed layouts from two local slots. No world interpretation, full profile reconstruction, later campaign state, cross-version migration or human evaluation. See docs/SLOTS.md."
+      }
+    },
+    "ci": {
+      "scripts": {
+        "domain": "games",
+        "profile": "ci",
+        "revision": "c3a45fe45282892ea3bc0e2039f54b57062a02e0",
+        "origin": "owner-installation",
+        "platform": "Fedora Linux x86_64",
+        "result": "partial",
+        "engine": "installed Windows x86 via Wine, C++20 x64 read-only inspection",
+        "id": "scripts",
+        "metric": "understood",
+        "command": "timeout 17s python3 -IB tools/start_events.py \"$ARCHIVE\" ci \"$FIRST_LOG\" --engine \"$READER\" --snapshot \"$FIRST_SAVE\" --second-trace \"$SECOND_LOG\" --second-snapshot \"$SECOND_SAVE\"",
+        "observed": "Named external entry before the first update, unique program match and the same task and script after a process restart. Exact saved tick delta.",
+        "limit": "One early entry and its retained task. No commercial execution in the open engine, no native binding or source-equivalence claim."
+      },
+      "save": {
+        "domain": "games",
+        "profile": "ci",
+        "revision": "c3a45fe45282892ea3bc0e2039f54b57062a02e0",
+        "origin": "owner-installation",
+        "platform": "Fedora Linux x86_64",
+        "result": "partial",
+        "engine": "installed Windows x86 via Wine, C++20 x64 read-only inspection",
+        "id": "save",
+        "metric": "discovered",
+        "command": "timeout 14s python3 -BEs -m sdk.slots restore ci \"$BACKUP\" --archive \"$ARCHIVE\" --reader \"$READER\" -o \"$NEW\"",
+        "observed": "Both observed slots were restored byte-for-byte. An isolated copy of the test profile populated with restored slots resumed its exit slot via Wine and the next saved tick difference matched the update count.",
+        "limit": "Only the observed layouts from two local slots. No world interpretation, full profile reconstruction, later campaign state, cross-version migration or human evaluation. See docs/SLOTS.md."
+      }
+    }
+  }
+}

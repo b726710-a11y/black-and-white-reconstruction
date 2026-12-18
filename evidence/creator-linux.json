@@ -1,0 +1,170 @@
+{
+  "domain": "sdk",
+  "origin": "original",
+  "revision": "d11e02f6962745d6e6576224f3b6dba5a52db105",
+  "kit_revision": "da4f82b3ed37456b4d09adc3177b2a084d6b8cce",
+  "platform": "linux-x64",
+  "limit": "One workstation. Linux to Linux with two Godot exports. No native Windows or human timing.",
+  "profiles": {
+    "bw120": {
+      "exchange": true,
+      "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00"
+    },
+    "ci": {
+      "exchange": true,
+      "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190"
+    }
+  },
+  "runs": {
+    "4.8-send": {
+      "domain": "sdk",
+      "origin": "original",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.14.10",
+      "receiver": false,
+      "display": true,
+      "export_sha256": "aff9f7d7ec6be4da166c872c91bee0f6bc19ec0afcc6e1d86b679cec3e8afdd5",
+      "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+      "profiles": {
+        "bw120": {
+          "passed": true,
+          "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        },
+        "ci": {
+          "passed": true,
+          "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        }
+      }
+    },
+    "4.8-receive": {
+      "domain": "sdk",
+      "origin": "original",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.14.10",
+      "receiver": true,
+      "display": false,
+      "export_sha256": "aff9f7d7ec6be4da166c872c91bee0f6bc19ec0afcc6e1d86b679cec3e8afdd5",
+      "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+      "profiles": {
+        "bw120": {
+          "passed": true,
+          "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        },
+        "ci": {
+          "passed": true,
+          "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        }
+      }
+    },
+    "4.7.2-send": {
+      "domain": "sdk",
+      "origin": "original",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.14.10",
+      "receiver": false,
+      "display": false,
+      "export_sha256": "9de41f0a71e8a3faecb2d06ef9670e64f6b57212afde9b6d148d46bb329e6d48",
+      "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+      "profiles": {
+        "bw120": {
+          "passed": true,
+          "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        },
+        "ci": {
+          "passed": true,
+          "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        }
+      }
+    },
+    "4.7.2-receive": {
+      "domain": "sdk",
+      "origin": "original",
+      "platform": "Linux",
+      "arch": "x86_64",
+      "python": "3.14.10",
+      "receiver": true,
+      "display": false,
+      "export_sha256": "9de41f0a71e8a3faecb2d06ef9670e64f6b57212afde9b6d148d46bb329e6d48",
+      "limits": "Automated test of a trusted kit. No game inputs or human timing.",
+      "profiles": {
+        "bw120": {
+          "passed": true,
+          "state_sha256": "fd006e2e0506719c00f70d65d0b0a745e611690f74748a1e62853f0575d55b00",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        },
+        "ci": {
+          "passed": true,
+          "state_sha256": "84ee8c946debc586037ad38207a45c662ed3636f1d451b88958de4c14bd02190",
+          "migrated": 16,
+          "reward": 6,
+          "conflict_steps": [
+            5,
+            9,
+            5
+          ],
+          "model_height": 3
+        }
+      }
+    }
+  },
+  "swapped_profile_refused": true,
+  "both_zip_files_and_both_slots_identical": true
+}

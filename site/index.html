@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black &amp; White and Creature Isle | Community Reconstruction</title>
+<meta name="description" content="Help rebuild the opening islands of Black &amp; White and Creature Isle. Explore the independent C++20 engine, Godot client and offline modding tools.">
+<meta name="theme-color" content="#f8f5eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Black &amp; White and Creature Isle | Community Reconstruction">
+<meta property="og:description" content="Help rebuild the opening islands of Black &amp; White and Creature Isle. Explore the independent C++20 engine, Godot client and offline modding tools.">
+<meta property="og:image" content="https://b726710-a11y.github.io/black-and-white-reconstruction/cover.png">
+<meta property="og:image:alt" content="An illustrated island with a windmill beneath an eclipse">
+<meta property="og:url" content="https://b726710-a11y.github.io/black-and-white-reconstruction/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://b726710-a11y.github.io/black-and-white-reconstruction/">
+<link rel="alternate" hreflang="en" href="https://b726710-a11y.github.io/black-and-white-reconstruction/">
+<link rel="alternate" hreflang="ro" href="https://b726710-a11y.github.io/black-and-white-reconstruction/ro.html">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="actions.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="identity" href="#top"><img src="mark.svg" alt="" width="37" height="37">Reconstruction</a>
+<nav aria-label="Main navigation">
+<a href="#progress">Progress</a><a href="#start">Quick start</a><a href="#help">Contribute</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">GitHub <span aria-hidden="true" class="arr">↗</span></a>
+<div class="langs"><strong aria-current="page">EN</strong><a href="ro.html" lang="ro" hreflang="ro" aria-label="Română">RO</a></div>
+</nav></div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<article>
+<div class="kicker">Community project &nbsp; / &nbsp; Source 044</div>
+<h1 id="title">Black <i>&amp;</i> White<small>Creature Isle</small></h1>
+<p class="lead">Help bring two classic god games back to modern PCs. We’re rebuilding the engine in C++20, presenting the world in Godot and making the tools available to mapmakers.</p>
+<div class="actions"><a class="btn" href="#help">Find a first task <span aria-hidden="true" class="arr">→</span></a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">Explore the source <span aria-hidden="true" class="arr">↗</span></a></div>
+<p class="fine">Early campaign work. Original game files are not included.</p>
+</article>
+<figure><img src="map.svg" width="760" height="640" alt="Original illustration of a mountainside village, a windmill and a boat under an eclipse" fetchpriority="high"></figure>
+</section>
+<div class="strip wrap">
+<div><b>Land 1</b><span>12 opening voice lines</span></div>
+<div><b>Isle 01</b><span>2 lamp placements¹</span></div>
+<div><b>12 maps</b><span>Original Skirmish recipes</span></div>
+<div><b>625 tests</b><span>Linux · Source 044</span></div>
+</div>
+<section class="section wrap split" id="progress">
+<div class="stack"><div class="sectionlabel">Field notes</div>
+<h2>How far can you go?</h2>
+<p>Our first goal is one island you can play, save and finish in the independent engine. Both openings run in part. We still need the creature’s behaviour, working villages, missions and endings.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/PROGRESS.md">Read the test evidence <span aria-hidden="true" class="arr">↗</span></a></div>
+<div>
+<div class="track"><h3><small>01 &nbsp; / &nbsp; Black &amp; White 1.20</small>Back to the shore</h3>
+<p>With local data, the opening follows the camera flight, the swim, the film and a scripted hand. Twelve spoken lines play. The villagers’ welcoming group is reserved, then the script pauses before choosing their positions.</p></div>
+<div class="track"><h3><small>02 &nbsp; / &nbsp; Creature Isle</small>Two lights by the building site</h3>
+<p>Three actors receive orders. Step 18 places a lantern, step 19 adds a second and step 20 reaches the next unsupported handler. You can inspect both markers and reopen the saved state.</p>
+<p class="fine">¹ This test needs private measurements and foundation data. The ordinary route stops earlier. The lamp models are temporary markers.</p></div>
+<div class="track"><h3><small>03 &nbsp; / &nbsp; SDK</small>Make a change that survives a restart</h3><p>An edited terrain can carry a beacon and a collection objective into the runtime. The map workshop also includes twelve original Skirmish recipes for the installed base game.</p></div>
+</div></section>
+<section class="section dark" id="start"><div class="wrap split">
+<div class="stack"><div class="sectionlabel">First run</div>
+<h2>Start with a tiny mod.</h2>
+<p>Give the player a bonus, save it and replay the action. The reward should be granted only once. This offline example builds the SDK kernel and uses two original packages.</p>
+<p>You need Git, Python 3.11+ and g++ with C++20. No game installation, Godot or Qt is required for this check.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/START.md">Build the full client <span aria-hidden="true" class="arr">↗</span></a></div>
+<div><div class="terminal">
+<div class="pair"><span class="label">Linux &nbsp; / &nbsp; Shell</span><button hidden class="copy" aria-live="polite" data-default="Copy commands" data-done="Copied" data-select="Select and copy">Copy commands</button></div>
+<pre><code>git clone https://github.com/b726710-a11y/black-and-white-reconstruction.git
+cd black-and-white-reconstruction
+python3 tools/first_run.py</code></pre>
+<div class="output"><span class="label">Expected result</span>Counter 2 &nbsp; / &nbsp; Reward 3 &nbsp; / &nbsp; Replay unchanged</div></div>
+<p class="codehint">The example runs in a temporary directory. It compares the saved bytes before and after the second run.</p>
+</div></div></section>
+<section class="section wrap" id="help">
+<div class="intro"><div><div class="sectionlabel">Join the project</div><h2>Choose a first task.</h2></div>
+<p>Every task below has a starting point and a way to check the result. Open the issue to see whether someone is working on it, then leave a comment with your plan.</p></div>
+<div class="pills" role="group" aria-label="Filter tasks" hidden>
+<button data-filter="all" aria-pressed="true">All tasks</button><button data-filter="first" aria-pressed="false">Good first issue</button><button data-filter="write" aria-pressed="false">Writing</button><button data-filter="test" aria-pressed="false">Testing</button><button data-filter="code" aria-pressed="false">Code</button>
+<span class="meta" role="status" id="count">5 / 5</span></div>
+<div class="roles">
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/1" data-tags="first write"><span class="num">01</span><div><h3>Guide a new player through the launcher</h3><p>Pair Romanian menu labels with English instructions for opening a session and restoring a save.</p></div><span class="tag">Writing · EN / RO</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/2" data-tags="first test"><span class="num">02</span><div><h3>Try the SDK on a Windows PC</h3><p>Run the small example in PowerShell and share the compiler version and outcome.</p></div><span class="tag">Testing · Windows</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/3" data-tags="first test code"><span class="num">03</span><div><h3>Check keyboard navigation</h3><p>Switch editions without a mouse. Add a test that follows focus as the controls change.</p></div><span class="tag">Python · Qt</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/4" data-tags="code write"><span class="num">04</span><div><h3>Teach a mod to remember</h3><p>Build an example that toggles a rule while keeping progress separate for both configurations.</p></div><span class="tag">SDK · Python</span><span aria-hidden="true" class="arr">↗</span></a>
+<a class="role" href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/5" data-tags="code test"><span class="num">05</span><div><h3>Test two new lantern positions</h3><p>Create an independent case with synthetic coordinates and check how the engine handles an invalid placement.</p></div><span class="tag">C++20 · CHL 8</span><span aria-hidden="true" class="arr">↗</span></a>
+</div>
+<div class="pair links"><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues">All issues on GitHub <span aria-hidden="true" class="arr">↗</span></a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/CONTRIBUTING.md">How to submit a change <span aria-hidden="true" class="arr">↗</span></a></div>
+</section>
+<section class="demo section"><div class="wrap split">
+<figure><img src="orchard.png" alt="Four fruit trees, six plots and a windmill in our original orchard demo" width="1280" height="800" loading="lazy">
+<figcaption>Insula izvoarelor · Original standalone demo, rendered on Linux.</figcaption></figure>
+<div class="stack"><div class="sectionlabel">Original test scene</div>
+<h2>An orchard of our own.</h2>
+<p>Six plots, a water supply and a windmill. This separate 3D demo gives us a small world for comparing simulation clocks, editing challenges and checking saved progress.</p>
+<p>The image shows our own artwork and mechanics. Neither campaign is pictured here.</p>
+<a class="textlink" href="https://github.com/b726710-a11y/black-and-white-reconstruction/tree/main/examples/insula">Explore four challenges <span aria-hidden="true" class="arr">↗</span></a></div></div></section>
+<section class="section wrap split questions" id="faq">
+<div><div class="sectionlabel">Before you begin</div><h2>Practical questions</h2></div>
+<div>
+<details><summary>Can I play a full campaign?</summary><p>Neither campaign is complete. The public release contains source, original examples and tests. The independent client currently reaches parts of the two openings with supported local data.</p></details>
+<details><summary>What do I need to own?</summary><p>The quick start and original test fixtures need no commercial data. For game-specific work, import files locally from your own copy. Keep game archives, media, scripts, save files, identifying details and raw traces out of issues and pull requests.</p></details>
+<details><summary>What has been tested on Windows?</summary><p>Earlier Win64 exports ran under Wine on Linux, including cross-platform save checks. We still need a native Windows run. The current 044 source checkpoint has Linux results.</p></details>
+<details><summary>How can I report a mismatch?</summary><p>Choose one edition. Give the revision, operating system, one action, the expected result and the observed result. A tiny generated input or a regression test helps us reproduce it. <a href="https://github.com/b726710-a11y/black-and-white-reconstruction/issues/new/choose">Open a report</a>.</p></details>
+<details><summary>Who is behind the project?</summary><p>This is an independent, community-led preservation effort. It is unaffiliated with the original studios and publishers. We credit the public research that informs our work in the <a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/docs/DEPENDENCIES.md">dependency and attribution notes</a>.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="identity" href="#top"><img src="mark.svg" alt="" width="37" height="37">Reconstruction</a><p>Independent research · Source snapshot 044</p></div>
+<div class="footnav"><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/RIGHTS.md">Rights &amp; credits</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/CODE_OF_CONDUCT.md">Community guidelines</a><a href="https://github.com/b726710-a11y/black-and-white-reconstruction">GitHub <span aria-hidden="true" class="arr">↗</span></a></div></div></footer>
+</body></html>

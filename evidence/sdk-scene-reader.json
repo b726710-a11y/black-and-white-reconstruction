@@ -1,0 +1,54 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-16",
+  "revision": "cb5833d9315c18fa75ca9d98a8e47b583672ad2c",
+  "origin": "generated synthetic inputs",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER"
+  ],
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 16.2.1",
+      "engine": "C++20 native reader",
+      "sha256": "8af7992a812680f861690e90badd2793050be20a5631c17c0cfdd04c6c6db9d5"
+    },
+    {
+      "platform": "Fedora x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "Win64 console under Wine 11.23 Staging",
+      "sha256": "03aaad7c86a7f57e890af726168f506846ea64bd4ed9ed3b174f1aefc269e9ec"
+    }
+  ],
+  "identical_checks": 283,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 142,
+      "sha256": "3a3fc40ad2d208c084b23c6f5a4d32753a90f6279fffe8ef1b4f2890028b63c4"
+    },
+    {
+      "profile": "ci",
+      "probes": 53,
+      "sha256": "abfdf1e1b3832f5252fe4eb77cab9d22db787c1d0c18dc951c1515e5340eee9b"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "native_windows": "unverified for this revision",
+  "interactive_windows": "unverified",
+  "limits": "No game files used in these checks. Campaigns, full world recovery, executable reconstruction and visual play remain open."
+}

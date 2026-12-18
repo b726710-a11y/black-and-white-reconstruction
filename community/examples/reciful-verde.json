@@ -1,0 +1,53 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 2180,
+      "z": 2220
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 2280,
+      "z": 2260
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 2260,
+      "z": 2180
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 2220,
+      "z": 2320
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 2880,
+      "z": 2180
+    }
+  ],
+  "land": "ci-reef",
+  "title": "Reciful verde",
+  "version": "bw-skirmish/1"
+}

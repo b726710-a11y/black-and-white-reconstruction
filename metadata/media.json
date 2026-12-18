@@ -1,0 +1,44 @@
+{
+  "bw120": {
+    "identifier": "black-white-win",
+    "metadata_url": "https://archive.org/metadata/black-white-win",
+    "records": {
+      ".zip": {
+        "size": 641410390,
+        "sha1": "4b55fba8a36c908e27b2ebf73e7de363829ad41f",
+        "md5": "e42cbef75ca02efd9bbf69dd9bb5a340",
+        "crc32": "9d112be3"
+      }
+    }
+  },
+  "ci": {
+    "identifier": "bnwci_202601",
+    "metadata_url": "https://archive.org/metadata/bnwci_202601",
+    "records": {
+      ".ccd": {
+        "size": 772,
+        "sha1": "fd44257626bad900d826588b1d3fe679109365ee",
+        "md5": "b6a60c295aa63cfa5d349b4ef2bfc0ab",
+        "crc32": "31efbc48"
+      },
+      ".cue": {
+        "size": 69,
+        "sha1": "18b88cc9aeb51de48d156d7253ce7cddc53c49b7",
+        "md5": "cc4f7df96f4cf05977b395eda206a7dc",
+        "crc32": "63783cb8"
+      },
+      ".img": {
+        "size": 617571696,
+        "sha1": "09bd19d39cb04ede3753583de946d4bbd1b58faf",
+        "md5": "29fe77c4b77d66b4a323268545220c23",
+        "crc32": "ed3eaef7"
+      },
+      ".sub": {
+        "size": 25207008,
+        "sha1": "88c764110e604bd7975390aee2e47690a2eae804",
+        "md5": "a83664db37956397343f0df83208d18a",
+        "crc32": "cbc67c49"
+      }
+    }
+  }
+}

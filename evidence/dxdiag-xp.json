@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "scope": "DxDiag in isolated disposable XP SP3 overlays on the same saved installation, no game launched or test tone measured",
+  "qemu": "10.2.2",
+  "results": {
+    "qxl-hda": {
+      "directx": "DirectX 9.0c (4.09.0000.0904)",
+      "video_driver": "vga.dll",
+      "directdraw": "Not Available",
+      "direct3d": "Not Available",
+      "audio_driver": "",
+      "sound": "No sound card was found.  If one is expected, you should install a sound driver provided by the hardware manufacturer.",
+      "ddraw_test": "Not run",
+      "d3d7_test": "Not run"
+    },
+    "qxl-ac97": {
+      "directx": "DirectX 9.0c (4.09.0000.0904)",
+      "video_driver": "vga.dll",
+      "directdraw": "Not Available",
+      "direct3d": "Not Available",
+      "audio_driver": "ac97intc.sys",
+      "sound": "No problems found.",
+      "ddraw_test": "Not run",
+      "d3d7_test": "Not run"
+    },
+    "cirrus-ac97": {
+      "directx": "DirectX 9.0c (4.09.0000.0904)",
+      "video_driver": "vga.dll",
+      "directdraw": "Not Available",
+      "direct3d": "Not Available",
+      "audio_driver": "ac97intc.sys",
+      "sound": "No problems found.",
+      "ddraw_test": "Not run",
+      "d3d7_test": "Not run"
+    }
+  }
+}

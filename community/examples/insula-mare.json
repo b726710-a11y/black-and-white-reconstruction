@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 1540,
+      "z": 1220
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 1640,
+      "z": 1260
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 1580,
+      "z": 1300
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1480,
+      "z": 1320
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1420,
+      "z": 1140
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 3060,
+      "z": 2360
+    }
+  ],
+  "land": "ci-island",
+  "title": "Insula mare",
+  "version": "bw-skirmish/1"
+}

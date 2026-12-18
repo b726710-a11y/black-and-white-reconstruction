@@ -1,0 +1,454 @@
+{
+  "domain": "sdk",
+  "origin": "original",
+  "platform": {
+    "host": "Linux",
+    "arch": "x86_64",
+    "kernel": "7.3.5-200.fc44.x86_64",
+    "python": "3.14.10",
+    "cpu": "AMD Ryzen 9 5900X 12-Core Processor",
+    "system": "Fedora Linux 44 (KDE Plasma Desktop Edition)",
+    "adapter": "NVIDIA GeForce RTX 3070, 620.70.06, 8192 MiB"
+  },
+  "build": {
+    "Linux": {
+      "compiler": "g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+      "kernel": "38c37e7bc97982b303d5628ce105f1445631ae9f94b34fdd35b3b0b937abbe0d",
+      "godot": "4.8",
+      "template": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+      "extension": "6330a569560e71aa072ecc0b8558124d42178775f4df2e4a507f768c8895b258",
+      "export": "aff9f7d7ec6be4da166c872c91bee0f6bc19ec0afcc6e1d86b679cec3e8afdd5"
+    },
+    "Windows": {
+      "compiler": "x86_64-w64-mingw32-g++ (GCC) 16.2.1 20261029 (Fedora MinGW 16.2.1-3.fc44)",
+      "kernel": "9c0aa433944e6dd174e106e226c8d96cb3fdf08a8f5ab5727f24d56c34526b10",
+      "godot": "4.8",
+      "template": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "extension": "1e5a14c8967577c42b1ce26f9dd84446ad306463839b7535f2522516151f1f7c",
+      "export": "0cf3a16bcf1cba20b65a28d517b8d7ecab6dd837fe815b14765340e5edde013e"
+    }
+  },
+  "profiles": {
+    "bw120": {
+      "config_sha256": "f3af32df2b8a31a4b1f84430c498592d13fba84024bae007e54918536436f9be",
+      "archive_sha256": "a81791cc7fbada3c00e378b0a813054803cc2fa15193d2e8785de5d8cfc95a16",
+      "state_sha256": "31c976238c971ad36a8a6ebcc3c50ee45e6fbb97b5860967c666a5d7dd69a9d4",
+      "native_restart": true,
+      "runs": {
+        "headless": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 61,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 352,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 181606,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 54,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 301,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 179504,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "editor": [
+          {
+            "counter": 8,
+            "editor": true,
+            "exchange_us": 65,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 377,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 2776595,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": true,
+            "exchange_us": 58,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 363,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 2250996,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "export": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 52,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 257,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 190374,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 100,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 460,
+            "os": "Linux",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 187110,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "win64_wine": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 87,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 1105,
+            "os": "Windows",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 530015,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 144,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 2739,
+            "os": "Windows",
+            "profile": "bw120",
+            "reward": 3,
+            "startup_us": 500117,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ]
+      },
+      "headless_restart": true,
+      "editor_restart": true,
+      "export_restart": true,
+      "nul_rejected": true,
+      "external_heights": [
+        1.0,
+        2.0,
+        1.0
+      ],
+      "external_data": true,
+      "core_replay_us": {
+        "n": 128,
+        "p50": 22.621,
+        "p95": 24.591,
+        "p99": 39.322
+      },
+      "new_slot_io": {
+        "read_us": {
+          "n": 32,
+          "p50": 74.152,
+          "p95": 197.077,
+          "p99": 224.468
+        },
+        "save_us": {
+          "n": 32,
+          "p50": 2308.157,
+          "p95": 3352.171,
+          "p99": 174039.32
+        }
+      },
+      "graphics": {
+        "counter": 8,
+        "editor": false,
+        "exchange_us": 102,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "headless": false,
+        "height": 2.0,
+        "load_us": 635,
+        "model_samples": 1225,
+        "os": "Linux",
+        "profile": "bw120",
+        "ram_bytes": 0,
+        "renderer": "gl_compatibility",
+        "reward": 3,
+        "size": [
+          1920,
+          1080
+        ],
+        "startup_us": 1942144,
+        "tick": 2,
+        "version": "4.8-stable (official)",
+        "vram_bytes": 24442521,
+        "peak_rss_kib": 295704,
+        "slow_frames": 0,
+        "frame_us": {
+          "n": 128,
+          "p50": 535,
+          "p95": 1486,
+          "p99": 1864
+        },
+        "adapter_us": {
+          "n": 128,
+          "p50": 35,
+          "p95": 64,
+          "p99": 75
+        },
+        "render_cpu_ms": {
+          "n": 128,
+          "p50": 0.147,
+          "p95": 0.386,
+          "p99": 0.448
+        },
+        "render_gpu_ms": {
+          "n": 128,
+          "p50": 0.076,
+          "p95": 0.138,
+          "p99": 0.182
+        }
+      },
+      "rendered": true,
+      "wine_restart": true
+    },
+    "ci": {
+      "config_sha256": "e93a78079e03468fee8e96ba89f5bcb4140e127ae62be8232e0682891c9a0365",
+      "archive_sha256": "a81791cc7fbada3c00e378b0a813054803cc2fa15193d2e8785de5d8cfc95a16",
+      "state_sha256": "a503eed080501214a436060f9b4f4654c678bc554957547f5a1e3cb077b8e7e3",
+      "native_restart": true,
+      "runs": {
+        "headless": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 82,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 579,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 275229,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 96,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 591,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 289342,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "editor": [
+          {
+            "counter": 8,
+            "editor": true,
+            "exchange_us": 98,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 471,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 3223538,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": true,
+            "exchange_us": 120,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 663,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 3200411,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "export": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 47,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 304,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 194041,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 92,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 366,
+            "os": "Linux",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 181393,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ],
+        "win64_wine": [
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 130,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 1125,
+            "os": "Windows",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 448137,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          },
+          {
+            "counter": 8,
+            "editor": false,
+            "exchange_us": 74,
+            "headless": true,
+            "height": 2.0,
+            "load_us": 748,
+            "os": "Windows",
+            "profile": "ci",
+            "reward": 3,
+            "startup_us": 406542,
+            "tick": 2,
+            "version": "4.8-stable (official)"
+          }
+        ]
+      },
+      "headless_restart": true,
+      "editor_restart": true,
+      "export_restart": true,
+      "nul_rejected": true,
+      "external_heights": [
+        1.0,
+        2.0,
+        1.0
+      ],
+      "external_data": true,
+      "core_replay_us": {
+        "n": 128,
+        "p50": 22.821,
+        "p95": 23.37,
+        "p99": 32.361
+      },
+      "new_slot_io": {
+        "read_us": {
+          "n": 32,
+          "p50": 51.102,
+          "p95": 153.945,
+          "p99": 184.046
+        },
+        "save_us": {
+          "n": 32,
+          "p50": 2997.699,
+          "p95": 10253.81,
+          "p99": 101362.787
+        }
+      },
+      "graphics": {
+        "counter": 8,
+        "editor": false,
+        "exchange_us": 82,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "headless": false,
+        "height": 2.0,
+        "load_us": 508,
+        "model_samples": 1225,
+        "os": "Linux",
+        "profile": "ci",
+        "ram_bytes": 0,
+        "renderer": "gl_compatibility",
+        "reward": 3,
+        "size": [
+          1920,
+          1080
+        ],
+        "startup_us": 870198,
+        "tick": 2,
+        "version": "4.8-stable (official)",
+        "vram_bytes": 24442521,
+        "peak_rss_kib": 228020,
+        "slow_frames": 0,
+        "frame_us": {
+          "n": 128,
+          "p50": 478,
+          "p95": 1161,
+          "p99": 1363
+        },
+        "adapter_us": {
+          "n": 128,
+          "p50": 34,
+          "p95": 67,
+          "p99": 95
+        },
+        "render_cpu_ms": {
+          "n": 128,
+          "p50": 0.126,
+          "p95": 0.35,
+          "p99": 0.494
+        },
+        "render_gpu_ms": {
+          "n": 128,
+          "p50": 0.059,
+          "p95": 0.121,
+          "p99": 0.3
+        }
+      },
+      "rendered": true,
+      "wine_restart": true
+    }
+  },
+  "revision": "da4f82b3ed37456b4d09adc3177b2a084d6b8cce",
+  "limits": "Original triangle, one counter, reward and event only. No campaign, game fidelity, input latency or human acceptance.",
+  "comparison": "Exact ordered save bytes, identical ID replay and integer heights. 24 warm-up and 128 measured queries. Nearest-rank percentiles. 60 Hz slow threshold 16666.67 us. Graphics only with --display."
+}

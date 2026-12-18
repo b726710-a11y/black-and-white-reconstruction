@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/b726710-a11y/black-and-white-reconstruction/blob/main/CONTRIBUTING.md
+    about: Find a small check and the project's data boundaries.
+  - name: Report a sensitive issue
+    url: https://github.com/b726710-a11y/black-and-white-reconstruction/security/advisories/new
+    about: Send sensitive information privately to maintainers.

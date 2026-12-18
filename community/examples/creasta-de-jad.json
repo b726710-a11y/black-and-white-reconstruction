@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 1760,
+      "z": 3180
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 1880,
+      "z": 3140
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 1780,
+      "z": 3100
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1840,
+      "z": 3060
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 1800,
+      "z": 3000
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 1780,
+      "z": 1980
+    }
+  ],
+  "land": "ridge",
+  "title": "Creasta de jad",
+  "version": "bw-skirmish/1"
+}

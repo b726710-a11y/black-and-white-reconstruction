@@ -1,0 +1,75 @@
+{
+  "profiles": {
+    "bw120": {
+      "passed": true,
+      "entry_blocked": true,
+      "program_sha256": "ea0b0353621ab9909ca79db5570d5f256ea37afdce890ea3f6d1ae1085a498a3",
+      "state_sha256": "5c2d15efae2c38177c186b1226fbee87bdd343e4fec58142d3b2e72ce9fdb895",
+      "backup_sha256": "d9a69b3c7820d5dd006ce2679df7b399829cc3d0261b08e56c1b6cb7269e544b",
+      "files": 5,
+      "native_object_probe": true,
+      "object_comparison": {
+        "profile": "bw120",
+        "observed_updates": 126,
+        "native_steps": 37,
+        "observed_instructions": 38,
+        "same_x_words": true,
+        "retained_objects": 2,
+        "signals": {
+          "observations": 200,
+          "distinct": 47,
+          "exact": true
+        }
+      }
+    },
+    "ci": {
+      "passed": true,
+      "entry_blocked": true,
+      "program_sha256": "f268df5d76a9fa3cbfbcdcc2a17a50b1da4be09c0abbab62290bad34ee3eb7d3",
+      "state_sha256": "a8850f66092c0318187071d1235b33510b71919af2fd9d7cb9d2d2f9ae412fd8",
+      "backup_sha256": "b67582d84e22dc39fa5188b41345248649ec035193b6ea9baeb128e47210de6c",
+      "files": 13,
+      "native_object_probe": true,
+      "object_comparison": {
+        "profile": "ci",
+        "observed_updates": 105,
+        "native_steps": 40,
+        "observed_instructions": 41,
+        "same_x_words": true,
+        "retained_objects": 3,
+        "signals": {
+          "observations": 200,
+          "distinct": 47,
+          "exact": true
+        }
+      }
+    }
+  },
+  "domain": "sdk",
+  "origin": "original",
+  "date": "2026-12-16",
+  "command": "python -IB tools/check_recovery.py KIT",
+  "snapshot_sha256": "15fd641e085db2791962b97e575a05910a31ef70055ca377324cec2254272e64",
+  "builds": {
+    "Linux": {
+      "compiler": "g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+      "kernel": "38c37e7bc97982b303d5628ce105f1445631ae9f94b34fdd35b3b0b937abbe0d",
+      "reader": "a2e98bbdb7b8a2f1c6f292f6a27857a45e9948e9798d9aefa0b87f02b4d46a50",
+      "godot": "4.8",
+      "template": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+      "extension": "6330a569560e71aa072ecc0b8558124d42178775f4df2e4a507f768c8895b258",
+      "export": "b9c1b4074eff3e9ceb001126911d26c4fe6aabb0b70b06f5598d741861766024"
+    },
+    "Windows": {
+      "compiler": "Zig 0.15.2 x86_64-windows-gnu",
+      "kernel": "ee357fe588b5d85e94bed49242359117f8f6e313d779360f0879b36b8774b6fa",
+      "reader": "801ae8af5719ca09970380bc2f05f2771e5ff581531430e0eb9e5a6fc413de0e",
+      "godot": "4.8",
+      "template": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "extension": "c19acc510d976afd3409a27a0c76e0c8565a7028ebc420660dcc79ac9d9888fa",
+      "export": "a89f54b68e9e29cee45446021121ccfcaa36b4ec4d51fe116c68f4e55770ab7d"
+    }
+  },
+  "limit": "Generated fixtures only. Opaque world bytes. No campaign execution.",
+  "object_limit": "Original fixtures only. Native Linux and Windows reports matched. Wine host counters differ by one instruction. Only object identity and X property checked. No update, lifetime, or full world validation."
+}

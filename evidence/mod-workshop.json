@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-16",
+  "scope": "Twelve original add-ons on Black & White 1.20 x86 under Wine on Fedora, including four that read optional locally installed landscapes. Native Qt editor.",
+  "editor": {
+    "entry": "Atelier de hărți.desktop",
+    "python": "3.14.10",
+    "pyside6": "6.11.2",
+    "installed": true,
+    "entry_sha256": "f3403d024082cbf4a490a114fc64a6945419e495b58e15642ba97042d1ef294b",
+    "isolated_gio_launch": true,
+    "display": [
+      1024,
+      768
+    ],
+    "menu_navigation": [
+      "Portul din zori",
+      "Insula mare",
+      "Golful de chihlimbar",
+      "Portul din zori"
+    ],
+    "editor_exit": 0,
+    "game_started_via_play_button": "A_Portul_din_zori_4a0d0001.txt",
+    "keyboard_saved_population": 7
+  },
+  "tests": {
+    "unittest_tests": 66,
+    "lab": 8,
+    "atelier_chl": 3,
+    "mods_core": 12,
+    "mods_editor": 8,
+    "island_editor": 5,
+    "total": 102
+  },
+  "standalone": {
+    "version": "0.2.1",
+    "tracked_files": 35,
+    "remote": true,
+    "visibility": "private",
+    "revision": "612460ab22d2644192edf5e434175d44f971044c",
+    "workstation_launcher_present": false,
+    "local_landscapes_checked": 12,
+    "byte_identical_packages": 12
+  },
+  "base_terrain_roundtrips": {
+    "delta": {
+      "items": 6,
+      "package_bytes": 8004,
+      "sha256": "c770759695b6bbea6b575ff4c4621199d7dad3a61443ea3d1418e51ddb5db930"
+    },
+    "coves": {
+      "items": 6,
+      "package_bytes": 8004,
+      "sha256": "1d655933dac6d5a2ade73fef4a87bc4ffa86d0ba5936e443c8d54c8d05569c5c"
+    },
+    "ridge": {
+      "items": 6,
+      "package_bytes": 8004,
+      "sha256": "9ca707d2ff9999533440e646fda8b7b54704f85d23e89772fea30c32aa5c75c0"
+    },
+    "island": {
+      "items": 6,
+      "package_bytes": 7989,
+      "sha256": "8541f76c618d59100fb73d36726ee099ccb40a2b6e278c997155d7490e1affe3"
+    },
+    "valley": {
+      "items": 6,
+      "package_bytes": 7989,
+      "sha256": "17d471146790df09691a4164f6dbc72d5962298da6baf734211b49434facc536"
+    },
+    "dawn": {
+      "items": 6,
+      "package_bytes": 7987,
+      "sha256": "f66f63269c92a2420f9d9960e4becaace51d859c4a358a31d2e34d6bd120de69"
+    },
+    "cliffs": {
+      "items": 6,
+      "package_bytes": 7989,
+      "sha256": "63bcda4a86741503cd742c635a7e299be6861d1766d41500b22ab37b0bfc67d9"
+    },
+    "plains": {
+      "items": 6,
+      "package_bytes": 7989,
+      "sha256": "db1d2f3a9d4d0b0a8cf6e867231603185645e52b55400f29ff54d616f28bf8a9"
+    }
+  },
+  "verified_file_counts": {
+    "bw120": 1088,
+    "ci": 1336,
+    "bw120_with_base_map": 1089,
+    "bw120_with_optional_map": 1090
+  },
+  "bw120": [
+    {
+      "scenario": "Portul din zori",
+      "land": "delta",
+      "map": "A_Portul_din_zori_4a0d0001.txt",
+      "recipe": "community/examples/portul-din-zori.json",
+      "zip_bytes": 8004,
+      "zip_sha256": "c770759695b6bbea6b575ff4c4621199d7dad3a61443ea3d1418e51ddb5db930",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "early_population_reads": [
+        11,
+        10
+      ],
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Golful de chihlimbar",
+      "land": "coves",
+      "map": "A_Golful_de_chihlimbar_808b5fb9.txt",
+      "recipe": "community/examples/golful-de-chihlimbar.json",
+      "zip_bytes": 8906,
+      "zip_sha256": "4fac9b8b373a06c01594152ddb98724570fc75b661e2a2d7d76202e0420db3f5",
+      "home_tribe": "GREEK",
+      "people_requested": 14,
+      "early_population_reads": [
+        12
+      ],
+      "town_stats_numeric": {
+        "final_total_population": 14,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Creasta de jad",
+      "land": "ridge",
+      "map": "A_Creasta_de_jad_88566a35.txt",
+      "recipe": "community/examples/creasta-de-jad.json",
+      "zip_bytes": 7998,
+      "zip_sha256": "fa6d6aec9985bdb80a02f22bbc1bd75629d0d9bfb46996958902e6e86ab8de7c",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Insula norilor",
+      "land": "island",
+      "map": "A_Insula_norilor_a48e6788.txt",
+      "recipe": "community/examples/insula-norilor.json",
+      "zip_bytes": 7983,
+      "zip_sha256": "eda15134f2677dca6135cbbc4cb4300c96d752370558f8a568ce9c0494337fbb",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Valea salciilor",
+      "land": "valley",
+      "map": "A_Valea_salciilor_ee95200f.txt",
+      "recipe": "community/examples/valea-salciilor.json",
+      "zip_bytes": 7989,
+      "zip_sha256": "7947c5c2b9b748e89f7b4b04982dc289dcd3015e504be9a9a71f88c0be2222a7",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Răsărit la golf",
+      "land": "dawn",
+      "map": "A_Rasarit_la_golf_44bbb376.txt",
+      "recipe": "community/examples/rasarit-la-golf.json",
+      "zip_bytes": 7991,
+      "zip_sha256": "d7343b43df5039b74d4a33f54c61082d1c8a75502eda3c07fe1dd009b6bb5589",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Stâncile reci",
+      "land": "cliffs",
+      "map": "A_Stancile_reci_5db20200.txt",
+      "recipe": "community/examples/stancile-reci.json",
+      "zip_bytes": 7979,
+      "zip_sha256": "013174ce1b0926d4e880a8db12eb0396b3886eb79bd6474fcebe771445a27884",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Câmpia cu izvoare",
+      "land": "plains",
+      "map": "A_Campia_cu_izvoare_166304ba.txt",
+      "recipe": "community/examples/campia-cu-izvoare.json",
+      "zip_bytes": 8003,
+      "zip_sha256": "c029c9e790d46920f1673452005c2174d71f5ffe5a01bab0886b5ae237e8e304",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0,
+      "store_at_start": {
+        "food": 2400,
+        "wood": 1800
+      }
+    },
+    {
+      "scenario": "Laguna de corali",
+      "land": "ci-bays",
+      "map": "A_Laguna_de_corali_e6c7b461.txt",
+      "recipe": "community/examples/laguna-de-corali.json",
+      "zip_bytes": 8012,
+      "zip_sha256": "3f361269f2876ef271fcd8166fe767da4191b1e8f11b41aa547722ca181b040e",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Arcul de piatră",
+      "land": "ci-arch",
+      "map": "A_Arcul_de_piatra_79bcba10.txt",
+      "recipe": "community/examples/arcul-de-piatra.json",
+      "zip_bytes": 8008,
+      "zip_sha256": "1e8323a4fadb8435470fd794f2a735370a0598511093a7a6951485860725a7cd",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Reciful verde",
+      "land": "ci-reef",
+      "map": "A_Reciful_verde_5f59687d.txt",
+      "recipe": "community/examples/reciful-verde.json",
+      "zip_bytes": 6457,
+      "zip_sha256": "8388ebad28095bd1eb060723553771613c9ecce63bc1ec1e0a953ccba3dc5a5e",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    },
+    {
+      "scenario": "Insula mare",
+      "land": "ci-island",
+      "map": "A_Insula_mare_deff7c3c.txt",
+      "recipe": "community/examples/insula-mare.json",
+      "zip_bytes": 7996,
+      "zip_sha256": "e82d0234a0a3226e78890d1eb0501fff48cd8f5c376c4d342516e6e0818f8598",
+      "home_tribe": "CELTIC",
+      "people_requested": 12,
+      "town_stats_numeric": {
+        "final_total_population": 12,
+        "births": 0,
+        "deaths": 0
+      },
+      "loaded_zip_in_game": true,
+      "camera_moved": true,
+      "quit_confirmed": true,
+      "wine_exit": 0
+    }
+  ],
+  "first_run": {
+    "fresh_profile_prompt": true,
+    "starts_campaign_intro": true,
+    "intro_run_timeout_s": 275,
+    "completed_intro_in_this_run": false,
+    "skirmish_on_relaunch": true,
+    "separate_disposable_home": true
+  },
+  "cleanup": {
+    "interrupted_fuse_server_detached_on_retest": true,
+    "temporary_mount_removed": true
+  },
+  "ci": {
+    "skirmish_list": true,
+    "world_entered": false,
+    "result": "Stopped during map loading with both a new profile and an existing test profile with a creature. Wine reported a fatal error even though the wrapper exited normally.",
+    "enabled": false,
+    "campaign_launcher_unchanged": true,
+    "control": "Loading a stock base-game Skirmish map on this expansion profile also failed before the 3D scene.",
+    "launcher_diagnostics": {
+      "sample_logs": 11,
+      "detected_fatal_exit_zero": 1,
+      "control_only": true
+    }
+  },
+  "not_verified": [
+    "Every parameter combination",
+    "All store and forest counts",
+    "Skirmish session save and reload",
+    "Visual equivalence",
+    "Native campaign execution"
+  ],
+  "optional_terrain_roundtrips": {
+    "ci-bays": {
+      "items": 6,
+      "package_bytes": 8012,
+      "sha256": "3f361269f2876ef271fcd8166fe767da4191b1e8f11b41aa547722ca181b040e"
+    },
+    "ci-arch": {
+      "items": 6,
+      "package_bytes": 8008,
+      "sha256": "1e8323a4fadb8435470fd794f2a735370a0598511093a7a6951485860725a7cd"
+    },
+    "ci-reef": {
+      "items": 5,
+      "package_bytes": 6457,
+      "sha256": "8388ebad28095bd1eb060723553771613c9ecce63bc1ec1e0a953ccba3dc5a5e"
+    },
+    "ci-island": {
+      "items": 6,
+      "package_bytes": 7996,
+      "sha256": "e82d0234a0a3226e78890d1eb0501fff48cd8f5c376c4d342516e6e0818f8598"
+    }
+  },
+  "skirmish_menu": {
+    "continue_current_session": true,
+    "leave_skirmish": true,
+    "save_action_visible_in_main_menu": false
+  }
+}

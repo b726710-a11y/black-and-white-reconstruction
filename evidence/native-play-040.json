@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G2": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/bw_sea_dialogue_probe.py \"$ENGINE\" \"$WORLD\" \"$OBSERVED\" \"$ZONE\" --live \"$LIVE\"",
+        "observed": "Controls 620 and 621 returned 2 and 69 camera readings. The live comparison checked 50 samples with the inferred phase. The fade resumed at 549 and 575. The stops at 580 and 606 depend on the sampled mixer.",
+        "limit": "Only nine out of twelve available lines are reached. The introductory video request at PC 46056 stops the opening. The sub-frame clock is inferred. At turn 492 the viewer places terrain above the low camera and occludes the speakers. Fade, silhouettes, gain, gait and clip scheduling are approximations."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "With 17 imported clips the listeners turned and gestured after the swim. The client played nine lines and resumed both channels. The camera faded at turns 539 to 580 with manual steps. Separate nominal replay from saves at 410, 499, 554 and 575 matched the uninterrupted journal at 606.",
+        "limit": "Only nine out of twelve available lines are reached. The introductory video request at PC 46056 stops the opening. The sub-frame clock is inferred. At turn 492 the viewer places terrain above the low camera and occludes the speakers. Fade, silhouettes, gain, gait and clip scheduling are approximations."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 304 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD_WITH_GOAL\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Qt and CLI created the same ZIP with a beacon, four terrain edits and a two-target rule. The Linux client saved the first mark and Win64 under Wine restored it. The crystal could light up and complete the objective. Reload restored the unlit crystal. A duplicate counted once. Selecting the second target completed the objective. Native replay and uninterrupted journals matched byte for byte.",
+        "limit": "One declarative BW objective and one dry-land beacon. No original campaign objective, arbitrary placement or Windows hardware acceptance."
+      }
+    },
+    "ci": {
+      "G2": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/ci_town_links_probe.py \"$ENGINE\" \"$LEVEL\" \"$EDITOR\" \"$LND\" \"$SAVED_WORLD\" \"$OBSERVED\"",
+        "observed": "Controls 618, 619, 622 and 623 checked 563, 603, 603 and 606 stack operations. Ten buildings retain their previous town after transfer. The conditional opening matched 3478 events, including 344 of 490 in update 17.",
+        "limit": "This requires two supplied draws and one extra conditional state. Execution stops at the handler at PC 102300 on turn 17. The new building uses ground height for display. Foundations, construction and damage are incomplete."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "After the piers and five earlier buildings, Tab and clicking selected the new building and ten transferred buildings. A previous terminal save advanced within turn 17. Two invalid journals were rejected and rollback passed.",
+        "limit": "This requires two supplied draws and one extra conditional state. Execution stops at the handler at PC 102300 on turn 17. The new building uses ground height for display. Foundations, construction and damage are incomplete."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the selection and next turn. The later state at turn 16 matched, including its digest.",
+        "limit": "No native Windows session. Automatic input, virtual display and an isolated audio mixer only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "c5977f7cc87b84fa66936b12bd903c497df48ad6",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 136s python3 -IB tools/check_play_mod_entry.py \"$KIT\" \"$REFERENCE\" \"$WORLD\" \"$BW_MOD\" \"$CI_MOD\"",
+        "observed": "Base, edited, base and edited routes reopened the same state on turn 8. Target height changed from 68.38 to 76.38. Both generations survived in each slot. All input files including audio stayed identical.",
+        "limit": "Linux SDK arguments and the packaged live process only. The graphical tests of each variant are independent. No general scripting or campaign save claim."
+      }
+    }
+  }
+}

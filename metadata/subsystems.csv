@@ -1,0 +1,45 @@
+id,profile,target,scope,evidence,observation,discovered,understood,reconstructed,compiled,linked_from_source,exact_match,equivalent,ported,behaviour_verified
+startup,bw120,BW1W120,"Pornire, configurare, limbă, profiluri și erori",evidence/lab-xp.json,"Instalare XP și actualizare 1.20, verificare CD blocată",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+startup,ci,BW1WCI,"Pornire, configurare, limbă, profiluri și erori",evidence/lab-xp.json,"Instalare XP, verificare CD blocată",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+entities,bw120,BW1W120,"Identități, ierarhii, proprietate și ciclu de viață",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+entities,ci,BW1WCI,"Identități, ierarhii, proprietate și ciclu de viață",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+terrain,bw120,BW1W120,"Teren, obstacole, apă, navigație și tranziții",evidence/kits.json,Fișiere LND,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+terrain,ci,BW1WCI,"Teren, obstacole, apă, navigație și tranziții",evidence/kits.json,Fișiere LND,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+settlements,bw120,BW1W120,"Săteni, nevoi, producție, construcții și populație",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+settlements,ci,BW1WCI,"Săteni, nevoi, producție, construcții și populație",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+perception,bw120,BW1W120,"Percepția creaturii, atenția și contextul",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+perception,ci,BW1WCI,"Percepția creaturii, atenția și contextul",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+learning,bw120,BW1W120,"Decizii, învățare, feedback și memorie",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+learning,ci,BW1WCI,"Decizii, învățare, feedback și memorie",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+embodiment,bw120,BW1W120,"Mișcare, dezvoltare, nevoi și interacțiuni fizice",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+embodiment,ci,BW1WCI,"Mișcare, dezvoltare, nevoi și interacțiuni fizice",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+input,bw120,BW1W120,"Mână, cameră, gesturi, legături și prioritate",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+input,ci,BW1WCI,"Mână, cameră, gesturi, legături și prioritate",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+influence,bw120,BW1W120,"Miracole, costuri, efecte, credință și influență",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+influence,ci,BW1WCI,"Miracole, costuri, efecte, credință și influență",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+physics,bw120,BW1W120,"Coliziuni, aruncări, impacturi și timp",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+physics,ci,BW1WCI,"Coliziuni, aruncări, impacturi și timp",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+progression,bw120,BW1W120,"Obiective, eșec, recompense, tranziții și final",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+progression,ci,BW1WCI,"Obiective, eșec, recompense, tranziții și final",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+vm,bw120,BW1W120,"Instrucțiuni, referințe, planificare, erori și restaurare",evidence/chl-xp.json,Citire structurală XP pe două implementări și execuție separată de exemple proprii,partial,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+vm,ci,BW1WCI,"Instrucțiuni, referințe, planificare, erori și restaurare",evidence/chl-xp.json,Citire structurală XP pe două implementări și execuție separată de exemple proprii,partial,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+native,bw120,BW1W120,"Semnături, efecte, rezultate și timp pentru apelurile native",evidence/authoring-catalog.json,Declarații ale utilitarului,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+native,ci,BW1WCI,"Semnături, efecte, rezultate și timp pentru apelurile native",evidence/authoring-catalog.json,Declarații ale utilitarului,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+scripts,bw120,BW1W120,"Campanii, provocări, surse și recompilare",evidence/corpus-bw120.json,Structură statică și pornire externă observată prin Wine,partial,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+scripts,ci,BW1WCI,"Campanii, provocări, surse și recompilare",evidence/corpus-ci.json,Structură statică și pornire externă observată prin Wine,partial,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+expansion,bw120,BW1W120,"Diferențe Creature Isle, clase, interacțiuni și progres",evidence/corpus-bw120.json,Bază de comparație,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+expansion,ci,BW1WCI,"Diferențe Creature Isle, clase, interacțiuni și progres",evidence/corpus-ci.json,CHL 8 distinct,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+geometry,bw120,BW1W120,"Geometrie, schelet, ponderi, transformări, atașamente și animație",evidence/kits.json,Extensii de fișiere,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+geometry,ci,BW1WCI,"Geometrie, schelet, ponderi, transformări, atașamente și animație",evidence/kits.json,Extensii de fișiere,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+render,bw120,BW1W120,"Texturi, culori, iluminare, apă, transparență și efecte",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+render,ci,BW1WCI,"Texturi, culori, iluminare, apă, transparență și efecte",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+ui,bw120,BW1W120,"Meniuri, text, traducere, scalare și accesibilitate",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+ui,ci,BW1WCI,"Meniuri, text, traducere, scalare și accesibilitate",,,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+av,bw120,BW1W120,"Voci, sunet pozițional, sincronizare și video",evidence/kits.json,Extensii și importuri,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+av,ci,BW1WCI,"Voci, sunet pozițional, sincronizare și video",evidence/kits.json,Extensii și importuri,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+save,bw120,BW1W120,"Lume, cunoștințe, timere, evenimente, sarcini, aleatoriu și migrare",evidence/compatibility-slots.json,"Sloturile 19 și 20 verificate pe copii. Starea lumii rămâne opacă",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+save,ci,BW1WCI,"Lume, cunoștințe, timere, evenimente, sarcini, aleatoriu și migrare",evidence/compatibility-slots.json,"Sloturile 19 și 20 verificate pe copii. Starea lumii rămâne opacă",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+network,bw120,BW1W120,"Moduri locale, protocoale, dependențe externe și versiuni",evidence/kits.json,"Bibliotecă și importuri, fără sesiune",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+network,ci,BW1WCI,"Moduri locale, protocoale, dependențe externe și versiuni",evidence/kits.json,"Bibliotecă și importuri, fără sesiune",partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+diagnostics,bw120,BW1W120,"Jurnale, măsurători, comparații și erori explicite",docs/SCENARIO.md,Jurnal extern pe date sintetice,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed
+diagnostics,ci,BW1WCI,"Jurnale, măsurători, comparații și erori explicite",docs/SCENARIO.md,Jurnal extern pe date sintetice,partial,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed,unassessed

@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 3960,
+      "z": 2340
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 4080,
+      "z": 2420
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 3880,
+      "z": 2260
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 3960,
+      "z": 2220
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 3840,
+      "z": 2440
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 1560,
+      "z": 3400
+    }
+  ],
+  "land": "plains",
+  "title": "Câmpia cu izvoare",
+  "version": "bw-skirmish/1"
+}

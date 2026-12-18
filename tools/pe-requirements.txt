@@ -1,0 +1,4 @@
+# Optional Linux x64 analysis environment only. The reader and SDK do not use these.
+iced-x86==1.21.0
+unicorn==2.1.4
+z3-solver==4.13.4.0

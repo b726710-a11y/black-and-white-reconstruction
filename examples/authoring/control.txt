@@ -1,0 +1,15 @@
+begin script Reservoir
+    indexValue = 1
+    scoreValue = 0
+start
+    while indexValue < 5
+        if indexValue > 2
+            scoreValue = scoreValue + indexValue * 2
+        else
+            scoreValue = scoreValue + indexValue
+        end if
+        indexValue = indexValue + 1
+    end while
+end script Reservoir
+
+run script Reservoir

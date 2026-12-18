@@ -1,0 +1,136 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-17",
+  "revision": "1b213d15bd50ff5b89ee134b6434573bbd38bd42",
+  "origin": "generated synthetic inputs",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER",
+    "python -IB tools/check_schedule.py READER",
+    "python -IB tools/check_ci.py READER",
+    "python -IB tools/check_stage.py READER",
+    "python -IB tools/check_handoff.py READER",
+    "python -IB tools/check_static.py READER",
+    "python -IB tools/check_local.py READER",
+    "python -IB tools/check_point.py READER",
+    "python -IB tools/check_placement.py READER"
+  ],
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 16.2.1",
+      "engine": "C++20 native reader",
+      "sha256": "f839604eb8bb37ce5d69e0f75fd64e3ddc4890e7e4e647aceeca91fc507c97bd"
+    },
+    {
+      "platform": "Fedora x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "Win64 console under Wine 11.23 Staging",
+      "sha256": "0262691f12183d7254872eb123759c5f533dc0711833568a03ef774607159ed2"
+    }
+  ],
+  "identical_checks": 672,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 142,
+      "sha256": "3a3fc40ad2d208c084b23c6f5a4d32753a90f6279fffe8ef1b4f2890028b63c4"
+    },
+    {
+      "profile": "ci",
+      "probes": 53,
+      "sha256": "abfdf1e1b3832f5252fe4eb77cab9d22db787c1d0c18dc951c1515e5340eee9b"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "native_windows": "unverified for this revision",
+  "interactive_windows": "unverified",
+  "limits": "No game files used in these checks. Campaigns, full world recovery, executable reconstruction and visual play remain open.",
+  "schedule": {
+    "probes": 33,
+    "sha256": "3262cb495dc1d6a530f0dbbb906461e0fc0b2d428f73e7b2d45e3109873b3e19",
+    "profiles": [
+      "ci",
+      "bw120 rejection"
+    ],
+    "scope": "Synthetic checks for two runnable siblings, one sleeping task, array boundaries and a cold restart. No installed game data."
+  },
+  "previous_revision": "ae2058bccb780eee823479e2922e69f19cfab91f",
+  "prior_check_hashes_unchanged": true,
+  "ci": {
+    "profile": "ci",
+    "probes": 22,
+    "sha256": "1c72ead93e98b49e3e3d64b5578c904d477c81e80376aa6c243ab16f50205fad",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated checks for scoped request handles and help settings. Two synthetic cold resumes. No installed game data."
+  },
+  "stage": {
+    "profile": "ci",
+    "probes": 74,
+    "sha256": "5e154bc5e31970bc855ce81713e4f15ee68dc2f091babe25ba6175e69554d844",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Synthetic companion and snapshot parsing, bounded property readbacks, nested scheduling and level queries. No installed data or live host events."
+  },
+  "handoff": {
+    "profile": "ci",
+    "probes": 42,
+    "sha256": "157ed40a6d2a3fda41c47de3483c64003131d2bf0d4152dfa7b43b7f8e4a65eb",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Synthetic town argument lifetime, concurrent callers, completed script state validation and building references. No installed data or live host events."
+  },
+  "static": {
+    "profile": "ci",
+    "probes": 29,
+    "sha256": "a70764321e49ef7dc49b52e113230689ec393fadfd5f0cbbd78fa18dec7054ef",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Synthetic static flag settings, saved mask inspection, ambiguous inputs and incomplete sequences. No installed data or live host events."
+  },
+  "local": {
+    "profile": "ci",
+    "probes": 51,
+    "sha256": "4aedd23577900cf4db06b8eca44021687efd3eb14059d87a84eb8ce15c6431f7",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated direct local references, transient handle reuse, isolated building and animated feature flags, ambiguous and truncated saves. No installed data."
+  },
+  "point": {
+    "profile": "ci",
+    "probes": 92,
+    "sha256": "ea674c6451b784c4041cd8db2e795c2987788c14a8f3ca119d1f49ad9043b53d",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated feature tags, exact queries, indexed local arrays, property reads and writes, paired masks and vertical offsets. No installed data."
+  },
+  "placement": {
+    "profile": "ci",
+    "probes": 46,
+    "sha256": "bbc3d5983cc6e4c58bc8aaf91c0b9c2dd2a53b46b0b86d44e4c6175389b0c90e",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated typed local placements, terrain heights, saved cells, invalid input and identity conflicts. No installed data."
+  }
+}

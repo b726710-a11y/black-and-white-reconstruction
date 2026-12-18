@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "profiles": {
+    "bw120": {
+      "G2": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_bw_live.py \"$LIVE\" \"$WORLD\"",
+        "observed": "The resident route emitted a single non-positional speech command at dispatch 155. A cold restart reproduced the next updates through 159.",
+        "limit": "No autonomous resident decisions. Focus on the moving resident remains unsupported."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display",
+        "observed": "Four positional cues including the first click and a separate speech channel were exercised. An isolated mixer detected the voice once. Reload stopped active voices.",
+        "limit": "No autonomous resident decisions. Focus on the moving resident remains unsupported. Original models, complete hand physics and full tutorial not verified."
+      },
+      "G5": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G5",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_live_session.py \"$LIVE\" \"$WORLD\"",
+        "observed": "A clean build from this revision loaded imported content without original executable code. A second process recovered the journal. Both concurrent writes from stale state and divergent replay were refused.",
+        "limit": "Only the opening and bounded replay were checked. No full VM snapshot or complete independent campaign."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile bw120 --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the same state and next update. Later dispatch 58 matched again after 8608 instructions.",
+        "limit": "No native Windows desktop acceptance. Audio output was measured through a dummy driver only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "bw120",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$EDITED_WORLD\" --profile bw120 --display",
+        "observed": "Reimporting the local editor ZIP kept the new bindings. The modified target reached 28.81000 instead of 20.68887 and the modified journal resumed.",
+        "limit": "Altitude layers only. Other mod categories, packaging for public release and user trials remain open."
+      }
+    },
+    "ci": {
+      "G2": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G2",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/ci_display_probe.py \"$ENGINE\" \"$LEVEL\" \"$EDITOR\" \"$LND\" \"$OBSERVED\" \"$INFO\"",
+        "observed": "Three render phase sequences reproduced the next update from dispatch 15 through 16. The recorded clock uses a duration of 2000 ms. Two confirmed draws are external.",
+        "limit": "The opening still requires the initial random state. Reading action lists does not demonstrate creature learning. Town creation is pending."
+      },
+      "G3": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G3",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display",
+        "observed": "Three flowers were present. The displayed progress after seven manual intervals was 700 ms. The launcher test also saved and reopened a separate player with frame input at update 16.",
+        "limit": "The opening still requires the initial random state. Reading action lists does not demonstrate creature learning. Town creation is pending. Original models, complete hand physics and full tutorial not verified."
+      },
+      "G5": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G5",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_live_session.py \"$LIVE\" \"$WORLD\"",
+        "observed": "A clean build from this revision loaded imported content without original executable code. A second process recovered the journal. Both concurrent writes from stale state and divergent replay were refused.",
+        "limit": "Only the opening and bounded replay were checked. No full VM snapshot or complete independent campaign."
+      },
+      "G7": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G7",
+        "platform": "linux-x86_64 + win64-wine",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$WORLD\" --profile ci --display --other \"$READER\"",
+        "observed": "Both transfer directions between Fedora and Win64 under Wine restored the same state and next update. Later dispatch 15 matched again after 5308 instructions.",
+        "limit": "No native Windows desktop acceptance. Audio output was measured through a dummy driver only."
+      },
+      "G8": {
+        "domain": "games",
+        "profile": "ci",
+        "metric": "gate",
+        "revision": "4915d870d960e69479fd577e3d65ea9d9e4d613d",
+        "origin": "supplied-reference",
+        "result": "partial",
+        "id": "G8",
+        "platform": "linux-x86_64",
+        "engine": "C++20 and Godot 4.8, local prepared world and disposable saves",
+        "command": "timeout 90s python3 -IB tools/check_play_client.py \"$CLIENT\" \"$EDITED_WORLD\" --profile ci --display",
+        "observed": "Reimporting the local editor ZIP kept the new bindings. The modified target reached 76.38000 instead of 68.38449 and the modified journal resumed.",
+        "limit": "Altitude layers only. Other mod categories, packaging for public release and user trials remain open."
+      }
+    }
+  }
+}

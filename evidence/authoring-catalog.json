@@ -1,0 +1,89 @@
+{
+  "scope": "tool-side Java declarations only",
+  "profiles": {
+    "bw120": {
+      "commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "chl_version": 7,
+      "OPCode": {
+        "sha256": "b3f09254c0799bfd6ce97559316d51c24cf974d12527d8a3426825568aeeaded",
+        "count": 30,
+        "ordinal_range": [
+          0,
+          29
+        ],
+        "labels_contiguous": true,
+        "unknown_or_unused_name_tokens": 0,
+        "none_name": 0,
+        "never_found_comments": 1,
+        "url": "https://github.com/Daniels118/blackandwhite/blob/11081d435b95de7d7710df5d0f489e5aa3d268b3/chlasm/src/it/ld/bw/chl/model/OPCode.java"
+      },
+      "NativeFunction": {
+        "sha256": "bb90a09663355f9bf8667f820e5d8ee95a9ba312a104df610ebd198c47d6d7f8",
+        "count": 464,
+        "ordinal_range": [
+          0,
+          463
+        ],
+        "labels_contiguous": true,
+        "unknown_or_unused_name_tokens": 0,
+        "none_name": 1,
+        "never_found_comments": 132,
+        "calls_with_untyped_arguments": 21,
+        "untyped_argument_slots": 45,
+        "of_these_calls_untyped_result": 5,
+        "empty_constructors": 17,
+        "url": "https://github.com/Daniels118/blackandwhite/blob/11081d435b95de7d7710df5d0f489e5aa3d268b3/chlasm/src/it/ld/bw/chl/model/NativeFunction.java"
+      }
+    },
+    "ci": {
+      "commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "chl_version": 8,
+      "OPCode": {
+        "sha256": "81efbc5adfa063d14b0aaad207d0820be057e32bd28d19121a592f462ea6b966",
+        "count": 45,
+        "ordinal_range": [
+          0,
+          44
+        ],
+        "labels_contiguous": true,
+        "unknown_or_unused_name_tokens": 0,
+        "none_name": 0,
+        "never_found_comments": 1,
+        "url": "https://github.com/Daniels118/blackandwhite_ci/blob/62fca538e99a72d635a17323a1e8eb868471f75b/chlasm_ci/src/it/ld/bw/chl/model/OPCode.java"
+      },
+      "NativeFunction": {
+        "sha256": "da1748157d3c664d50f3b513ebdf1e28a5fad11e05ca1832b52d1e1f73708432",
+        "count": 528,
+        "ordinal_range": [
+          0,
+          527
+        ],
+        "labels_contiguous": true,
+        "unknown_or_unused_name_tokens": 0,
+        "none_name": 1,
+        "never_found_comments": 0,
+        "calls_with_untyped_arguments": 55,
+        "untyped_argument_slots": 131,
+        "of_these_calls_untyped_result": 7,
+        "empty_constructors": 18,
+        "url": "https://github.com/Daniels118/blackandwhite_ci/blob/62fca538e99a72d635a17323a1e8eb868471f75b/chlasm_ci/src/it/ld/bw/chl/model/NativeFunction.java"
+      }
+    }
+  },
+  "comparison": {
+    "OPCode": {
+      "bw120_only_names": 0,
+      "ci_only_names": 15,
+      "common_names": 30,
+      "common_names_different_ordinal": 0,
+      "common_names_different_constructor_text": 0
+    },
+    "NativeFunction": {
+      "bw120_only_names": 9,
+      "ci_only_names": 73,
+      "common_names": 455,
+      "common_names_different_ordinal": 437,
+      "common_names_different_constructor_text": 94
+    }
+  }
+}

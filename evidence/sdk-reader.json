@@ -1,0 +1,52 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-16",
+  "revision": "6b793ef38e7cdce80a2e9b43967f21803b635e25",
+  "origin": "generated synthetic inputs",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER"
+  ],
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 16.2.1",
+      "engine": "C++20 native reader",
+      "sha256": "1f66beb9443c830e9d23bf8e968f3d231b2540af0070acda95d2503252c5a1c2"
+    },
+    {
+      "platform": "Windows 11 x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "native Win64 console in Session 0",
+      "sha256": "29094e00327bd72c9b49e943844fa3fa32a90e7142d5a3c3230d93bf3c2f244c"
+    }
+  ],
+  "identical_checks": 203,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 68,
+      "sha256": "35982a0bc8abe6186d1b245ab7548bb7ab0e5fcae9c9e489e99b22397386fcdd"
+    },
+    {
+      "profile": "ci",
+      "probes": 47,
+      "sha256": "9067222e9e9f2a646279828ee2f10b9dcc1bc26580452cadb1336ba7cc31eedc"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "limits": "No game files used in the cross-platform controls. No visual client bundled here. Human interaction, full campaign support and world recovery remain open."
+}

@@ -1,0 +1,96 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-17",
+  "revision": "9601e2aba668e91f563f21c18589f92d45cba4da",
+  "origin": "generated synthetic inputs",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER",
+    "python -IB tools/check_schedule.py READER",
+    "python -IB tools/check_ci.py READER",
+    "python -IB tools/check_stage.py READER",
+    "python -IB tools/check_handoff.py READER"
+  ],
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 16.2.1",
+      "engine": "C++20 native reader",
+      "sha256": "70a8f26eff62fa51b7ea9fc4795dca6bbe20c6426576fca8f56d989b9ada1985"
+    },
+    {
+      "platform": "Fedora x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "Win64 console under Wine 11.23 Staging",
+      "sha256": "e067ee2ed32849752ef736b72bee50dd7f4659df4be6f25918b5485ea1637837"
+    }
+  ],
+  "identical_checks": 454,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 142,
+      "sha256": "3a3fc40ad2d208c084b23c6f5a4d32753a90f6279fffe8ef1b4f2890028b63c4"
+    },
+    {
+      "profile": "ci",
+      "probes": 53,
+      "sha256": "abfdf1e1b3832f5252fe4eb77cab9d22db787c1d0c18dc951c1515e5340eee9b"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "native_windows": "unverified for this revision",
+  "interactive_windows": "unverified",
+  "limits": "No game files used in these checks. Campaigns, full world recovery, executable reconstruction and visual play remain open.",
+  "schedule": {
+    "probes": 33,
+    "sha256": "3262cb495dc1d6a530f0dbbb906461e0fc0b2d428f73e7b2d45e3109873b3e19",
+    "profiles": [
+      "ci",
+      "bw120 rejection"
+    ],
+    "scope": "Synthetic checks for two runnable siblings, one sleeping task, array boundaries and a cold restart. No installed game data."
+  },
+  "previous_revision": "45b68c828bf76be7a2c55d56e6bfa0e0ea32b242",
+  "prior_check_hashes_unchanged": true,
+  "ci": {
+    "profile": "ci",
+    "probes": 22,
+    "sha256": "1c72ead93e98b49e3e3d64b5578c904d477c81e80376aa6c243ab16f50205fad",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Generated checks for scoped request handles and help settings. Two synthetic cold resumes. No installed game data."
+  },
+  "stage": {
+    "profile": "ci",
+    "probes": 74,
+    "sha256": "5e154bc5e31970bc855ce81713e4f15ee68dc2f091babe25ba6175e69554d844",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Synthetic companion and snapshot parsing, bounded property readbacks, nested scheduling and level queries. No installed data or live host events."
+  },
+  "handoff": {
+    "profile": "ci",
+    "probes": 42,
+    "sha256": "157ed40a6d2a3fda41c47de3483c64003131d2bf0d4152dfa7b43b7f8e4a65eb",
+    "profiles": [
+      "ci"
+    ],
+    "scope": "Synthetic town argument lifetime, concurrent callers, completed script state validation and building references. No installed data or live host events."
+  }
+}

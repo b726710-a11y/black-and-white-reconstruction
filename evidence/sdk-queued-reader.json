@@ -1,0 +1,118 @@
+{
+  "domain": "sdk",
+  "date": "2026-12-17",
+  "revision": "dbd05b9cf6f5d2873f731dbd94243a510e240a05",
+  "origin": "original synthetic programs and generated saves",
+  "artifact": "standalone reader",
+  "result": "pass",
+  "commands": [
+    "python -IB tools/check_world.py READER",
+    "python -IB tools/check_level.py READER",
+    "python -IB tools/check_schedule.py READER",
+    "python -IB tools/check_ci.py READER",
+    "python -IB tools/check_stage.py READER",
+    "python -IB tools/check_handoff.py READER",
+    "python -IB tools/check_static.py READER",
+    "python -IB tools/check_local.py READER",
+    "python -IB tools/check_point.py READER",
+    "python -IB tools/check_placement.py READER",
+    "python -IB tools/check_join.py READER",
+    "python -IB tools/check_placement105.py READER"
+  ],
+  "limit": "CLI comparisons on Fedora and Win64 under Wine only. No campaign, fan, native Windows or complete world acceptance.",
+  "hosts": [
+    {
+      "platform": "Fedora x64",
+      "compiler": "GCC 14.3.1",
+      "engine": "C++20 native reader",
+      "sha256": "03822349d5f1d11473e75c4cfa75735db8bdd06791407109f9a57a53eb5a25a4"
+    },
+    {
+      "platform": "Fedora x64",
+      "compiler": "MinGW GCC 16.2.1 on Fedora",
+      "engine": "Win64 console under Wine 11.23 Staging",
+      "sha256": "eda0b5c4920d2e65ab8b7b8dee846b61650936e92ef525b5ae08de1475ff0098"
+    }
+  ],
+  "identical_checks": 739,
+  "world": [
+    {
+      "profile": "bw120",
+      "probes": 142,
+      "sha256": "3a3fc40ad2d208c084b23c6f5a4d32753a90f6279fffe8ef1b4f2890028b63c4"
+    },
+    {
+      "profile": "ci",
+      "probes": 53,
+      "sha256": "abfdf1e1b3832f5252fe4eb77cab9d22db787c1d0c18dc951c1515e5340eee9b"
+    }
+  ],
+  "level": [
+    {
+      "profile": "bw120",
+      "probes": 44,
+      "results_sha256": "7ac74d6c60f00051531b91a5199abe2a34469a2ab7c404be5f671206fcb64c4e"
+    },
+    {
+      "profile": "ci",
+      "probes": 44,
+      "results_sha256": "42fa9d8c0fc0f6406a286481e12c57aa89c9d945748ca3523551206f843fb30b"
+    }
+  ],
+  "schedule": {
+    "probes": 33,
+    "sha256": "3262cb495dc1d6a530f0dbbb906461e0fc0b2d428f73e7b2d45e3109873b3e19"
+  },
+  "ci": {
+    "profile": "ci",
+    "probes": 22,
+    "sha256": "1c72ead93e98b49e3e3d64b5578c904d477c81e80376aa6c243ab16f50205fad"
+  },
+  "stage": {
+    "profile": "ci",
+    "probes": 74,
+    "sha256": "5e154bc5e31970bc855ce81713e4f15ee68dc2f091babe25ba6175e69554d844"
+  },
+  "handoff": {
+    "profile": "ci",
+    "probes": 42,
+    "sha256": "157ed40a6d2a3fda41c47de3483c64003131d2bf0d4152dfa7b43b7f8e4a65eb"
+  },
+  "static": {
+    "profile": "ci",
+    "probes": 29,
+    "sha256": "a70764321e49ef7dc49b52e113230689ec393fadfd5f0cbbd78fa18dec7054ef"
+  },
+  "local": {
+    "profile": "ci",
+    "probes": 51,
+    "sha256": "4aedd23577900cf4db06b8eca44021687efd3eb14059d87a84eb8ce15c6431f7"
+  },
+  "point": {
+    "profile": "ci",
+    "probes": 92,
+    "sha256": "ea674c6451b784c4041cd8db2e795c2987788c14a8f3ca119d1f49ad9043b53d"
+  },
+  "placement": {
+    "profile": "ci",
+    "probes": 46,
+    "sha256": "bbc3d5983cc6e4c58bc8aaf91c0b9c2dd2a53b46b0b86d44e4c6175389b0c90e"
+  },
+  "join": [
+    {
+      "profile": "bw120",
+      "probes": 13,
+      "sha256": "c9f595860d4569e8cddd7b4d36af40af05a06be0b6caf2c34c519fe360d8b77b"
+    },
+    {
+      "profile": "ci",
+      "probes": 13,
+      "sha256": "16a76d78661586877ddf7c0f62626d12339b342a8e867fa2a06278a678668420"
+    }
+  ],
+  "placement105": {
+    "profile": "ci",
+    "probes": 41,
+    "sha256": "4a32cb97ada8f08d17afaf7704819c555b6631f3a96cd6f945f65912c1e4f3f2"
+  }
+}

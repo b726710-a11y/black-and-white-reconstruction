@@ -1,0 +1,15 @@
+{
+  "profile": "ci",
+  "tool_commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+  "chl_version": 8,
+  "files": 1,
+  "scripts": 452,
+  "global_slots": 681,
+  "instructions": 145171,
+  "native_calls": 24368,
+  "distinct_opcodes": 39,
+  "distinct_native_ids": 268,
+  "control_notices": 0,
+  "cab_manifest_sha256": "c59cdae1843490f8856f62938b35b4bcdee767062e34a72c3acdd60d68cc5968",
+  "before_deduplication": 2
+}

@@ -1,0 +1,4 @@
+evidence/**/*.json text eol=lf
+metadata/progress/*.json text eol=lf
+sdk/fixtures/** text eol=lf
+runtime/client/** text eol=lf

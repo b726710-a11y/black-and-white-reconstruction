@@ -1,0 +1,62 @@
+{
+  "author": "Atelier",
+  "items": [
+    {
+      "kind": "home",
+      "options": {
+        "food": 2400,
+        "people": 12,
+        "power": "WATER",
+        "tribe": "CELTIC",
+        "wood": 1800
+      },
+      "x": 2360,
+      "z": 2740
+    },
+    {
+      "kind": "temple",
+      "options": {},
+      "x": 2460,
+      "z": 2800
+    },
+    {
+      "kind": "field",
+      "options": {},
+      "x": 2400,
+      "z": 2660
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 2460,
+      "z": 2680
+    },
+    {
+      "kind": "forest",
+      "options": {
+        "species": 4,
+        "trees": 20
+      },
+      "x": 2340,
+      "z": 2900
+    },
+    {
+      "kind": "village",
+      "options": {
+        "food": 1250,
+        "people": 8,
+        "power": "HEAL",
+        "tribe": "NORSE",
+        "wood": 800
+      },
+      "x": 2160,
+      "z": 2980
+    }
+  ],
+  "land": "ci-arch",
+  "title": "Arcul de piatră",
+  "version": "bw-skirmish/1"
+}

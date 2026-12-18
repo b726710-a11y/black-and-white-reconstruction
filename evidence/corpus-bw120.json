@@ -1,0 +1,15 @@
+{
+  "profile": "bw120",
+  "tool_commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+  "chl_version": 7,
+  "files": 1,
+  "scripts": 514,
+  "global_slots": 394,
+  "instructions": 156778,
+  "native_calls": 31460,
+  "distinct_opcodes": 28,
+  "distinct_native_ids": 323,
+  "control_notices": 0,
+  "cab_manifest_sha256": "0864eced3fdda4a57761e18cafbce115cbe70d4dcee5d40de177cd1d1bfcf7a1",
+  "before_deduplication": 1
+}

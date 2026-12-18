@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "domain": "games",
+  "date": "2026-12-16",
+  "revision_scope": "Git baseline of inspected project inputs. Inventory script pinned separately.",
+  "inventory_sha256": "d4a02423f3966fd578cf643f46261201321ab47fdb7dc174e4f77507e19e6298",
+  "reference": {
+    "source": "openblack/bw1-decomp",
+    "revision": "e8b8f6a2896c8360db247ac94b4e8e56f3837e5c",
+    "manifest_source": "evidence/upstream.json",
+    "configuration": "matched",
+    "scope": "External metadata. No upstream code percentages transferred to this project."
+  },
+  "profiles": {
+    "bw120": {
+      "G0": {
+        "domain": "games",
+        "profile": "bw120",
+        "revision": "d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "metric": "gate",
+        "platform": "linux-x86_64",
+        "engine": "none (offline Python and 7z inspection)",
+        "command": "timeout 90s /usr/bin/python3 -IB tools/progress_inventory.py --revision d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "id": "G0",
+        "result": "partial",
+        "origin": "owner-installation",
+        "observed": "XP after update 4/5 matched, media SHA-256 matched, private program digest matched",
+        "limit": "Program and DLL fingerprints only. No campaign, save, fan or launch assessment.",
+        "target": "BW1W120",
+        "xp_before": {
+          "target": "BW1W120",
+          "inputs": {
+            "runblack.exe": {
+              "size": 8500623,
+              "match": false
+            },
+            "LHaudiodllR.dll": {
+              "size": 290892,
+              "match": true
+            },
+            "LHLogR.dll": {
+              "size": 151552,
+              "match": false
+            },
+            "LHMultiplayerR.dll": {
+              "size": 446549,
+              "match": false
+            },
+            "LHDialogLib.dll": {
+              "size": 135251,
+              "match": true
+            }
+          },
+          "matched": 2,
+          "expected": 5
+        },
+        "xp_after": {
+          "target": "BW1W120",
+          "inputs": {
+            "runblack.exe": {
+              "size": 9992893,
+              "match": false
+            },
+            "LHaudiodllR.dll": {
+              "size": 290892,
+              "match": true
+            },
+            "LHLogR.dll": {
+              "size": 143360,
+              "match": true
+            },
+            "LHMultiplayerR.dll": {
+              "size": 446552,
+              "match": true
+            },
+            "LHDialogLib.dll": {
+              "size": 135251,
+              "match": true
+            }
+          },
+          "matched": 4,
+          "expected": 5
+        },
+        "disc": "matched",
+        "fedora_program": "matched",
+        "separate_input_directory": "empty",
+        "reference_manifest": "matched"
+      },
+      "G1": {
+        "domain": "games",
+        "profile": "bw120",
+        "revision": "d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "metric": "gate",
+        "platform": "linux-x86_64",
+        "engine": "none (offline Python and 7z inspection)",
+        "command": "timeout 90s /usr/bin/python3 -IB tools/progress_inventory.py --revision d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "id": "G1",
+        "result": "blocked",
+        "origin": "external-metadata",
+        "observed": "13/13 distinct dependency paths missing in the reference checkout",
+        "limit": "Presence in the audited checkout only. Compiler, linking and reproducibility unverified.",
+        "target": "BW1W120",
+        "msvc_package": "6.5",
+        "aliases": {
+          "msvcrtd": "orig/libs/msvc6.5/msvcrtd.lib",
+          "OLDNAMES": "orig/libs/msvc6.5/OLDNAMES.lib",
+          "libcmt_lhlog": "orig/libs/msvc7.0/libcmt.lib",
+          "libcmt": "orig/libs/msvc6.5/libcmt.lib",
+          "libcmt64": "orig/libs/msvc6.4/libcmt.lib",
+          "libcpmt": "orig/libs/msvc6.5/libcpmt.lib",
+          "libcimt": "orig/libs/msvc6.0/libcimt.lib",
+          "amaths": "orig/libs/amaths-2.0/amaths.lib",
+          "libircmt": "orig/libs/icc-5.0.115/libircmt.lib"
+        },
+        "requirements": {
+          "orig/directx7.0/include": "missing",
+          "orig/directx7.0/lib": "missing",
+          "orig/libs/amaths-2.0/AMaths.h": "missing",
+          "orig/libs/amaths-2.0/amaths.lib": "missing",
+          "orig/libs/icc-5.0.115/libircmt.lib": "missing",
+          "orig/libs/msvc6.0/libcimt.lib": "missing",
+          "orig/libs/msvc6.4/libcmt.lib": "missing",
+          "orig/libs/msvc6.5/OLDNAMES.lib": "missing",
+          "orig/libs/msvc6.5/libcmt.lib": "missing",
+          "orig/libs/msvc6.5/libcpmt.lib": "missing",
+          "orig/libs/msvc6.5/msvcrtd.lib": "missing",
+          "orig/libs/msvc7.0/libcmt.lib": "missing",
+          "orig/libs/qmixer-5.00/Qmixer.h": "missing"
+        },
+        "compiler": "unverified",
+        "reference_build": "not-run",
+        "local_source_only_percent": null
+      }
+    },
+    "ci": {
+      "G0": {
+        "domain": "games",
+        "profile": "ci",
+        "revision": "d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "metric": "gate",
+        "platform": "linux-x86_64",
+        "engine": "none (offline Python and 7z inspection)",
+        "command": "timeout 90s /usr/bin/python3 -IB tools/progress_inventory.py --revision d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "id": "G0",
+        "result": "partial",
+        "origin": "owner-installation",
+        "observed": "XP after update 4/5 matched, media SHA-256 matched, private program digest matched",
+        "limit": "Program and DLL fingerprints only. No campaign, save, fan or launch assessment.",
+        "target": "BW1WCI",
+        "xp_before": {
+          "target": "BW1WCI",
+          "inputs": {
+            "CreatureIsle.exe": {
+              "size": 10125909,
+              "match": false
+            },
+            "LHaudiodllR.dll": {
+              "size": 208896,
+              "match": true
+            },
+            "LHLogR.dll": {
+              "size": 151552,
+              "match": true
+            },
+            "LHMultiplayerR.dll": {
+              "size": 450645,
+              "match": true
+            },
+            "LHDialogLib.dll": {
+              "size": 135251,
+              "match": true
+            }
+          },
+          "matched": 4,
+          "expected": 5
+        },
+        "xp_after": {
+          "target": "BW1WCI",
+          "inputs": {
+            "CreatureIsle.exe": {
+              "size": 10125909,
+              "match": false
+            },
+            "LHaudiodllR.dll": {
+              "size": 208896,
+              "match": true
+            },
+            "LHLogR.dll": {
+              "size": 151552,
+              "match": true
+            },
+            "LHMultiplayerR.dll": {
+              "size": 450645,
+              "match": true
+            },
+            "LHDialogLib.dll": {
+              "size": 135251,
+              "match": true
+            }
+          },
+          "matched": 4,
+          "expected": 5
+        },
+        "disc": "matched",
+        "fedora_program": "matched",
+        "separate_input_directory": "empty",
+        "reference_manifest": "matched"
+      },
+      "G1": {
+        "domain": "games",
+        "profile": "ci",
+        "revision": "d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "metric": "gate",
+        "platform": "linux-x86_64",
+        "engine": "none (offline Python and 7z inspection)",
+        "command": "timeout 90s /usr/bin/python3 -IB tools/progress_inventory.py --revision d4d5c157358fd7080f0ec59d17b598e86fb863b8",
+        "id": "G1",
+        "result": "blocked",
+        "origin": "external-metadata",
+        "observed": "13/13 distinct dependency paths missing in the reference checkout",
+        "limit": "Presence in the audited checkout only. Compiler, linking and reproducibility unverified.",
+        "target": "BW1WCI",
+        "msvc_package": "6.5",
+        "aliases": {
+          "msvcrtd": "orig/libs/msvc6.5/msvcrtd.lib",
+          "OLDNAMES": "orig/libs/msvc6.5/OLDNAMES.lib",
+          "libc": "orig/libs/msvc6.5/libc.lib",
+          "libcmt_lhlog": "orig/libs/msvc6.4/libcmt.lib",
+          "libcmt": "orig/libs/msvc6.5/libcmt.lib",
+          "libcmt64": "orig/libs/msvc6.4/libcmt.lib",
+          "libcpmt": "orig/libs/msvc6.5/libcpmt.lib",
+          "libcimt": "orig/libs/msvc6.0/libcimt.lib",
+          "amaths": "orig/libs/amaths-2.0/amaths.lib",
+          "libircmt": "orig/libs/icc-5.0.115/libircmt.lib"
+        },
+        "requirements": {
+          "orig/directx7.0/include": "missing",
+          "orig/directx7.0/lib": "missing",
+          "orig/libs/amaths-2.0/AMaths.h": "missing",
+          "orig/libs/amaths-2.0/amaths.lib": "missing",
+          "orig/libs/icc-5.0.115/libircmt.lib": "missing",
+          "orig/libs/msvc6.0/libcimt.lib": "missing",
+          "orig/libs/msvc6.4/libcmt.lib": "missing",
+          "orig/libs/msvc6.5/OLDNAMES.lib": "missing",
+          "orig/libs/msvc6.5/libc.lib": "missing",
+          "orig/libs/msvc6.5/libcmt.lib": "missing",
+          "orig/libs/msvc6.5/libcpmt.lib": "missing",
+          "orig/libs/msvc6.5/msvcrtd.lib": "missing",
+          "orig/libs/qmixer-5.00/Qmixer.h": "missing"
+        },
+        "compiler": "unverified",
+        "reference_build": "not-run",
+        "local_source_only_percent": null
+      }
+    }
+  }
+}

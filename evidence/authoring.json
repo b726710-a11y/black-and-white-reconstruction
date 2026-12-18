@@ -1,0 +1,112 @@
+{
+  "fixture": "synthetic arithmetic",
+  "input_sha256": "3fba31c6b796d540169b37cd4ecba796216d344d4cd9fa300184e0d1ae24b0fb",
+  "javac": "javac 25.0.5.1",
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17\nOpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)\nOpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode, sharing)",
+  "git": "git version 2.56.1",
+  "sandbox": "bubblewrap 0.12.0",
+  "profiles": {
+    "bw120": {
+      "tool": "Daniels118/blackandwhite",
+      "commit": "11081d435b95de7d7710df5d0f489e5aa3d268b3",
+      "source_files_java": 59,
+      "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "main_class_sha256": "67b8493c4a61b0d1dc6b6283258f94d352bc8786f79842e878337ed96c0ea21d",
+      "version": 7,
+      "size_bytes": 182,
+      "sha256": {
+        "first.chl": "049fb33cfdd3118744c47dd91f5cd81e8bf2e00e4a935e66cfa0325cd6a7758b",
+        "second.chl": "fc9a420d225091736c362611725426c02525fc6a2e2bde497a660f938cdc76ab",
+        "third.chl": "fc9a420d225091736c362611725426c02525fc6a2e2bde497a660f938cdc76ab"
+      },
+      "first_round_exact": false,
+      "diff_offset_before_after": [
+        [
+          32,
+          7,
+          12
+        ],
+        [
+          52,
+          8,
+          13
+        ],
+        [
+          72,
+          9,
+          14
+        ],
+        [
+          92,
+          10,
+          15
+        ],
+        [
+          112,
+          11,
+          16
+        ]
+      ],
+      "second_round_exact": true,
+      "notices": [
+        "NOTICE: Script LandControlAll not found"
+      ],
+      "rejections": {
+        "Unknown opcode": "Unknown opcode 'OFFSPEC' at bad.asm:9:1",
+        "Unknown native function": "Unknown native function 'UNKNOWN_TEST_7' at bad.asm:9:1",
+        "ci": "it.ld.bw.chl.exceptions.UnsupportedVersionException: CHL for Creature Isle is not supported"
+      }
+    },
+    "ci": {
+      "tool": "Daniels118/blackandwhite_ci",
+      "commit": "62fca538e99a72d635a17323a1e8eb868471f75b",
+      "source_files_java": 76,
+      "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "main_class_sha256": "e4c8bac82a623139c6bac296a3eff462b5863341b84bfeaebb7f37e2a0328360",
+      "version": 8,
+      "size_bytes": 4308,
+      "sha256": {
+        "first.chl": "ecb6cfdaac8acdcbe84e283cd127f34d572678de6319a4b0e26b87be93520d49",
+        "second.chl": "749ca9d707810126b3b93ff083853aca6c24ffe90d7200fc8210d2d793072dc4",
+        "third.chl": "749ca9d707810126b3b93ff083853aca6c24ffe90d7200fc8210d2d793072dc4"
+      },
+      "first_round_exact": false,
+      "diff_offset_before_after": [
+        [
+          32,
+          7,
+          14
+        ],
+        [
+          52,
+          8,
+          15
+        ],
+        [
+          72,
+          9,
+          16
+        ],
+        [
+          92,
+          10,
+          17
+        ],
+        [
+          112,
+          11,
+          18
+        ]
+      ],
+      "second_round_exact": true,
+      "notices": [
+        "NOTICE: script IsleControl() not found"
+      ],
+      "rejections": {
+        "Unknown opcode": "Unknown opcode: OFFSPEC at bad.asm:9:1",
+        "Unknown native function": "Unknown native function 'UNKNOWN_TEST_7' at bad.asm:9:1",
+        "bw120": "Caused by: it.ld.bw.chl.exceptions.UnsupportedVersionException: CHL for Black & White 1 is not supported"
+      }
+    }
+  }
+}
